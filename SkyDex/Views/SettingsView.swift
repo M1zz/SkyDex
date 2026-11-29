@@ -136,8 +136,6 @@ struct SettingsView: View {
                 .disabled(plans.isWorking)
             Button("코드 사용") { redeemingCode = true }
                 .disabled(plans.isWorking)
-        } header: {
-            Text("구독 관리")
         } footer: {
             Text(plans.isEarlySky
                  ? String(localized: "먼저 하늘을 모아 주신 분께는 Pro를 그대로 드려요. 고마워요.")
