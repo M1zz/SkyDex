@@ -111,6 +111,12 @@ struct RootView: View {
         // 잠긴 위젯을 누르고 들어온 사람 — 그 자리에서 Pro 를 앞에 세운 페이월 (→ SkySnapshot.paywallURL).
         .onOpenURL { url in
             if url == SkySnapshot.paywallURL { paywall = .widgets }
+            // 다른 앱에서 "지금 하늘 한 장" 으로 넘어온 길(skydex://handoff/capture). 찍는 화면만 연다 —
+            // 값은 받지 않고, 남기는 일은 셔터가 한다. 카드를 쓰는 중이거나 다른 시트가 떠 있으면 끼어들지 않는다.
+            if url.scheme?.lowercased() == "skydex", url.host == "handoff", url.path == "/capture",
+               writingCard == nil, paywall == nil, !showingGraduation, !showLibrary {
+                showCamera = true
+            }
         }
         .paywall(for: $paywall)
         // 구독 중인 사람에게 6개월째와 갱신 7일 전에 한 번씩, 평생으로 옮겨 가는 길.
