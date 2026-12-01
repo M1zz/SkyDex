@@ -33,6 +33,8 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             List {
+                planSection
+
                 Section {
                     // iCloud 보관은 Pro 다. 잠겨 있으면 켜는 순간 Pro 를 앞에 세운 페이월이 뜨고, 스위치는 꺼진 채로 둔다.
                     // 이미 이 기기에 있는 하늘은 그대로다 — 꺼도 지워지지 않는다.
@@ -49,8 +51,6 @@ struct SettingsView: View {
                     // it applies — what is waiting on a relaunch.
                     Text(storageFooter)
                 }
-
-                planSection
 
                 Section {
                     // 피드백 보내기 · 리뷰 남기기 · 개인정보 처리방침 · 지원 페이지 ·
