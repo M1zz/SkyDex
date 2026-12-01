@@ -1,3 +1,123 @@
+<!-- leeo-readme:v1 -->
+<div align="center">
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/e5/68/ade56801-cb15-1047-87b0-ddadc30b7864/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" width="120" alt="하늘색 아이콘">
+
+# 하늘색 · SkyDex
+
+**찍을 때마다 채워지는 색의 판**
+
+*A board that fills with skies*
+
+<a href="https://apps.apple.com/kr/app/id6802295390"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="44" alt="App Store에서 받기"></a>
+&nbsp;&nbsp;<a href="https://m1zz.github.io/SkyDex/"><img src="https://img.shields.io/badge/소개_페이지-보기-1f6feb?style=for-the-badge" height="44" alt="소개 페이지"></a>
+
+iPhone
+
+<img src="docs/screenshots/marketing/ko/01-board.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/02-name.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/03-card.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/04-palette.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/05-empty.png" width="150" alt="스크린샷">
+
+</div>
+
+## 소개
+
+하늘을 한 장 찍을 때마다, 하루의 하늘색 마흔여덟 칸이 하나씩 채워집니다.  
+오늘 하늘은 무슨 색이었는지, 사진 한 장과 한 마디로 모아 두는 앱입니다.
+
+판은 새벽의 검푸른 색부터 한낮의 파랑, 노을의 주황, 밤의 보라까지 하루 하늘이 지나가는 마흔여덟 가지 색으로 되어 있어요. 찍은 하늘은 그 색에 가장 가까운 칸 하나를 채웁니다. 판정도 거절도 없이, 찍으면 그대로 들어갑니다.
+
+#### 하늘마다 이름이 붙어요
+
+- 찍은 색에는 살얼음색, 수영장 타일색, 홍시색처럼 그 색을 닮은 말과 가장 가까운 전통색 이름이 붙습니다.
+
+#### 한 마디를 남겨요
+
+- 사진을 찍고 나면 바로 카드가 열려요. 그 하늘을 보며 든 생각을 한 줄 적어 두면, 판에서 그 칸을 눌렀을 때 하늘 위에 다시 떠오릅니다.
+
+#### 빈 칸은 길잡이가 돼요
+
+- 비어 있는 칸을 누르면 그 칸이 언제의 하늘인지, 어떤 색을 찾으면 되는지 알려줘요.
+
+#### 기록, 팔레트, 되풀이
+
+- 찍은 하늘을 시간순으로 보는 기록은 무료예요. Plus에서는 모은 색을 파랑, 회색, 노을빛 같은 갈래별 팔레트로 모아 보고, 같은 시각의 하늘을 다른 날 다시 찍어 둘을 나란히 비교할 수 있어요.
+
+#### 위젯
+
+- Pro에서는 오늘 찍은 하늘과 오늘의 판을 홈 화면에서 바로 볼 수 있어요.
+
+#### 사진에서 골라도 돼요
+
+- 카메라 대신 사진 앱에서 고른 하늘도 정사각형으로 잘려 들어갑니다.
+
+계정도 로그인도 없어요. Pro에서는 모은 하늘이 내 iCloud에 저장되어 기기를 바꿔도 이어집니다.
+
+판은 무료로 채울 수 있어요. Plus와 Pro는 구독하거나 한 번 사서 평생 쓸 수 있어요.
+
+#### 구독 안내
+
+- 하늘색 Plus와 Pro 구독은 자동 갱신 구독입니다. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있습니다.
+- 이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- 개인정보처리방침: https://m1zz.github.io/SkyDex/privacy.html
+
+## English
+
+<details>
+<summary><b>SkyDex: Daily Sky Palette</b> — A board that fills with skies</summary>
+
+Every time you photograph the sky, one of the day's forty-eight sky colours fills in.  
+A small app for keeping what colour today's sky was: one photo and one line.
+
+The board runs from the blue-black of dawn through midday blue and sunset orange to the violet of night, forty-eight colours the sky passes through in a day. Each photo fills the closest cell. No judging, no rejecting: shoot, and it goes in.
+
+#### Every sky gets a name
+
+- Each colour you capture gets a few words that sound like it, such as thin ice, pool tile or ripe persimmon, plus the closest name from traditional colour palettes.
+
+#### Leave a line
+
+- A card opens right after you shoot. Write what you thought while looking up, and it floats back over the sky whenever you tap that cell on the board.
+
+#### Empty cells show the way
+
+- Tap an empty cell to see which time of day it belongs to and what colour to look for.
+
+#### Log, palette, repeats
+
+- Browsing all your skies in order is free. With Plus, gather your colours into palettes such as blues, greys and sunset tones, and shoot the same hour on another day to compare the two side by side.
+
+#### Widgets
+
+- With Pro, see today's sky and today's board right on your Home Screen.
+
+#### Pick from Photos
+
+- A sky chosen from your library instead of the camera is cropped to a square as well.
+
+No account, no sign-in. With Pro, your skies are kept in your own iCloud and follow you to a new device.
+
+The board itself is free. Get Plus or Pro with a subscription, or once for life.
+
+#### Subscriptions
+
+- SkyDex Plus and Pro are auto-renewing subscriptions. Payment is charged to your Apple Account, and the subscription renews unless canceled at least 24 hours before the current period ends. Manage or cancel anytime in Settings.
+- Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- Privacy Policy: https://m1zz.github.io/SkyDex/en/privacy.html
+
+</details>
+
+## 만든 방식
+
+- iOS · Swift · SwiftUI
+- 지원: iPhone
+- 소개 페이지: https://m1zz.github.io/SkyDex/
+- App Store: https://apps.apple.com/kr/app/id6802295390
+
+## 개발 노트
+
+<details>
+<summary>이전 README · 개발 기록</summary>
+
+<!-- leeo-readme:old -->
 # SkyDex
 
 빈 판을 하루 하늘색으로 채워나가는 iOS 앱. 마흔여덟 칸이고, 채운 칸은 사진이 오래되면
@@ -925,3 +1045,10 @@ sRGB 밖으로 나간 색은 채널을 자르는 대신 **채도를 깎아** 넣
 - **연속 기록은 넣지 마세요**: 하루 거르면 무너지는 숫자는 이 앱이 피하려던 것 그 자체입니다.
   칸이 흐려지는 것은 이것과 다릅니다 — 세는 것도 끊기는 것도 없고, 흐려진 칸은 지워지지 않고
   한 장으로 되돌아옵니다. 이 선을 넘는 순간(예: "3일 남았습니다" 같은 문구) 같은 함정입니다.
+<!-- /leeo-readme:old -->
+
+</details>
+
+---
+
+<p align="center">만든 사람 <a href="https://github.com/M1zz">Leeo</a> · 다른 앱도 보러 오세요</p>
