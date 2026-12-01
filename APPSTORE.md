@@ -24,7 +24,7 @@ https://m1zz.github.io/SkyDex/
 
 ### 키워드
 
-하늘일기,노을사진,구름사진,하늘사진,색일기,일몰,일출,노을일기,구름일기,색수집,전통색,색이름,노을기록,하늘기록,컬러수집,색감일기,노을맛집,매직아워
+하늘일기,노을사진,구름사진,하늘사진,색일기,일몰,일출,노을일기,구름일기,전통색,색이름,노을기록,하늘기록,컬러수집,색감일기,노을맛집,매직아워,노을,구름,해질녘,감성사진,컬러팔레트
 
 ### 프로모션 텍스트
 
@@ -344,7 +344,7 @@ SkyDex：收集每天的天空
 
 ### 키워드
 
-天空日記,色彩日記,調色盤,情緒板,雲,晚霞,日落,日出,朝霞,攝影,照片日記,療癒,小工具,配色,顏色,風景,天氣,散步,心情,藍天,紀錄,拍照,靈感,日常,生活,色卡,天色,手帳,雲朵
+天空日記,色彩日記,調色盤,情緒板,雲,晚霞,日落,日出,朝霞,攝影,照片日記,療癒,小工具,配色,顏色,風景,天氣,散步,心情,藍天,紀錄,拍照,靈感,日常,生活,色卡,天色,手帳,雲朵,夕陽,彩霞
 
 ### 프로모션 텍스트
 
@@ -536,7 +536,7 @@ Ein Brett voller Himmel
 
 ### 키워드
 
-Tagebuch,Farbe,Palette,Moodboard,Wolken,Sonnenuntergang,Sonnenaufgang,Journal,Ästhetik,Widget
+Tagebuch,Farbe,Palette,Moodboard,Wolken,Sonnenuntergang,Sonnenaufgang,Journal,Ästhetik,Widget,Wetter
 
 ### 프로모션 텍스트
 
@@ -664,7 +664,7 @@ Un tabellone pieno di cieli
 
 ### 키워드
 
-diario,colore,tavolozza,moodboard,nuvole,tramonto,alba,foto,umore,estetica,widget,crepuscolo
+diario,colore,tavolozza,moodboard,nuvole,tramonto,alba,foto,umore,estetica,widget,crepuscolo,meteo
 
 ### 프로모션 텍스트
 
@@ -792,7 +792,7 @@ SkyDex: สะสมสีท้องฟ้า
 
 ### 키워드
 
-ไดอารี่,บันทึก,พาเลท,มู้ดบอร์ด,เมฆ,พระอาทิตย์ตก,พระอาทิตย์ขึ้น,ถ่ายรูป,อารมณ์,วิดเจ็ต,ธรรมชาติ
+ไดอารี่,บันทึก,พาเลท,มู้ดบอร์ด,เมฆ,พระอาทิตย์ตก,พระอาทิตย์ขึ้น,ถ่ายรูป,อารมณ์,วิดเจ็ต,ธรรมชาติ,อากาศ
 
 ### 프로모션 텍스트
 
@@ -920,7 +920,7 @@ Tabule, která se plní nebem
 
 ### 키워드
 
-deník,barva,paleta,moodboard,mraky,západ slunce,svítání,foto,nálada,estetika,widget,soumrak
+deník,barva,paleta,moodboard,mraky,západ slunce,svítání,foto,nálada,estetika,widget,soumrak,počasí
 
 ### 프로모션 텍스트
 
@@ -1048,7 +1048,7 @@ SkyDex: Τα χρώματα του ουρανού
 
 ### 키워드
 
-ημερολόγιο,χρώμα,παλέτα,moodboard,σύννεφα,ηλιοβασίλεμα,ανατολή,φωτογραφία,διάθεση,αισθητική,widget
+ημερολόγιο,καιρός,παλέτα,moodboard,σύννεφα,ηλιοβασίλεμα,ανατολή,φωτογραφία,διάθεση,αισθητική,widget
 
 ### 프로모션 텍스트
 
@@ -1112,7 +1112,7 @@ Lauta, joka täyttyy taivaista
 
 ### 키워드
 
-päiväkirja,väri,paletti,moodboard,pilvet,auringonlasku,auringonnousu,valokuva,tunnelma,estetiikka
+päiväkirja,sää,paletti,moodboard,pilvet,auringonlasku,auringonnousu,valokuva,tunnelma,estetiikka
 
 ### 프로모션 텍스트
 
@@ -1304,7 +1304,7 @@ Een bord vol luchten
 
 ### 키워드
 
-dagboek,kleur,palet,moodboard,wolken,zonsondergang,zonsopgang,foto,stemming,esthetiek,widget
+dagboek,kleur,palet,moodboard,wolken,zonsondergang,zonsopgang,foto,stemming,esthetiek,widget,weer
 
 ### 프로모션 텍스트
 
@@ -1432,7 +1432,7 @@ Ett bräde som fylls av himlar
 
 ### 키워드
 
-dagbok,färg,palett,moodboard,moln,solnedgång,soluppgång,foto,stämning,estetik,widget,skymning
+dagbok,väder,palett,moodboard,moln,solnedgång,soluppgång,foto,stämning,estetik,widget,skymning,kväll
 
 ### 프로모션 텍스트
 
@@ -1496,7 +1496,7 @@ Gökyüzüyle dolan bir tahta
 
 ### 키워드
 
-günlük,renk,palet,moodboard,bulut,gün batımı,gün doğumu,fotoğraf,ruh hali,estetik,widget
+günlük,renk,palet,moodboard,bulut,gün batımı,gün doğumu,fotoğraf,ruh hali,estetik,widget,hava,şafak
 
 ### 프로모션 텍스트
 
