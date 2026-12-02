@@ -88,6 +88,9 @@ struct BoardView: View {
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
+    /// 첫 실행 안내가 떠 있는 동안에는 위치를 묻지 않는다. 안내가 끝나면 그때 묻는다.
+    @AppStorage("hasSeenOnboarding") private var hasSeenOnboarding = false
+
     /// Matching every photo against today's forty-eight is done once per day,
     /// not once per frame — and not once per visit: the cache outlives the board.
     private let cache = SkyMatchCache.board
@@ -590,8 +593,10 @@ struct BoardView: View {
                 }
             }
             .toolbar(.hidden, for: .navigationBar)
+            .task(id: hasSeenOnboarding) {
+                if hasSeenOnboarding { place.refresh() }
+            }
             .task {
-                place.refresh()
                 if !revealed { revealed = true }
                 publish()
                 #if DEBUG

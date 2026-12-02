@@ -1,3 +1,5 @@
+import AVFoundation
+import CoreLocation
 import PhotosUI
 import SwiftData
 import SwiftUI
@@ -62,6 +64,20 @@ struct RootView: View {
     @State private var paywall: SkyFeature?
     @State private var showingGraduation = false
 
+    /// 첫 실행 안내를 본 적이 있는가. 판도 이 값을 보고, 안내가 끝난 뒤에야 위치를 묻는다.
+    @AppStorage("hasSeenOnboarding") private var hasSeenOnboarding = false
+    @State private var showOnboarding = false
+    /// 안내를 닫으며 고른 것. 덮개가 다 내려간 뒤에 카메라나 사진 고르기를 연다.
+    @State private var onboardingExit: OnboardingView.Exit?
+
+    /// 하늘이 하나라도 있는지만 본다. iCloud 에서 기록이 내려오면 안내를 닫는 데 쓴다.
+    @Query(RootView.anySky) private var firstSky: [SkyEntry]
+    private static var anySky: FetchDescriptor<SkyEntry> {
+        var descriptor = FetchDescriptor<SkyEntry>()
+        descriptor.fetchLimit = 1
+        return descriptor
+    }
+
     var body: some View {
         // 아이폰 듀오를 펴면 아래(가로면 왼쪽)에 판과 셔터, 위(오른쪽)에 기록이 선다.
         // 찍은 하늘이 판에 앉는 동안 그날까지의 하늘이 옆에 쌓여 있다.
@@ -114,7 +130,7 @@ struct RootView: View {
             // 다른 앱에서 "지금 하늘 한 장" 으로 넘어온 길(skydex://handoff/capture). 찍는 화면만 연다 —
             // 값은 받지 않고, 남기는 일은 셔터가 한다. 카드를 쓰는 중이거나 다른 시트가 떠 있으면 끼어들지 않는다.
             if url.scheme?.lowercased() == "skydex", url.host == "handoff", url.path == "/capture",
-               writingCard == nil, paywall == nil, !showingGraduation, !showLibrary {
+               writingCard == nil, paywall == nil, !showingGraduation, !showLibrary, !showOnboarding {
                 showCamera = true
             }
         }
@@ -128,7 +144,26 @@ struct RootView: View {
         }
         .onChange(of: plans.graduationIsDue) { _, due in
             // 찍는 중이거나 카드를 쓰는 중에는 끼어들지 않는다. 다음에 앱을 열 때 다시 묻는다.
-            if due, !showCamera, writingCard == nil, paywall == nil { showingGraduation = true }
+            if due, !showCamera, writingCard == nil, paywall == nil, !showOnboarding { showingGraduation = true }
+        }
+        .fullScreenCover(isPresented: $showOnboarding, onDismiss: afterOnboarding) {
+            OnboardingView { exit in
+                LeeoAnalyticsCenter.track(.custom(
+                    name: exit == .skipped ? "onboarding_skipped" : "onboarding_completed",
+                    parameters: [:]
+                ))
+                onboardingExit = exit
+                hasSeenOnboarding = true
+                showOnboarding = false
+            }
+            .foldConfined()
+        }
+        .task { decideOnboarding() }
+        // 다른 기기의 하늘이 iCloud 로 내려오면 이미 쓰던 사람이다 — 안내는 조용히 닫는다.
+        .onChange(of: firstSky.isEmpty) { _, empty in
+            guard !empty, !hasSeenOnboarding else { return }
+            hasSeenOnboarding = true
+            showOnboarding = false
         }
         #if DEBUG
         .task {
@@ -244,6 +279,36 @@ struct RootView: View {
             opening ? .impact(weight: .medium) : nil
         }
         .sensoryFeedback(.selection, trigger: screen)
+    }
+
+    // MARK: - First launch
+
+    /// 새로 설치한 사람에게만 안내를 띄운다. 하늘이 이미 있거나 카메라 · 위치를 이미 물은 적이 있으면
+    /// 쓰던 사람이니 본 것으로 적는다. 스크린샷 · 시험 실행에서는 띄우지도 적지도 않는다.
+    private func decideOnboarding() {
+        guard !hasSeenOnboarding else { return }
+        #if DEBUG
+        if ScreenshotDemo.isOn { return }
+        #endif
+        if ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil { return }
+        let asked = AVCaptureDevice.authorizationStatus(for: .video) != .notDetermined
+            || CLLocationManager().authorizationStatus != .notDetermined
+        if !firstSky.isEmpty || asked {
+            hasSeenOnboarding = true
+            return
+        }
+        // Siri · 다른 앱에서 찍으러 바로 들어온 길이면 막지 않는다. 다음에 열 때 다시 본다.
+        guard !showCamera, writingCard == nil else { return }
+        showOnboarding = true
+    }
+
+    private func afterOnboarding() {
+        switch onboardingExit {
+        case .camera: showCamera = true
+        case .library: showLibrary = true
+        default: break
+        }
+        onboardingExit = nil
     }
 
     // MARK: - Saving
