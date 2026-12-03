@@ -99799,298 +99799,298 @@
         }
       }
     },
-    "하늘 한 장이 색 하나가 돼요" : {
+    "하늘색은 어떤 색일까요?" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "One sky, one color"
+            "value" : "What color is the sky?"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "One sky, one colour"
+            "value" : "What colour is the sky?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "空一枚が、色ひとつに"
+            "value" : "空の色って、どんな色でしょう？"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一张天空，一种颜色"
+            "value" : "天空的颜色，是什么颜色呢？"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一張天空，一種顏色"
+            "value" : "天空的顏色，是什麼顏色呢？"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Одно небо — один цвет"
+            "value" : "Какого цвета небо?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un cielo, un color"
+            "value" : "¿De qué color es el cielo?"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ein Himmel, eine Farbe"
+            "value" : "Welche Farbe hat der Himmel?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un ciel, une couleur"
+            "value" : "De quelle couleur est le ciel ?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un cielo, un colore"
+            "value" : "Di che colore è il cielo?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Um céu, uma cor"
+            "value" : "De que cor é o céu?"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ท้องฟ้าหนึ่งภาพ คือสีหนึ่งสี"
+            "value" : "ท้องฟ้าสีอะไรกันนะ"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Một bầu trời, một màu"
+            "value" : "Bầu trời có màu gì?"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jedno nebe, jedna barva"
+            "value" : "Jakou barvu má nebe?"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Én himmel, én farve"
+            "value" : "Hvilken farve har himlen?"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ένας ουρανός, ένα χρώμα"
+            "value" : "Τι χρώμα έχει ο ουρανός;"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yksi taivas, yksi väri"
+            "value" : "Minkä värinen taivas on?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Satu langit, satu warna"
+            "value" : "Langit itu warnanya apa?"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Én himmel, én farge"
+            "value" : "Hvilken farge har himmelen?"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eén lucht, één kleur"
+            "value" : "Welke kleur heeft de lucht?"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jedno niebo, jeden kolor"
+            "value" : "Jakiego koloru jest niebo?"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En himmel, en färg"
+            "value" : "Vilken färg har himlen?"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bir gökyüzü, bir renk"
+            "value" : "Gökyüzü ne renk?"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "سماء واحدة، لون واحد"
+            "value" : "ما لون السماء؟"
           }
         }
       }
     },
-    "사진 속 하늘에서 가장 넓고 밝은 색을 꺼내 모아요. 먼저 이 저녁 하늘로 해 보세요." : {
+    "하늘은 한 번도 같은 색이었던 적이 없어요. 이 저녁 하늘은 어떤 색인지 꺼내 볼까요?" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The app takes the widest, brightest color from the sky in a photo. Try it first on this evening sky."
+            "value" : "The sky has never been the same color twice. Shall we see what color this evening sky is?"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The app takes the widest, brightest colour from the sky in a photo. Try it first on this evening sky."
+            "value" : "The sky has never been the same colour twice. Shall we see what colour this evening sky is?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "写真の空から、いちばん広くて明るい色を取り出して集めます。まずはこの夕方の空で試してみましょう。"
+            "value" : "空は一度も同じ色だったことがありません。この夕方の空がどんな色か、取り出してみましょうか。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "从照片里的天空中，取出面积最大、最明亮的颜色收藏起来。先用这片傍晚的天空试试吧。"
+            "value" : "天空从来没有过两次相同的颜色。来看看这片傍晚的天空是什么颜色吧。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "從照片裡的天空中，取出面積最大、最明亮的顏色收藏起來。先用這片傍晚的天空試試看吧。"
+            "value" : "天空從來沒有過兩次相同的顏色。來看看這片傍晚的天空是什麼顏色吧。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Приложение берёт с неба на фото самый обширный и светлый цвет. Попробуйте сначала на этом вечернем небе."
+            "value" : "Небо ни разу не было одного и того же цвета. Посмотрим, какого цвета это вечернее небо?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La app toma el color más amplio y luminoso del cielo de una foto. Pruébalo primero con este cielo de atardecer."
+            "value" : "El cielo nunca ha tenido dos veces el mismo color. ¿Vemos de qué color es este cielo de atardecer?"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die App holt aus dem Himmel eines Fotos die größte, hellste Farbe. Probier es zuerst mit diesem Abendhimmel aus."
+            "value" : "Der Himmel hatte noch nie zweimal dieselbe Farbe. Wollen wir sehen, welche Farbe dieser Abendhimmel hat?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’app prend la couleur la plus vaste et la plus lumineuse du ciel d’une photo. Essayez d’abord avec ce ciel du soir."
+            "value" : "Le ciel n’a jamais eu deux fois la même couleur. Et si l’on regardait celle de ce ciel du soir ?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’app prende dal cielo di una foto il colore più ampio e luminoso. Prova prima con questo cielo serale."
+            "value" : "Il cielo non ha mai avuto due volte lo stesso colore. Vediamo di che colore è questo cielo serale?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O app tira do céu de uma foto a cor mais ampla e mais clara. Experimente primeiro com este céu de fim de tarde."
+            "value" : "O céu nunca teve a mesma cor duas vezes. Vamos ver de que cor é este céu de fim de tarde?"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "แอปจะดึงสีที่กว้างและสว่างที่สุดจากท้องฟ้าในภาพมาเก็บไว้ ลองกับท้องฟ้ายามเย็นนี้ก่อน"
+            "value" : "ท้องฟ้าไม่เคยมีสีเดิมซ้ำกันเลยสักครั้ง ลองมาดูกันไหมว่าท้องฟ้ายามเย็นนี้เป็นสีอะไร"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ứng dụng lấy màu rộng và sáng nhất từ bầu trời trong ảnh. Hãy thử trước với bầu trời chiều này."
+            "value" : "Bầu trời chưa bao giờ có cùng một màu hai lần. Thử xem bầu trời chiều này có màu gì nhé?"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aplikace z nebe na fotce vezme nejrozsáhlejší a nejsvětlejší barvu. Zkuste to nejdřív na tomhle večerním nebi."
+            "value" : "Nebe nemělo nikdy dvakrát stejnou barvu. Podíváme se, jakou barvu má tohle večerní nebe?"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Appen henter den største og lyseste farve fra himlen på et foto. Prøv det først med denne aftenhimmel."
+            "value" : "Himlen har aldrig haft den samme farve to gange. Skal vi se, hvilken farve denne aftenhimmel har?"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Η εφαρμογή παίρνει από τον ουρανό μιας φωτογραφίας το πιο πλατύ και φωτεινό χρώμα. Δοκίμασε πρώτα με αυτόν τον βραδινό ουρανό."
+            "value" : "Ο ουρανός δεν είχε ποτέ δύο φορές το ίδιο χρώμα. Πάμε να δούμε τι χρώμα έχει αυτός ο βραδινός ουρανός;"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sovellus poimii kuvan taivaalta laajimman ja kirkkaimman värin. Kokeile ensin tällä iltataivaalla."
+            "value" : "Taivas ei ole koskaan ollut kahdesti samanvärinen. Katsotaanko, minkä värinen tämä iltataivas on?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aplikasi mengambil warna paling luas dan paling terang dari langit di foto. Coba dulu dengan langit sore ini."
+            "value" : "Langit tidak pernah dua kali berwarna sama. Yuk, lihat apa warna langit sore ini."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Appen henter den største og lyseste fargen fra himmelen på et bilde. Prøv først med denne kveldshimmelen."
+            "value" : "Himmelen har aldri hatt samme farge to ganger. Skal vi se hvilken farge denne kveldshimmelen har?"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De app haalt de grootste, lichtste kleur uit de lucht op een foto. Probeer het eerst met deze avondlucht."
+            "value" : "De lucht heeft nog nooit twee keer dezelfde kleur gehad. Zullen we kijken welke kleur deze avondlucht heeft?"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aplikacja wydobywa z nieba na zdjęciu kolor zajmujący najwięcej miejsca i najjaśniejszy. Spróbuj najpierw na tym wieczornym niebie."
+            "value" : "Niebo nigdy nie miało dwa razy tego samego koloru. Sprawdzimy, jakiego koloru jest to wieczorne niebo?"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Appen hämtar den största och ljusaste färgen ur himlen på en bild. Prova först med den här kvällshimlen."
+            "value" : "Himlen har aldrig haft samma färg två gånger. Ska vi se vilken färg den här kvällshimlen har?"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uygulama fotoğraftaki gökyüzünden en geniş ve en parlak rengi çıkarır. Önce bu akşam gökyüzüyle dene."
+            "value" : "Gökyüzü hiçbir zaman iki kez aynı renkte olmadı. Bu akşam gökyüzünün ne renk olduğuna bakalım mı?"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يستخرج التطبيق من سماء الصورة اللون الأوسع والأكثر إشراقًا. جرّب أولًا مع سماء المساء هذه."
+            "value" : "لم تكن السماء يومًا باللون نفسه مرتين. هل نرى ما لون سماء المساء هذه؟"
           }
         }
       }
@@ -100243,298 +100243,298 @@
         }
       }
     },
-    "색은 찍은 시각의 자리에 앉아요" : {
+    "내가 바라본 하늘은 어떤 색이었을까요?" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Each color lands at the time you took it"
+            "value" : "What color was the sky you looked at?"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Each colour lands at the time you took it"
+            "value" : "What colour was the sky you looked at?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "色は撮った時刻の場所に入ります"
+            "value" : "私が見上げた空は、どんな色だったでしょう？"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "颜色会落在拍摄时刻的位置"
+            "value" : "我望见的天空，是什么颜色呢？"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "顏色會落在拍攝時刻的位置"
+            "value" : "我望見的天空，是什麼顏色呢？"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Цвет встаёт на место того времени, когда вы снимали"
+            "value" : "Какого цвета было небо, на которое вы смотрели?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cada color ocupa la hora en que lo captaste"
+            "value" : "¿De qué color era el cielo que miraste?"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jede Farbe landet bei der Uhrzeit, zu der du fotografiert hast"
+            "value" : "Welche Farbe hatte der Himmel, den du gesehen hast?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chaque couleur se pose à l’heure de la photo"
+            "value" : "De quelle couleur était le ciel que vous avez regardé ?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ogni colore va all’ora in cui l’hai scattato"
+            "value" : "Di che colore era il cielo che hai guardato?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cada cor vai para a hora em que você fotografou"
+            "value" : "De que cor era o céu que você olhou?"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สีจะไปอยู่ในช่องของเวลาที่ถ่าย"
+            "value" : "ท้องฟ้าที่ฉันมองเห็น เป็นสีอะไรกันนะ"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Màu sẽ vào ô của giờ bạn chụp"
+            "value" : "Bầu trời bạn đã ngắm có màu gì?"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Barva se usadí v čase, kdy jste fotili"
+            "value" : "Jakou barvu mělo nebe, na které jste se dívali?"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Farven lander ved det klokkeslæt, du tog billedet"
+            "value" : "Hvilken farve havde den himmel, du så på?"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κάθε χρώμα μπαίνει στην ώρα που το φωτογράφισες"
+            "value" : "Τι χρώμα είχε ο ουρανός που κοίταξες;"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Väri asettuu kuvaushetken kohtaan"
+            "value" : "Minkä värinen oli taivas, jota katsoit?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Warna masuk ke petak jam saat kamu memotret"
+            "value" : "Langit yang kamu pandang, warnanya apa?"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fargen havner på klokkeslettet du tok bildet"
+            "value" : "Hvilken farge hadde himmelen du så på?"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elke kleur landt op het tijdstip van je foto"
+            "value" : "Welke kleur had de lucht waar je naar keek?"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kolor trafia na godzinę, o której zrobiono zdjęcie"
+            "value" : "Jakiego koloru było niebo, na które patrzyłeś?"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Färgen hamnar vid klockslaget då du tog bilden"
+            "value" : "Vilken färg hade himlen du tittade på?"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Renk, çektiğin saatin yerine oturur"
+            "value" : "Baktığın gökyüzü ne renkti?"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يستقرّ كل لون في خانة الوقت الذي صوّرته فيه"
+            "value" : "ما لون السماء التي نظرتَ إليها؟"
           }
         }
       }
     },
-    "하루를 마흔여덟 자리로 나눈 판이에요. 하늘을 찍을 때마다 그 시각의 자리가 진짜 하늘색으로 채워져요." : {
+    "바라본 하늘의 색은 그 시각의 자리에 남아요. 하루 마흔여덟 자리가 내가 본 하늘로 채워져요." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The board splits a day into forty-eight spots. Every time you capture the sky, the spot for that time fills with its real color."
+            "value" : "The color of each sky you look at stays at its time of day. A day's forty-eight spots fill with the skies you saw."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The board splits a day into forty-eight spots. Every time you capture the sky, the spot for that time fills with its real colour."
+            "value" : "The colour of each sky you look at stays at its time of day. A day's forty-eight spots fill with the skies you saw."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一日を48の場所に分けたボードです。空を撮るたびに、その時刻の場所が本物の空の色で埋まっていきます。"
+            "value" : "見上げた空の色は、その時刻の場所に残ります。一日48の場所が、あなたの見た空で埋まっていきます。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这块板把一天分成四十八个位置。每拍一次天空，那个时刻的位置就会填上真实的天空颜色。"
+            "value" : "望见的天空颜色，会留在那个时刻的位置上。一天四十八个位置，由你看过的天空填满。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "這塊板把一天分成四十八個位置。每拍一次天空，那個時刻的位置就會填上真實的天空顏色。"
+            "value" : "望見的天空顏色，會留在那個時刻的位置上。一天四十八個位置，由你看過的天空填滿。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Доска делит день на сорок восемь мест. Каждый раз, когда вы снимаете небо, место этого времени заполняется его настоящим цветом."
+            "value" : "Цвет неба, на которое вы посмотрели, остаётся на месте этого времени. Сорок восемь мест дня заполняются небом, которое вы видели."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El tablero divide el día en cuarenta y ocho huecos. Cada vez que captas el cielo, el hueco de esa hora se llena con su color real."
+            "value" : "El color de cada cielo que miras se queda en su hora. Los cuarenta y ocho huecos del día se llenan con los cielos que viste."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die Tafel teilt einen Tag in achtundvierzig Plätze. Jedes Mal, wenn du den Himmel aufnimmst, füllt sich der Platz dieser Uhrzeit mit seiner echten Farbe."
+            "value" : "Die Farbe jedes Himmels, den du ansiehst, bleibt bei seiner Uhrzeit. Die achtundvierzig Plätze eines Tages füllen sich mit den Himmeln, die du gesehen hast."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le tableau découpe la journée en quarante-huit cases. Chaque fois que vous captez le ciel, la case de cette heure se remplit de sa vraie couleur."
+            "value" : "La couleur de chaque ciel regardé reste à son heure. Les quarante-huit cases de la journée se remplissent des ciels que vous avez vus."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La tavola divide la giornata in quarantotto posti. Ogni volta che catturi il cielo, il posto di quell’ora si riempie del suo colore vero."
+            "value" : "Il colore di ogni cielo che guardi resta alla sua ora. I quarantotto posti della giornata si riempiono dei cieli che hai visto."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O quadro divide o dia em quarenta e oito espaços. Cada vez que você capta o céu, o espaço daquela hora se enche com a cor de verdade."
+            "value" : "A cor de cada céu que você olha fica na hora dele. Os quarenta e oito espaços do dia se enchem com os céus que você viu."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "กระดานแบ่งหนึ่งวันออกเป็นสี่สิบแปดช่อง ทุกครั้งที่ถ่ายท้องฟ้า ช่องของเวลานั้นจะถูกเติมด้วยสีจริงของท้องฟ้า"
+            "value" : "สีของท้องฟ้าที่คุณมองจะอยู่ในช่องของเวลานั้น สี่สิบแปดช่องของหนึ่งวันจะเต็มด้วยท้องฟ้าที่คุณได้เห็น"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bảng chia một ngày thành bốn mươi tám ô. Mỗi lần bạn chụp bầu trời, ô của giờ đó được tô bằng màu thật."
+            "value" : "Màu của bầu trời bạn ngắm sẽ ở lại ô của giờ đó. Bốn mươi tám ô của một ngày được tô bằng những bầu trời bạn đã thấy."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Deska dělí den na čtyřicet osm míst. Pokaždé, když vyfotíte nebe, místo pro ten čas se vyplní jeho skutečnou barvou."
+            "value" : "Barva nebe, na které se podíváte, zůstane na místě toho času. Čtyřicet osm míst dne se plní nebem, které jste viděli."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tavlen deler døgnet i otteogfyrre pladser. Hver gang du fanger himlen, fyldes pladsen for det tidspunkt med den ægte farve."
+            "value" : "Farven på hver himmel, du ser på, bliver ved sit tidspunkt. Døgnets otteogfyrre pladser fyldes med de himle, du har set."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο πίνακας χωρίζει τη μέρα σε σαράντα οκτώ θέσεις. Κάθε φορά που φωτογραφίζεις τον ουρανό, η θέση εκείνης της ώρας γεμίζει με το αληθινό του χρώμα."
+            "value" : "Το χρώμα κάθε ουρανού που κοιτάς μένει στην ώρα του. Οι σαράντα οκτώ θέσεις της μέρας γεμίζουν με τους ουρανούς που είδες."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Taulu jakaa päivän neljäänkymmeneenkahdeksaan kohtaan. Aina kun kuvaat taivaan, sen kellonajan kohta täyttyy taivaan oikealla värillä."
+            "value" : "Katsomasi taivaan väri jää oman kellonaikansa kohtaan. Päivän neljäkymmentäkahdeksan kohtaa täyttyvät näkemilläsi taivailla."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Papan ini membagi sehari menjadi empat puluh delapan petak. Setiap kali kamu memotret langit, petak jam itu terisi warna aslinya."
+            "value" : "Warna langit yang kamu pandang tinggal di petak jamnya. Empat puluh delapan petak dalam sehari terisi langit yang kamu lihat."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tavla deler døgnet i førtiåtte plasser. Hver gang du fanger himmelen, fylles plassen for det klokkeslettet med den ekte fargen."
+            "value" : "Fargen på hver himmel du ser på, blir værende ved sitt klokkeslett. Døgnets førtiåtte plasser fylles med himlene du har sett."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Het bord deelt een dag op in achtenveertig plekken. Elke keer dat je de lucht vastlegt, vult de plek van dat tijdstip zich met de echte kleur."
+            "value" : "De kleur van elke lucht waar je naar kijkt, blijft op zijn tijdstip staan. De achtenveertig plekken van een dag vullen zich met de luchten die je zag."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Plansza dzieli dzień na czterdzieści osiem miejsc. Za każdym razem, gdy złapiesz niebo, miejsce tej godziny wypełnia się jego prawdziwym kolorem."
+            "value" : "Kolor nieba, na które patrzysz, zostaje przy swojej godzinie. Czterdzieści osiem miejsc dnia wypełnia się niebem, które widziałeś."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tavlan delar dygnet i fyrtioåtta platser. Varje gång du fångar himlen fylls platsen för det klockslaget med den äkta färgen."
+            "value" : "Färgen på varje himmel du tittar på stannar vid sitt klockslag. Dygnets fyrtioåtta platser fylls med himlarna du har sett."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Panel günü kırk sekiz yere böler. Gökyüzünü her yakaladığında o saatin yeri gerçek rengiyle dolar."
+            "value" : "Baktığın her gökyüzünün rengi kendi saatinde kalır. Günün kırk sekiz yeri, gördüğün gökyüzleriyle dolar."
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تقسم اللوحة اليوم إلى ثمانٍ وأربعين خانة. في كل مرة تصوّر فيها السماء، تمتلئ خانة ذلك الوقت بلونها الحقيقي."
+            "value" : "يبقى لون كل سماء تنظر إليها في خانة وقتها. تمتلئ خانات اليوم الثماني والأربعون بالسماوات التي رأيتها."
           }
         }
       }
@@ -100687,298 +100687,298 @@
         }
       }
     },
-    "이제 내 하늘을 담아 볼까요" : {
+    "하늘을 조금이라도 더 많이 봐요" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Now let's catch your own sky"
+            "value" : "Look at the sky a little more"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Now let's catch your own sky"
+            "value" : "Look at the sky a little more"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "さあ、自分の空を集めましょう"
+            "value" : "少しでも多く、空を見上げましょう"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "现在来收集你自己的天空吧"
+            "value" : "多看一眼天空吧"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "現在來收集你自己的天空吧"
+            "value" : "多看一眼天空吧"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Теперь соберите своё небо"
+            "value" : "Смотрите на небо чуть чаще"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ahora capta tu propio cielo"
+            "value" : "Mira el cielo un poco más"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jetzt fang deinen eigenen Himmel ein"
+            "value" : "Schau ein wenig öfter in den Himmel"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "À vous de capter votre ciel"
+            "value" : "Regardez le ciel un peu plus souvent"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ora cattura il tuo cielo"
+            "value" : "Guarda il cielo un po’ di più"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agora capte o seu próprio céu"
+            "value" : "Olhe para o céu um pouco mais"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ทีนี้มาเก็บท้องฟ้าของคุณเองกัน"
+            "value" : "มองท้องฟ้าให้มากขึ้นอีกสักนิด"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giờ hãy chụp bầu trời của riêng bạn"
+            "value" : "Hãy ngắm bầu trời nhiều hơn một chút"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Teď vyfoťte své vlastní nebe"
+            "value" : "Dívejte se na nebe o trochu častěji"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fang nu din egen himmel"
+            "value" : "Se lidt mere på himlen"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Τώρα φωτογράφισε τον δικό σου ουρανό"
+            "value" : "Κοίτα τον ουρανό λίγο περισσότερο"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nyt on sinun taivaasi vuoro"
+            "value" : "Katso taivasta vähän useammin"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sekarang tangkap langitmu sendiri"
+            "value" : "Pandanglah langit sedikit lebih sering"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fang nå din egen himmel"
+            "value" : "Se litt mer på himmelen"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Leg nu je eigen lucht vast"
+            "value" : "Kijk wat vaker naar de lucht"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Teraz złap własne niebo"
+            "value" : "Patrz w niebo trochę częściej"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fånga nu din egen himmel"
+            "value" : "Titta lite mer på himlen"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Şimdi kendi gökyüzünü yakala"
+            "value" : "Gökyüzüne biraz daha çok bak"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "والآن التقط سماءك أنت"
+            "value" : "انظر إلى السماء أكثر قليلًا"
           }
         }
       }
     },
-    "견본은 판에 남기지 않았어요. 판은 내가 찍은 하늘로만 채워져요." : {
+    "방금 그 하늘은 남기지 않았어요. 이곳은 내가 직접 올려다본 하늘로만 채워져요." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The sample wasn't kept. Your board fills only with skies you capture."
+            "value" : "That sky wasn't kept. This place fills only with skies you looked up at yourself."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The sample wasn't kept. Your board fills only with skies you capture."
+            "value" : "That sky wasn't kept. This place fills only with skies you looked up at yourself."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "見本はボードに残していません。ボードはあなたが撮った空だけで埋まります。"
+            "value" : "さっきの空は残していません。ここは、あなたが自分で見上げた空だけで埋まります。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "示例没有留在板上。板上只会有你亲手拍下的天空。"
+            "value" : "刚才那片天空没有留下。这里只会装下你亲自抬头望见的天空。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "範例沒有留在板上。板上只會有你親手拍下的天空。"
+            "value" : "剛才那片天空沒有留下。這裡只會裝下你親自抬頭望見的天空。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Пример не сохранён. Доска заполняется только небом, которое сняли вы."
+            "value" : "То небо не сохранено. Здесь остаётся только небо, на которое вы сами подняли глаза."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El ejemplo no se guardó. Tu tablero solo se llena con cielos que captes tú."
+            "value" : "Ese cielo no se guardó. Este lugar solo se llena con los cielos que tú mismo levantaste la vista para mirar."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das Beispiel wurde nicht behalten. Deine Tafel füllt sich nur mit Himmeln, die du selbst aufnimmst."
+            "value" : "Dieser Himmel wurde nicht behalten. Hier sammeln sich nur Himmel, zu denen du selbst aufgeschaut hast."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’exemple n’a pas été gardé. Votre tableau ne se remplit qu’avec les ciels que vous captez."
+            "value" : "Ce ciel n’a pas été gardé. Ici, il n’y a que les ciels vers lesquels vous avez vous-même levé les yeux."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’esempio non è stato salvato. La tua tavola si riempie solo dei cieli che catturi tu."
+            "value" : "Quel cielo non è stato salvato. Qui trovano posto solo i cieli verso cui hai alzato lo sguardo tu."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O exemplo não foi guardado. Seu quadro só se enche com céus que você captar."
+            "value" : "Aquele céu não foi guardado. Este lugar só se enche com os céus para os quais você mesmo olhou."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ไม่ได้เก็บตัวอย่างไว้ กระดานจะเต็มด้วยท้องฟ้าที่คุณถ่ายเองเท่านั้น"
+            "value" : "ท้องฟ้าเมื่อครู่ไม่ได้ถูกเก็บไว้ ที่นี่จะเต็มด้วยท้องฟ้าที่คุณเงยหน้ามองเองเท่านั้น"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ảnh mẫu không được lưu lại. Bảng chỉ được tô bằng những bầu trời bạn chụp."
+            "value" : "Bầu trời vừa rồi không được giữ lại. Nơi này chỉ đầy lên bằng những bầu trời chính bạn ngước nhìn."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukázka se neuložila. Vaše deska se plní jen nebem, které vyfotíte vy."
+            "value" : "To nebe se neuložilo. Tady zůstává jen nebe, ke kterému jste sami zvedli oči."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eksemplet blev ikke gemt. Din tavle fyldes kun med himle, du selv fanger."
+            "value" : "Den himmel blev ikke gemt. Her er der kun plads til himle, du selv har kigget op på."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το δείγμα δεν κρατήθηκε. Ο πίνακάς σου γεμίζει μόνο με ουρανούς που φωτογραφίζεις εσύ."
+            "value" : "Εκείνος ο ουρανός δεν κρατήθηκε. Εδώ μαζεύονται μόνο οι ουρανοί που σήκωσες εσύ το βλέμμα να δεις."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esimerkkiä ei tallennettu. Taulusi täyttyy vain itse kuvaamillasi taivailla."
+            "value" : "Sitä taivasta ei tallennettu. Tämä paikka täyttyy vain taivailla, joihin olet itse nostanut katseesi."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Contoh tadi tidak disimpan. Papanmu hanya terisi langit yang kamu potret sendiri."
+            "value" : "Langit tadi tidak disimpan. Tempat ini hanya terisi langit yang kamu sendiri tengadah memandangnya."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eksemplet ble ikke lagret. Tavla di fylles bare med himler du fanger selv."
+            "value" : "Den himmelen ble ikke lagret. Her er det bare plass til himler du selv har sett opp på."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Het voorbeeld is niet bewaard. Je bord vult zich alleen met luchten die je zelf vastlegt."
+            "value" : "Die lucht is niet bewaard. Hier komen alleen luchten waar je zelf naar omhoog hebt gekeken."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przykład nie został zapisany. Twoja plansza wypełnia się tylko niebem, które złapiesz sam."
+            "value" : "Tamto niebo nie zostało zapisane. To miejsce wypełnia się tylko niebem, na które sam podniosłeś wzrok."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Exemplet sparades inte. Din tavla fylls bara med himlar som du själv fångar."
+            "value" : "Den himlen sparades inte. Här finns bara himlar som du själv har tittat upp mot."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Örnek kaydedilmedi. Panelin yalnızca senin yakaladığın gökyüzleriyle dolar."
+            "value" : "O gökyüzü kaydedilmedi. Burası yalnızca senin başını kaldırıp baktığın gökyüzleriyle dolar."
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "لم نحتفظ بالنموذج. لا تمتلئ لوحتك إلا بالسماوات التي تصوّرها بنفسك."
+            "value" : "لم نحتفظ بتلك السماء. لا يمتلئ هذا المكان إلا بالسماوات التي رفعتَ نظرك إليها بنفسك."
           }
         }
       }

@@ -1,7 +1,9 @@
 import SwiftUI
 import UIKit
 
-/// The first launch, in three steps, and the first of them is the app itself.
+/// The first launch, in three steps, each opening with a question rather than
+/// an instruction: what colour is the sky, what colour was the sky I looked at,
+/// and then simply — look up a little more often.
 ///
 /// Nothing here explains the board in words before it has been seen working.
 /// A sample evening sky is put through the same code a real photograph goes
@@ -46,25 +48,17 @@ struct OnboardingView: View {
     var body: some View {
         VStack(spacing: 0) {
             header
-            ScrollView {
-                Group {
-                    switch step {
-                    case 0: tryIt
-                    case 1: board
-                    default: start
-                    }
-                }
-                .padding(.horizontal, 28)
-                .padding(.vertical, 24)
-                .frame(maxWidth: 520)
-                .frame(maxWidth: .infinity)
-                .transition(reduceMotion ? .opacity : .asymmetric(
-                    insertion: .move(edge: .trailing).combined(with: .opacity),
-                    removal: .move(edge: .leading).combined(with: .opacity)
-                ))
-                .id(step)
+            // Whole on one screen when it fits; scrolling only when it cannot
+            // (a small phone, or large text), so nothing is ever cut off.
+            ViewThatFits(in: .vertical) {
+                page.frame(maxHeight: .infinity)
+                ScrollView { page }
             }
-            .scrollBounceBehavior(.basedOnSize)
+            .transition(reduceMotion ? .opacity : .asymmetric(
+                insertion: .move(edge: .trailing).combined(with: .opacity),
+                removal: .move(edge: .leading).combined(with: .opacity)
+            ))
+            .id(step)
             footer
         }
         .background(Color(.systemBackground))
@@ -73,6 +67,20 @@ struct OnboardingView: View {
     }
 
     // MARK: - Frame
+
+    private var page: some View {
+        Group {
+            switch step {
+            case 0: tryIt
+            case 1: board
+            default: start
+            }
+        }
+        .padding(.horizontal, 24)
+        .padding(.vertical, 20)
+        .frame(maxWidth: 520)
+        .frame(maxWidth: .infinity)
+    }
 
     private var header: some View {
         HStack {
@@ -146,13 +154,14 @@ struct OnboardingView: View {
     }
 
     private func heading(_ title: LocalizedStringKey, _ detail: LocalizedStringKey) -> some View {
-        VStack(spacing: 10) {
+        VStack(spacing: 14) {
             Text(title)
-                .font(.title2.weight(.semibold))
+                .font(.title.weight(.bold))
                 .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
                 .accessibilityAddTraits(.isHeader)
             Text(detail)
-                .font(.body)
+                .font(.title3)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
@@ -164,14 +173,14 @@ struct OnboardingView: View {
     private var tryIt: some View {
         VStack(spacing: 28) {
             heading(
-                "하늘 한 장이 색 하나가 돼요",
-                "사진 속 하늘에서 가장 넓고 밝은 색을 꺼내 모아요. 먼저 이 저녁 하늘로 해 보세요."
+                "하늘색은 어떤 색일까요?",
+                "하늘은 한 번도 같은 색이었던 적이 없어요. 이 저녁 하늘은 어떤 색인지 꺼내 볼까요?"
             )
 
             Image("OnboardingSky")
                 .resizable()
                 .scaledToFit()
-                .frame(maxWidth: 280)
+                .frame(maxWidth: 250)
                 .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
                 .overlay(alignment: .bottomTrailing) {
                     // The colour grows out of the photograph it came from.
@@ -184,15 +193,18 @@ struct OnboardingView: View {
                             .transition(reduceMotion ? .opacity : .scale(scale: 0.3).combined(with: .opacity))
                     }
                 }
+                .padding(.bottom, 18)
                 .accessibilityLabel("견본 저녁 하늘 사진")
 
             if let sky {
                 let like = SkySimiles.nearest(to: sky.lab)
                 VStack(spacing: 6) {
                     Text(verbatim: like.isClose ? like.simile.name : String(localized: "굳이 말하자면 \(like.simile.name)"))
-                        .font(.headline)
+                        .font(.title2.weight(.semibold))
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
                     Text(verbatim: like.simile.note)
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
@@ -227,8 +239,8 @@ struct OnboardingView: View {
         let slot = Self.sampleSlot
         return VStack(spacing: 28) {
             heading(
-                "색은 찍은 시각의 자리에 앉아요",
-                "하루를 마흔여덟 자리로 나눈 판이에요. 하늘을 찍을 때마다 그 시각의 자리가 진짜 하늘색으로 채워져요."
+                "내가 바라본 하늘은 어떤 색이었을까요?",
+                "바라본 하늘의 색은 그 시각의 자리에 남아요. 하루 마흔여덟 자리가 내가 본 하늘로 채워져요."
             )
 
             MiniBoard(sky: landed ? sky?.rgb : nil, slot: slot.id, reduceMotion: reduceMotion)
@@ -236,7 +248,7 @@ struct OnboardingView: View {
                 .accessibilityLabel(Text("하루 판. \(slot.timeLabel) 자리에 견본 하늘이 앉았어요."))
 
             Text(verbatim: "\(slot.timeLabel) · \(slot.band)")
-                .font(.subheadline.weight(.medium))
+                .font(.body.weight(.medium))
                 .monospacedDigit()
                 .foregroundStyle(.secondary)
                 .opacity(landed ? 1 : 0)
@@ -256,16 +268,30 @@ struct OnboardingView: View {
     private var start: some View {
         VStack(spacing: 28) {
             heading(
-                "이제 내 하늘을 담아 볼까요",
-                "견본은 판에 남기지 않았어요. 판은 내가 찍은 하늘로만 채워져요."
+                "하늘을 조금이라도 더 많이 봐요",
+                "방금 그 하늘은 남기지 않았어요. 이곳은 내가 직접 올려다본 하늘로만 채워져요."
             )
 
-            Image(systemName: "sun.horizon.fill")
-                .font(.system(size: 64))
-                .symbolRenderingMode(.multicolor)
-                .padding(.top, 12)
+            DaySky()
                 .accessibilityHidden(true)
         }
+    }
+}
+
+/// One whole day of sky in a single band, midnight to midnight: the answer to
+/// "what colour is the sky" is that it is all of these.
+private struct DaySky: View {
+    private let day = SkyDay(date: .now, latitude: Place.fallback.latitude, longitude: Place.fallback.longitude)
+
+    var body: some View {
+        RoundedRectangle(cornerRadius: 22, style: .continuous)
+            .fill(LinearGradient(
+                colors: SkyBoard.slots.map { Color(day.clearSkyColour(of: $0)) },
+                startPoint: .leading,
+                endPoint: .trailing
+            ))
+            .frame(height: 132)
+            .frame(maxWidth: 340)
     }
 }
 
