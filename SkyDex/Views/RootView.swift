@@ -161,7 +161,7 @@ struct RootView: View {
         .task { decideOnboarding() }
         // 다른 기기의 하늘이 iCloud 로 내려오면 이미 쓰던 사람이다 — 안내는 조용히 닫는다.
         .onChange(of: firstSky.isEmpty) { _, empty in
-            guard !empty, !hasSeenOnboarding else { return }
+            guard !empty, !hasSeenOnboarding, !Self.forceOnboarding else { return }
             hasSeenOnboarding = true
             showOnboarding = false
         }
@@ -286,6 +286,10 @@ struct RootView: View {
     /// 새로 설치한 사람에게만 안내를 띄운다. 하늘이 이미 있거나 카메라 · 위치를 이미 물은 적이 있으면
     /// 쓰던 사람이니 본 것으로 적는다. 스크린샷 · 시험 실행에서는 띄우지도 적지도 않는다.
     private func decideOnboarding() {
+        #if DEBUG
+        // 실기기에서 보여 줄 때: 기록이 있어도 안내를 띄운다(디버그 빌드만).
+        if Self.forceOnboarding { showOnboarding = true; return }
+        #endif
         guard !hasSeenOnboarding else { return }
         #if DEBUG
         if ScreenshotDemo.isOn { return }
@@ -300,6 +304,15 @@ struct RootView: View {
         // Siri · 다른 앱에서 찍으러 바로 들어온 길이면 막지 않는다. 다음에 열 때 다시 본다.
         guard !showCamera, writingCard == nil else { return }
         showOnboarding = true
+    }
+
+    /// `-ForceOnboarding` 으로 켜면 쓰던 사람이어도 안내를 띄운다. 출시 빌드에서는 늘 거짓.
+    private static var forceOnboarding: Bool {
+        #if DEBUG
+        ProcessInfo.processInfo.arguments.contains("-ForceOnboarding")
+        #else
+        false
+        #endif
     }
 
     private func afterOnboarding() {
