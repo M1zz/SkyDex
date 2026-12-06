@@ -95,7 +95,12 @@ final class CloudSync {
     /// Safe to call only because reaching here means the mirroring delegate is
     /// already talking to this very container.
     private func checkAccount() async {
-        let status = try? await CKContainer(identifier: SkyDexApp.cloudContainer).accountStatus()
+        // Made off the main thread: `CKContainer(identifier:)` talks to cloudd
+        // synchronously, and at launch that wait was long enough to be a hang.
+        let identifier = SkyDexApp.cloudContainer
+        let status = await Task.detached(priority: .utility) {
+            try? await CKContainer(identifier: identifier).accountStatus()
+        }.value
         hasAccount = status == .available
         if inFlight == 0 { state = settled() }
     }
