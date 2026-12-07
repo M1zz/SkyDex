@@ -341,6 +341,7 @@ struct ArchiveView: View {
             } label: {
                 Text("\(feature.tier.title) 보기", comment: "Button on a locked screen: see this tier")
                     .font(.body.weight(.semibold))
+                    .foregroundStyle(Color("SkyOnNoon"))
                     .frame(maxWidth: .infinity, minHeight: 30)
             }
             .buttonStyle(.borderedProminent)

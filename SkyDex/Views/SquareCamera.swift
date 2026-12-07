@@ -299,6 +299,7 @@ struct SquareCameraView: View {
                 .multilineTextAlignment(.center)
             Button(actionTitle, action: action)
                 .buttonStyle(.borderedProminent)
+                .foregroundStyle(Color("SkyOnNoon"))
                 .padding(.top, 4)
         }
         .padding(28)

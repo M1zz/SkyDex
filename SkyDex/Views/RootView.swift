@@ -353,12 +353,12 @@ private struct BarButton: ButtonStyle {
 
     private var foreground: AnyShapeStyle {
         if subdued { return AnyShapeStyle(.white.opacity(prominent ? 0.8 : 0.6)) }
-        return prominent ? AnyShapeStyle(.white) : AnyShapeStyle(Color.accentColor)
+        return prominent ? AnyShapeStyle(Color("SkyOnNoon")) : AnyShapeStyle(Color("AccentColor"))
     }
 
     private var background: AnyShapeStyle {
         if subdued { return AnyShapeStyle(.white.opacity(prominent ? 0.2 : 0.13)) }
-        return prominent ? AnyShapeStyle(Color.accentColor) : AnyShapeStyle(.fill.tertiary)
+        return prominent ? AnyShapeStyle(Color("AccentColor")) : AnyShapeStyle(.fill.tertiary)
     }
 
     func makeBody(configuration: Configuration) -> some View {

@@ -46,7 +46,7 @@ struct PaywallView: View {
                     if let message = plans.failureMessage, !plans.products.isEmpty {
                         Label(message, systemImage: "exclamationmark.triangle")
                             .font(.body)
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(Color("SkyDusk"))
                     }
                     legal
                 }
@@ -123,7 +123,7 @@ struct PaywallView: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(14)
-        .background(Color.accentColor.opacity(0.1), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .background(Color("AccentColor").opacity(0.1), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
     }
 
     // MARK: 칸
@@ -204,9 +204,10 @@ struct PaywallView: View {
         } label: {
             Group {
                 if plans.isWorking {
-                    ProgressView().tint(.white)
+                    ProgressView().tint(Color("SkyOnNoon"))
                 } else {
                     Text(title).font(.body.weight(.semibold))
+                        .foregroundStyle(Color("SkyOnNoon"))
                 }
             }
             .frame(maxWidth: .infinity, minHeight: 30)
@@ -294,7 +295,7 @@ struct PaywallView: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .background {
                 shape.fill(Color(.secondarySystemBackground))
-                shape.strokeBorder(highlighted ? Color.accentColor : .clear, lineWidth: 2)
+                shape.strokeBorder(highlighted ? Color("AccentColor") : .clear, lineWidth: 2)
             }
     }
 
@@ -306,10 +307,10 @@ struct PaywallView: View {
             if current {
                 Text("지금 쓰는 칸")
                     .font(.body.weight(.semibold))
-                    .foregroundStyle(Color.accentColor)
+                    .foregroundStyle(Color("AccentColor"))
                     .padding(.horizontal, 8)
                     .padding(.vertical, 2)
-                    .background(Color.accentColor.opacity(0.12), in: Capsule())
+                    .background(Color("AccentColor").opacity(0.12), in: Capsule())
             }
             Spacer(minLength: 0)
         }
@@ -332,14 +333,14 @@ struct PaywallView: View {
             }
             .fixedSize(horizontal: false, vertical: true)
         } icon: {
-            Image(systemName: icon).foregroundStyle(Color.accentColor)
+            Image(systemName: icon).foregroundStyle(Color("AccentColor"))
         }
         .font(.body)
         .padding(.vertical, highlighted ? 6 : 0)
         .padding(.horizontal, highlighted ? 8 : 0)
         .background {
             if highlighted {
-                RoundedRectangle(cornerRadius: 12, style: .continuous).fill(Color.accentColor.opacity(0.08))
+                RoundedRectangle(cornerRadius: 12, style: .continuous).fill(Color("AccentColor").opacity(0.08))
             }
         }
     }
@@ -491,16 +492,16 @@ struct PlanTermPicker: View {
                     Text(price).font(.body).monospacedDigit()
                 }
                 .multilineTextAlignment(.center)
-                .foregroundStyle(selected ? Color.accentColor : .primary)
+                .foregroundStyle(selected ? Color("AccentColor") : .primary)
                 .frame(maxWidth: .infinity, minHeight: 44)
                 .padding(.vertical, 8)
                 .background(
                     RoundedRectangle(cornerRadius: 14, style: .continuous)
-                        .fill(selected ? Color.accentColor.opacity(0.12) : Color(.systemBackground))
+                        .fill(selected ? Color("AccentColor").opacity(0.12) : Color(.systemBackground))
                 )
                 .overlay(
                     RoundedRectangle(cornerRadius: 14, style: .continuous)
-                        .strokeBorder(selected ? Color.accentColor : Color.secondary.opacity(0.3), lineWidth: selected ? 1.5 : 1)
+                        .strokeBorder(selected ? Color("AccentColor") : Color.secondary.opacity(0.3), lineWidth: selected ? 1.5 : 1)
                 )
                 .contentShape(Rectangle())
             }
@@ -591,7 +592,7 @@ struct PlanComparisonTable: View {
         case .yes:
             Image(systemName: "checkmark")
                 .font(.body.weight(.semibold))
-                .foregroundStyle(.green)
+                .foregroundStyle(Color("SkyClear"))
                 .accessibilityLabel(Text(verbatim: "\(tier): \(String(localized: "포함"))"))
         case .no:
             Image(systemName: "minus")

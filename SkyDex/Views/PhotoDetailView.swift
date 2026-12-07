@@ -139,7 +139,7 @@ struct PhotoDetailView: View {
                             Image(systemName: "checkmark.circle.fill")
                                 .font(.title2)
                                 .symbolRenderingMode(.palette)
-                                .foregroundStyle(.white, .green)
+                                .foregroundStyle(Color("SkyOnNoon"), Color("SkyClear"))
                                 .transition(.scale(scale: 0.4).combined(with: .opacity))
                         } else {
                             Text("닫기")

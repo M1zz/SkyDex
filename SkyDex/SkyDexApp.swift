@@ -27,6 +27,8 @@ struct SkyDexApp: App {
     var body: some Scene {
         WindowGroup {
             RootView()
+                // 앱 색(AccentColor)을 직접 단다. 없으면 이 기기에서 시스템 파랑으로 나왔다.
+                .tint(Color("AccentColor"))
                 // 아랍어에서는 숫자 0-9 · 그레고리력. 다른 언어는 기기 그대로 (→ Support/SkyLocale.swift).
                 .environment(\.locale, SkyLocale.current)
                 .environment(\.calendar, SkyLocale.calendar)

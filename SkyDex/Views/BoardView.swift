@@ -717,7 +717,7 @@ private struct WrittenBubble: View {
     /// legible on a photograph without becoming the loudest thing on the screen.
     /// A blue bubble gives that up on purpose: it is the one thing on this
     /// screen a person said, and a message is allowed to look like a message.
-    static let blue = Color(red: 0.11, green: 0.53, blue: 1)
+    static let blue = Color("SkyBubble")
 
     private func type() async {
         guard !characters.isEmpty else { return }
