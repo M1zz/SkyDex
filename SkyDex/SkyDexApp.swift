@@ -65,7 +65,6 @@ struct SkyDexApp: App {
         #if DEBUG
         if ScreenshotDemo.isOn { return ScreenshotDemo.makeContainer() }
         #endif
-        prepareStoreDirectory()
         settleCloudDefault()
 
         // 1. iCloud, unless it was turned off in the settings. Rows already on
@@ -81,11 +80,11 @@ struct SkyDexApp: App {
         //    build, a container that was never provisioned — every one of those
         //    is a reason not to sync and none of them is a reason to touch a
         //    photograph. This is what the app was before iCloud existed.
-        if let local = try? ModelContainer(for: SkyEntry.self) { return local }
+        if let local = try? ModelContainer(for: SkyEntry.self, configurations: localConfiguration) { return local }
 
         // 3. Only now is the store itself the suspect.
         archiveStore()
-        if let fresh = try? ModelContainer(for: SkyEntry.self) { return fresh }
+        if let fresh = try? ModelContainer(for: SkyEntry.self, configurations: localConfiguration) { return fresh }
 
         // 4. Last resort: run without persistence rather than not at all — and say so.
         return StoreFallback.memoryContainer(
@@ -102,8 +101,12 @@ struct SkyDexApp: App {
     /// entitlement fails at step 1 and falls through to the local store, instead
     /// of quietly syncing somewhere unintended.
     private static let cloudConfiguration = ModelConfiguration(
+        url: StoreLocation.url,
         cloudKitDatabase: .private(cloudContainer)
     )
+
+    /// Steps 2 and 3: the same file, with SwiftData's default sync setting.
+    private static let localConfiguration = ModelConfiguration(url: StoreLocation.url)
 
     /// Named in one place: the configuration opens it, and `CloudSync` asks it
     /// whether there is an account to sync with.
@@ -157,30 +160,11 @@ struct SkyDexApp: App {
     /// the store simply opens on this phone without syncing, as step 2 does.
     private static var proOpenAtLaunch: Bool { SkySnapshot.proOpen ?? true }
 
-    /// Where `default.store` actually is.
-    ///
-    /// `ModelConfiguration` picks up an app group on its own when the
-    /// entitlements name one, so the store is not in the app's own Application
-    /// Support — it is in the shared container, which is also why the widgets'
-    /// entitlement has to keep naming the same group.
+    /// Where `default.store` is: the app's own Application Support, not the
+    /// app group — a locked file in a shared container gets a suspended app
+    /// killed with `0xdead10cc` (→ Support/StoreLocation.swift).
     private static var storeDirectory: URL {
-        let shared = FileManager.default
-            .containerURL(forSecurityApplicationGroupIdentifier: SkySnapshot.group)?
-            .appending(path: "Library/Application Support", directoryHint: .isDirectory)
-        return shared ?? URL.applicationSupportDirectory
-    }
-
-    /// iOS creates the group container but nothing inside it. On a fresh
-    /// install the folder the store wants does not exist yet, so the first
-    /// `addPersistentStore` fails with a page of sandbox complaints before Core
-    /// Data's own recovery makes the folder and retries. It does recover — but
-    /// a launch that prints a stack of `error:` lines and works anyway is a
-    /// launch nobody can read the real faults out of. One `mkdir` removes it.
-    private static func prepareStoreDirectory() {
-        try? FileManager.default.createDirectory(
-            at: storeDirectory,
-            withIntermediateDirectories: true
-        )
+        StoreLocation.url.deletingLastPathComponent()
     }
 
     private static func archiveStore() {
