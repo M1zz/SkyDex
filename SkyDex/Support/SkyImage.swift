@@ -33,6 +33,25 @@ enum SkyImage {
         let thumbnail: Data
     }
 
+    /// What a sky is stored as: its colour and the two sizes. Shared by the
+    /// shutter, the library picker and Shortcuts, so a sky is the same sky
+    /// whichever way it came in.
+    struct Developed: Sendable {
+        let rgb: RGB
+        let lab: Lab
+        let photo: Data?
+        let thumbnail: Data?
+    }
+
+    /// Pure work on bytes — call it off the main thread.
+    nonisolated static func develop(_ data: Data) -> Developed {
+        let prepared = prepare(data: data)
+        let grey = RGB(r: 0.5, g: 0.5, b: 0.5)
+        let colour: (rgb: RGB, lab: Lab) = prepared
+            .map { SkyColorExtractor.skyColor(from: $0.square) } ?? (grey, Lab(grey))
+        return Developed(rgb: colour.rgb, lab: colour.lab, photo: prepared?.photo, thumbnail: prepared?.thumbnail)
+    }
+
     static func prepare(data: Data) -> Prepared? {
         guard let source = CGImageSourceCreateWithData(
             data as CFData,

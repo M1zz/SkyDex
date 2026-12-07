@@ -1,3 +1,4 @@
+import AppIntents
 import SwiftUI
 import WidgetKit
 
@@ -13,6 +14,35 @@ struct SkyDexWidgets: WidgetBundle {
     var body: some Widget {
         BoardWidget()
         TodaySkyWidget()
+        if #available(iOS 18.0, *) {
+            SkyCameraControl()
+        }
+    }
+}
+
+/// One tap from Control Center or the Lock Screen to the camera. Taking a sky
+/// is free, so unlike the two widgets this is never locked.
+@available(iOS 18.0, *)
+struct OpenSkyCameraIntent: AppIntent {
+    static let title = LocalizedStringResource("하늘 찍기", comment: "Control: open the camera to capture the sky")
+    static let isDiscoverable = false
+
+    func perform() async throws -> some IntentResult & OpensIntent {
+        // The app's own hand-off for "a sky now" (RootView.onOpenURL) — it opens the camera.
+        .result(opensIntent: OpenURLIntent(URL(string: "skydex://handoff/capture")!))
+    }
+}
+
+@available(iOS 18.0, *)
+struct SkyCameraControl: ControlWidget {
+    var body: some ControlWidgetConfiguration {
+        StaticControlConfiguration(kind: "com.leeo.SkyDex.Capture") {
+            ControlWidgetButton(action: OpenSkyCameraIntent()) {
+                Label("하늘 찍기", systemImage: "camera")
+            }
+        }
+        .displayName("하늘 찍기")
+        .description("카메라를 열어 지금 하늘을 찍습니다.")
     }
 }
 
