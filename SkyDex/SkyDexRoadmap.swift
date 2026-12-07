@@ -18,6 +18,8 @@ import LeeoKit
 extension SkyDexSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // MARK: 다음에 만들어요
+        // 새 화면 짜임. 꺼져 있고, 설정 ▸ 앞으로 만들 기능에서 미리 켜 볼 수 있다(-leeo.preview.design.new YES).
+        .newDesign(),
         .init(id: "a11y.voiceover", status: .building,
               title: NSLocalizedString("VoiceOver로 더 편하게", comment: "Roadmap item: better VoiceOver support"),
               detail: NSLocalizedString("화면 읽기 기능이 단추와 하늘 칸을 빠짐없이, 알맞은 순서로 읽어 줘요.", comment: "Roadmap item detail: better VoiceOver support")),

@@ -1,3 +1,4 @@
+import LeeoKit
 import SwiftData
 import SwiftUI
 
@@ -36,6 +37,9 @@ struct RepeatView: View {
     /// Open one, the same way everything else in the archive opens.
     let onSelect: (SkyEntry) -> Void
 
+    /// 새 짜임: 머리 설명과 줄마다의 시간대 이름 · 날 수를 뺀다. 줄 자체가 말한다.
+    @AppStorage(LeeoPreview.key("design.new")) private var plain = false
+
     private var rows: [SlotRun] { RepeatView.runs(of: entries) }
 
     /// The two most alike skies ever taken at the same time of day.
@@ -52,7 +56,7 @@ struct RepeatView: View {
             } else {
                 ScrollView {
                     LazyVStack(alignment: .leading, spacing: 26) {
-                        preamble
+                        if !plain { preamble }
                         ForEach(rows) { row in
                             run(row)
                         }
@@ -100,14 +104,16 @@ struct RepeatView: View {
                 Text(row.slot.timeLabel)
                     .font(.subheadline.weight(.medium))
                     .monospacedDigit()
-                Text(row.slot.band)
-                    .font(.caption2)
-                    .foregroundStyle(.tertiary)
-                Spacer()
-                Text("\(row.entries.count)일")
-                    .font(.caption2)
-                    .monospacedDigit()
-                    .foregroundStyle(.tertiary)
+                if !plain {
+                    Text(row.slot.band)
+                        .font(.caption2)
+                        .foregroundStyle(.tertiary)
+                    Spacer()
+                    Text("\(row.entries.count)일")
+                        .font(.caption2)
+                        .monospacedDigit()
+                        .foregroundStyle(.tertiary)
+                }
             }
 
             HStack(spacing: 3) {

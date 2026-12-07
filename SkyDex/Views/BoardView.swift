@@ -61,6 +61,10 @@ struct BoardView: View {
     /// know whether it is standing on paper or on a photograph.
     @Binding var reading: ReadingSky?
 
+    /// 새 짜임(설정 ▸ 앞으로 만들 기능 ▸ 새 디자인). 판은 껍데기의 내비게이션 안에 서고
+    /// (찍기 · 기록 단추는 시스템 도구 막대가 그린다), 판 둘레의 글은 줄어든다. 판 자체는 같다.
+    var plain = false
+
     /// Ascending, so building the map leaves the most recent capture in each
     /// slot: shooting the same half-hour again replaces the bead rather than
     /// being locked out by a first attempt you did not like.
@@ -226,9 +230,13 @@ struct BoardView: View {
         )
 
         return VStack(alignment: .leading, spacing: 5) {
-            Text(like.isClose ? "말로 하면" : "굳이 말하자면")
-                .font(.caption2)
-                .foregroundStyle(.white.opacity(0.55))
+            // 새 짜임에서는 색 이름 · 한 줄 · 찍은 때만 남긴다. 출처 있는 이름과 색 번호는
+            // 이 글을 누르면 열리는 카드에 그대로 있다.
+            if !plain {
+                Text(like.isClose ? "말로 하면" : "굳이 말하자면")
+                    .font(.caption2)
+                    .foregroundStyle(.white.opacity(0.55))
+            }
 
             HStack(alignment: .firstTextBaseline, spacing: 7) {
                 Text(like.simile.name)
@@ -247,25 +255,29 @@ struct BoardView: View {
             // The word with a source behind it, kept but demoted. The picture
             // is what a person reads at a glance; the name is what they go
             // looking for later.
-            HStack(spacing: 5) {
-                Text(named.isClose ? "이름은" : "가장 가까운 이름은")
-                Text(named.name.name)
-                Text(named.name.origin.title)
-                    .padding(.horizontal, 5)
-                    .padding(.vertical, 1)
-                    .background(.white.opacity(0.14), in: Capsule())
+            if !plain {
+                HStack(spacing: 5) {
+                    Text(named.isClose ? "이름은" : "가장 가까운 이름은")
+                    Text(named.name.name)
+                    Text(named.name.origin.title)
+                        .padding(.horizontal, 5)
+                        .padding(.vertical, 1)
+                        .background(.white.opacity(0.14), in: Capsule())
+                }
+                .font(.caption2)
+                .foregroundStyle(.white.opacity(0.66))
+                .padding(.top, 2)
             }
-            .font(.caption2)
-            .foregroundStyle(.white.opacity(0.66))
-            .padding(.top, 2)
 
             HStack(spacing: 6) {
                 Text(sky.entry.capturedAt, format: .dateTime.month().day().hour().minute())
                 Text("·")
                 Text(sky.slot.band)
-                Text("·")
-                Text(sky.entry.hex)
-                    .monospaced()
+                if !plain {
+                    Text("·")
+                    Text(sky.entry.hex)
+                        .monospaced()
+                }
                 if sameColour > 1 {
                     Text("·")
                     // The bead holds more than the one sky showing. The list is
@@ -285,7 +297,8 @@ struct BoardView: View {
         .padding(.vertical, 20)
         // The board runs under the bar, so words at the bottom have to stand
         // clear of the shutter rather than trust the layout to do it.
-        .padding(.bottom, 88)
+        // 새 짜임에서는 시스템 도구 막대가 안전 영역을 이미 비워 준다.
+        .padding(.bottom, plain ? 8 : 88)
         // Ground for the words, drawn over the beads.
         //
         // The grid is six across and eight down, so on a phone it fills nearly
@@ -445,7 +458,18 @@ struct BoardView: View {
     }
 
     var body: some View {
-        NavigationStack {
+        if plain {
+            // 껍데기(RootView)의 NavigationStack 안에 선다.
+            board
+        } else {
+            NavigationStack {
+                board
+                    .toolbar(.hidden, for: .navigationBar)
+            }
+        }
+    }
+
+    private var board: some View {
             GeometryReader { area in
                 let diameter = beadDiameter(in: area.size)
                 // The marked slot has to move with the clock, and so does the
@@ -592,7 +616,6 @@ struct BoardView: View {
                     }
                 }
             }
-            .toolbar(.hidden, for: .navigationBar)
             .task(id: hasSeenOnboarding) {
                 if hasSeenOnboarding { place.refresh() }
             }
@@ -639,9 +662,8 @@ struct BoardView: View {
             }
             // This one stays a sheet: it is a note about a slot, not a sky.
             .sheet(item: $tappedEmpty) { slot in
-                EmptySlotSheet(slot: slot, place: place)
+                EmptySlotSheet(slot: slot, place: place, plain: plain)
             }
-        }
     }
 }
 
@@ -891,6 +913,9 @@ private struct EmptySlotSheet: View {
     let slot: SkySlot
     let place: Place
 
+    /// 새 짜임: 시각 · 색 이름 · 규칙 한 줄만. 색이 왜 그 자리에 있는지와 맑은 날 곡선 설명은 뺀다.
+    var plain = false
+
     @Environment(\.dismiss) private var dismiss
 
     /// Today's sky here. A sheet is open for a moment, so it does not need to
@@ -980,13 +1005,16 @@ private struct EmptySlotSheet: View {
                     // today's sky. The arrangement still has a reason, it is
                     // short enough to say, and an empty slot is exactly where
                     // somebody is standing when they wonder.
+                    if !plain {
                     Text("판의 마흔여덟 색은 하루가 지나가는 색의 길을 따라 놓여 있습니다. 한밤에서 시작해 여명, 낮의 파랑, 노을, 다시 밤. 이 색은 그 길에서 \(slot.band)에 해당해 여기 앉아 있습니다.")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                         .multilineTextAlignment(.center)
                         .padding(.top, 2)
+                    }
                 }
 
+                if !plain {
                 Divider().padding(.horizontal, 40)
 
                 // And then the curve itself, unrounded — the bead above is the
@@ -1004,6 +1032,7 @@ private struct EmptySlotSheet: View {
                         .multilineTextAlignment(.center)
                 }
                 }
+                }
                 .padding(28)
                 .frame(maxWidth: .infinity)
             }
@@ -1016,7 +1045,7 @@ private struct EmptySlotSheet: View {
         }
         // Taller than it was: the slot now explains itself rather than printing
         // two hex codes, and it scrolls so a larger type size does not clip it.
-        .presentationDetents([.height(560), .large])
+        .presentationDetents(plain ? [.medium, .large] : [.height(560), .large])
     }
 }
 

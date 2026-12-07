@@ -18,6 +18,13 @@ struct ArchiveView: View {
     @Query(sort: \SkyEntry.capturedAt, order: .reverse) private var entries: [SkyEntry]
     @Environment(\.modelContext) private var context
 
+    /// 새 짜임에서는 판 위로 올라오는 시트다. 그때만 닫기 단추를 단다(쓸어내려도 닫힌다).
+    var closable = false
+    @Environment(\.dismiss) private var dismiss
+
+    /// 새 짜임(설정 ▸ 앞으로 만들 기능 ▸ 새 디자인): 줄 · 묶음 머리의 숫자와 늘 떠 있는 상태 글을 뺀다.
+    @AppStorage(LeeoPreview.key("design.new")) private var plain = false
+
     @State private var selected: SkyEntry?
     #if DEBUG
     @State private var showingSettings = ScreenshotDemo.screen == "settings"
@@ -43,14 +50,22 @@ struct ArchiveView: View {
     }
 
     var body: some View {
-        NavigationStack {
+        NavigationStack { archive }
+    }
+
+    private var archive: some View {
             Group {
                 if entries.isEmpty {
-                    ContentUnavailableView(
-                        "아직 모은 하늘이 없어요",
-                        systemImage: "list.bullet",
-                        description: Text("밖을 한 번 올려다보는 것으로 시작합니다.")
-                    )
+                    if plain {
+                        // 비어 있다는 사실만. 무엇을 하라고 덧붙이지 않는다.
+                        ContentUnavailableView("아직 모은 하늘이 없어요", systemImage: "list.bullet")
+                    } else {
+                        ContentUnavailableView(
+                            "아직 모은 하늘이 없어요",
+                            systemImage: "list.bullet",
+                            description: Text("밖을 한 번 올려다보는 것으로 시작합니다.")
+                        )
+                    }
                 } else if showing == .palette {
                     if plans.allows(.palette) {
                         palette
@@ -100,12 +115,15 @@ struct ArchiveView: View {
                         // it" gets asked, so this is where it is answered — and
                         // it answers with a fact, not a promise: what iCloud
                         // last agreed to, and when.
-                        Section {
-                            EmptyView()
-                        } footer: {
-                            Text(CloudSync.shared.line)
-                                .font(.footnote)
-                                .foregroundStyle(.secondary)
+                        // 새 짜임에서는 뺀다. 같은 줄이 설정 ▸ 보관 아래에 있다.
+                        if !plain {
+                            Section {
+                                EmptyView()
+                            } footer: {
+                                Text(CloudSync.shared.line)
+                                    .font(.footnote)
+                                    .foregroundStyle(.secondary)
+                            }
                         }
                     }
                     .scrollContentBackground(.hidden)
@@ -134,6 +152,11 @@ struct ArchiveView: View {
                 // Always, including on an empty archive: the way to say
                 // something to whoever wrote this cannot depend on having
                 // collected something first.
+                if closable {
+                    ToolbarItem(placement: .cancellationAction) {
+                        Button("닫기", systemImage: "xmark") { dismiss() }
+                    }
+                }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {
                         showingSettings = true
@@ -157,7 +180,6 @@ struct ArchiveView: View {
                 PhotoDetailView(entry: entry)
                     .foldConfined()
             }
-        }
     }
 
     private var grouped: [(key: String, value: [SkyEntry])] {
@@ -192,10 +214,12 @@ struct ArchiveView: View {
                                 .font(.subheadline.weight(.medium))
                                 .foregroundStyle(.secondary)
                             Spacer()
-                            Text("\(group.entries.count)")
-                                .font(.caption2)
-                                .monospacedDigit()
-                                .foregroundStyle(.secondary)
+                            if !plain {
+                                Text("\(group.entries.count)")
+                                    .font(.caption2)
+                                    .monospacedDigit()
+                                    .foregroundStyle(.secondary)
+                            }
                         }
                         .padding(.horizontal, 3)
 
@@ -406,10 +430,13 @@ struct ArchiveView: View {
                     .lineLimit(1)
             }
             Spacer()
-            Text(entry.hex)
-                .font(.caption2)
-                .monospaced()
-                .foregroundStyle(.secondary)
+            // 색 번호는 카드에 있다. 새 짜임의 줄은 사진 · 찍은 때 · 한 줄.
+            if !plain {
+                Text(entry.hex)
+                    .font(.caption2)
+                    .monospaced()
+                    .foregroundStyle(.secondary)
+            }
         }
     }
 
