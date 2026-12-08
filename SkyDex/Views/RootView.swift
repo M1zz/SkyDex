@@ -422,6 +422,8 @@ struct RootView: View {
         )
         context.insert(entry)
         LeeoAnalyticsCenter.track(.custom(name: "sky_saved", parameters: [:]))
+        // 하늘 하나를 담았다 — 리뷰를 물어도 되는 때의 근거 (LeeoKit)
+        LeeoEngagement.shared.registerSignificantEvent()
 
         // A capture taken from the archive has no bead to pulse, so go and show
         // the board it just landed on.
