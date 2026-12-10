@@ -9,6 +9,183 @@
 영어는 한국어를 옮긴 문장이 아니라 그 언어로 다시 쓴 문장이되,
 항목 수와 순서는 한국어와 맞춘다.
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+처음 열면 세 단계로 쉽게 시작해요
+Siri에게 가장 최근 하늘 색을 물어보세요
+색이 더 잘 구분되게 다듬었어요
+실행 직후 멈추던 문제를 고쳤어요
+
+### App Store (en-US, en-US)
+
+A simple three-step start on first launch
+Ask Siri for your latest sky color
+Colors are now easier to tell apart
+Fixed a freeze right after launch
+
+### App Store (en-GB)
+
+A simple three-step start on first launch
+Ask Siri for your latest sky colour
+Colours are now easier to tell apart
+Fixed a freeze right after launch
+
+### App Store (ja, ja)
+
+初回は3つのステップで簡単に始められます
+最新の空の色をSiriに聞けます
+色がより見分けやすくなりました
+起動直後に固まる問題を直しました
+
+### App Store (zh-Hans, zh-Hans)
+
+首次打开时，三步轻松上手
+可以问 Siri 最近一次的天空颜色
+颜色更容易区分了
+修复了启动后卡住的问题
+
+### App Store (zh-Hant, zh-Hant)
+
+首次開啟時，三步輕鬆上手
+可以問 Siri 最近一次的天空顏色
+顏色更容易分辨了
+修正了啟動後卡住的問題
+
+### App Store (Russian, ru)
+
+Простое начало в три шага при запуске
+Спросите Siri о последнем цвете неба
+Цвета стало легче различать
+Исправлено зависание после запуска
+
+### App Store (es-MX, es-MX)
+
+Empieza fácil en tres pasos
+Pregunta a Siri tu último color del cielo
+Los colores se distinguen mejor
+Corregido un bloqueo al abrir la app
+
+### App Store (de-DE, de-DE)
+
+Einfacher Start in drei Schritten
+Frag Siri nach deiner neuesten Himmelsfarbe
+Farben sind leichter zu unterscheiden
+Hänger direkt nach dem Start behoben
+
+### App Store (fr-FR, fr-FR)
+
+Un démarrage simple en trois étapes
+Demandez à Siri votre dernière couleur du ciel
+Les couleurs se distinguent mieux
+Correction d'un blocage au lancement
+
+### App Store (Italian, it)
+
+Un inizio semplice in tre passaggi
+Chiedi a Siri l'ultimo colore del cielo
+I colori si distinguono meglio
+Risolto un blocco all'avvio
+
+### App Store (pt-BR, pt-BR)
+
+Comece fácil em três passos
+Pergunte à Siri a última cor do céu
+As cores ficaram mais fáceis de distinguir
+Corrigido um travamento ao abrir
+
+### App Store (Thai, th)
+
+เริ่มใช้ง่าย ๆ ใน 3 ขั้นตอนเมื่อเปิดครั้งแรก
+ถาม Siri ถึงสีท้องฟ้าล่าสุดของคุณ
+แยกแยะสีได้ง่ายขึ้น
+แก้อาการค้างหลังเปิดแอป
+
+### App Store (Vietnamese, vi)
+
+Bắt đầu dễ dàng với ba bước đầu tiên
+Hỏi Siri màu trời gần nhất của bạn
+Màu sắc dễ phân biệt hơn
+Sửa lỗi đứng máy ngay khi mở
+
+### App Store (Czech, cs)
+
+Snadný začátek ve třech krocích
+Zeptejte se Siri na poslední barvu nebe
+Barvy se teď snáz rozliší
+Opraveno zamrznutí po spuštění
+
+### App Store (Danish, da)
+
+Nem start i tre trin
+Spørg Siri om din seneste himmelfarve
+Farverne er nemmere at skelne
+Rettet en fastfrysning ved start
+
+### App Store (Greek, el)
+
+Εύκολο ξεκίνημα σε τρία βήματα
+Ρωτήστε τη Siri το πιο πρόσφατο χρώμα ουρανού
+Τα χρώματα ξεχωρίζουν πιο εύκολα
+Διορθώθηκε πάγωμα αμέσως μετά το άνοιγμα
+
+### App Store (Finnish, fi)
+
+Helppo aloitus kolmessa vaiheessa
+Kysy Siriltä viimeisin taivaan värisi
+Värit on helpompi erottaa
+Korjattu jumiutuminen käynnistyksessä
+
+### App Store (Indonesian, id)
+
+Mulai mudah dalam tiga langkah
+Tanyakan warna langit terbaru ke Siri
+Warna kini lebih mudah dibedakan
+Memperbaiki macet setelah dibuka
+
+### App Store (Norwegian, nb)
+
+Enkel start i tre steg
+Spør Siri om den nyeste himmelfargen
+Fargene er lettere å skille
+Fikset frysing rett etter oppstart
+
+### App Store (nl-NL, nl-NL)
+
+Makkelijk starten in drie stappen
+Vraag Siri naar je nieuwste hemelkleur
+Kleuren zijn beter te onderscheiden
+Vastlopen direct na opstarten verholpen
+
+### App Store (Polish, pl)
+
+Łatwy start w trzech krokach
+Zapytaj Siri o ostatni kolor nieba
+Kolory łatwiej teraz rozróżnić
+Naprawiono zawieszanie po uruchomieniu
+
+### App Store (Swedish, sv)
+
+Enkel start i tre steg
+Fråga Siri om din senaste himmelsfärg
+Färgerna är lättare att skilja åt
+Åtgärdat frysning direkt vid start
+
+### App Store (Turkish, tr)
+
+İlk açılışta üç adımda kolay başlangıç
+Son gökyüzü renginizi Siri'ye sorun
+Renkler artık daha kolay ayırt ediliyor
+Açılıştan hemen sonraki donma giderildi
+
+### App Store (Arabic, ar)
+
+بداية سهلة في ثلاث خطوات
+اسأل Siri عن أحدث لون للسماء
+أصبح تمييز الألوان أسهل
+إصلاح التجمّد فور فتح التطبيق
+
 ## 1.0.6
 
 ### 앱스토어 (한국어, ko)
