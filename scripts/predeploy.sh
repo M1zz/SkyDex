@@ -20,7 +20,22 @@ fi
 
 PROJECT="SkyDex.xcodeproj"
 SCHEME="${SCHEME:-SkyDex}"
-DESTINATION="platform=iOS Simulator,name=iPhone 17 Pro"
+# 시뮬레이터 이름을 박아 두면 그 기기가 사라질 때 깨진다 — 가장 최신 iOS 런타임의 iPhone 을 고른다
+SIM_ID="$(xcrun simctl list devices available --json | python3 -c '
+import json, re, sys
+best = None
+for runtime, devices in json.load(sys.stdin)["devices"].items():
+    m = re.search(r"iOS-(\d+)-(\d+)", runtime)
+    if not m:
+        continue
+    v = (int(m.group(1)), int(m.group(2)))
+    for d in devices:
+        if d.get("isAvailable") and d.get("name", "").startswith("iPhone"):
+            if best is None or v > best[0]:
+                best = (v, d["udid"])
+print(best[1] if best else "")
+')"
+DESTINATION="platform=iOS Simulator,id=$SIM_ID"
 
 if xcodebuild -project "$PROJECT" -list 2>/dev/null | sed -n '/Targets:/,/^$/p' | grep -qi "tests"; then
     echo "predeploy: 테스트 실행 ($SCHEME)"
