@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-16",
+  "commit": "1665843",
+  "verdict": "fail",
+  "passed": 13,
+  "failed": 2,
+  "bugs": [
+    {"id": "B1", "title": "미국 영어(en-US)로 켜면 앱 화면 대부분이 한국어로 나온다 (en 으로는 정상)", "severity": "high", "locale": "en-US", "test": "SkyDexUITests/QALocaleTests/testLocale_enUS"},
+    {"id": "B2", "title": "하늘을 지운 직후 앱이 꺼지면 다시 켰을 때 지운 하늘이 돌아온다", "severity": "medium", "locale": "ko", "test": "SkyDexUITests/QAPersistenceTests/testDeletedSkyStaysDeleted"},
+    {"id": "B3", "title": "앱을 지우고 다시 깔아도 찍은 하늘(사진 · 한 마디)이 돌아온다 — 설정은 iCloud 보관 꺼짐(Pro 잠김), '사진은 이 기기에 저장됩니다'", "severity": "medium", "locale": "ko", "test": ""},
+    {"id": "B4", "title": "카메라 셔터 단추에 접근성 이름이 없다", "severity": "low", "locale": "ko", "test": ""}
+  ],
+  "notChecked": [
+    "ko · en-US 외 23개 언어 (en-GB ja zh-Hans zh-Hant ru es-MX de-DE fr-FR it pt-BR th vi cs da el fi id nb nl-NL pl sv tr ar)",
+    "실제 결제 · 구매 복원 · 코드 사용으로 Plus · Pro 기능 열기",
+    "홈 · 잠금 화면 위젯, Siri 로 최근 하늘 색 묻기",
+    "실제 하늘 사진의 색 판정과 이름",
+    "사진에서 고르기로 실제 사진을 골라 넣기",
+    "바깥 링크(리뷰 · 개인정보 처리방침 · 지원 페이지)",
+    "ko 스크린샷의 글자 잘림 · 겹침 눈 확인"
+  ],
+  "suspects": [
+    {"id": "S1", "title": "첫 촬영 직후 카드와 함께 '이 앱과 함께 쓰기 좋은 앱' 홍보 알림이 겹쳐 뜬다", "severity": "low", "locale": "ko", "test": ""},
+    {"id": "S2", "title": "되풀이 탭은 무료에서도 잠김 표시 없이 빈 안내만 나온다(같은 시각 두 장이 없어서일 수 있음)", "severity": "low", "locale": "ko", "test": "SkyDexUITests/QAButtonTests/testPlusFeaturesShowWhatIsNeeded"},
+    {"id": "S3", "title": "스토어 설명에 없는 위치 권한을 묻는다", "severity": "low", "locale": "ko", "test": ""}
+  ],
+  "device": "iPhone 16 Plus (실기기 00008140-001143310113001C)",
+  "locales": ["ko", "en-US"],
+  "failures": [
+    {"feature": "영어(미국)로 쓰기", "what": "en-US 로 켰더니 판 · 카드 · 기록 · 설정 · 페이월에 한글 문구가 약 130개 그대로 보인다", "test": "SkyDexUITests/QALocaleTests/testLocale_enUS", "locale": "en-US"},
+    {"feature": "하늘 지우기", "what": "하늘을 지우고 앱을 강제로 껐다 켰더니 지운 하늘이 기록에 다시 있다", "test": "SkyDexUITests/QAPersistenceTests/testDeletedSkyStaysDeleted", "locale": "ko"}
+  ]
+}
