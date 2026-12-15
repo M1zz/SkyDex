@@ -55,6 +55,18 @@ enum SkyDexSpec: LeeoAppSpec {
                 freeLimits: [SkyFeature.repeats.rawValue: 1],
                 proOnly: Set(SkyFeature.allCases.filter { $0 != .repeats }.map(\.rawValue))),
             // 개발자 응원 팁. 아무것도 열지 않는다. 응원 부탁은 이미 Pro 인 사람에게만(→ ArchiveView).
+            // 선물하기 — 칸(Plus · Pro) × 기간(1개월 · 1년) 구독 선물. 보내는 사람이 소모성 선물 상품을 사면
+            // 허브 공개 DB 의 오퍼 코드 묶음에서 한 장을 App Store 사용 링크로 보낸다. 여는 것은 App Store 다(지침 3.1.1).
+            moreGifts: [
+                (SkyProducts.giftPlusMonthlyID, SkyProducts.plusMonthlyID, "Plus", LeeoGiftTerm.month),
+                (SkyProducts.giftPlusYearlyID, SkyProducts.plusYearlyID, "Plus", .year),
+                (SkyProducts.giftProMonthlyID, SkyProducts.proMonthlyID, "Pro", .month),
+                (SkyProducts.giftProYearlyID, SkyProducts.proYearlyID, "Pro", .year),
+            ].map { gift, grants, tier, term in
+                LeeoGiftConfig(productID: gift, grantsProductID: grants,
+                               containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                               sellsGifts: true, tierName: tier, term: term)
+            },
             tipJar: LeeoTipJarConfig(productIDs: SkyProducts.tipProductIDs)))
 
     /// 금고가 위젯과 함께 쓰는 공유 컨테이너도 백업한다.
