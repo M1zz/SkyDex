@@ -59,11 +59,6 @@ struct SettingsView: View {
                     // 앞으로 만들 기능 — 원본은 SkyDexRoadmap.swift. 설정을 늘리는 줄이 아니라 알리는 줄이다.
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     LeeoShareAppLink<SkyDexSpec>()
-                    // 개발자 응원하기 — 판매 중인 팁이 있어야 선다.
-                    LeeoTipJarLink<SkyDexSpec>(tipJar: plans.tipJar)
-                    if let first = plans.store.gifts.first, let last = plans.store.gifts.last {
-                        GiftLink(first: first, last: last, gifts: plans.store.gifts)
-                    }
                 } header: {
                     Text("지원")
                 }
@@ -117,7 +112,7 @@ struct SettingsView: View {
         }
     }
 
-    /// 지금 쓰는 칸, 구독 관리, 평생으로 바꾸기, 복원.
+    /// 설정 맨 위 '요금제와 응원': 지금 쓰는 칸, 구독 관리, 평생으로 바꾸기, 개발자 응원하기, 선물하기, 복원.
     private var planSection: some View {
         Section {
             HStack {
@@ -135,10 +130,17 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showingGraduation = true }
                 }
             }
+            // 개발자 응원하기: 판매 중인 팁이 있어야 선다.
+            LeeoTipJarLink<SkyDexSpec>(tipJar: plans.tipJar)
+            if let first = plans.store.gifts.first, let last = plans.store.gifts.last {
+                GiftLink(first: first, last: last, gifts: plans.store.gifts)
+            }
             Button("구매 복원") { Task { await plans.restore() } }
                 .disabled(plans.isWorking)
             Button("코드 사용") { redeemingCode = true }
                 .disabled(plans.isWorking)
+        } header: {
+            Text(LeeoTipText.planSection)
         } footer: {
             Text(plans.isEarlySky
                  ? String(localized: "먼저 하늘을 모아 주신 분께는 Pro를 그대로 드려요. 고마워요.")
