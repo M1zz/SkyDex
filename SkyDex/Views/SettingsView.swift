@@ -35,6 +35,11 @@ struct SettingsView: View {
             List {
                 planSection
 
+                // 노을 지기 30분 전 알림 — 무료 (→ Support/ComebackReminder.swift)
+                Section {
+                    ComebackReminderRows(title: "노을 알림")
+                }
+
                 Section {
                     // iCloud 보관은 Pro 다. 잠겨 있으면 켜는 순간 Pro 를 앞에 세운 페이월이 뜨고, 스위치는 꺼진 채로 둔다.
                     // 이미 이 기기에 있는 하늘은 그대로다 — 꺼도 지워지지 않는다.

@@ -2,6 +2,7 @@ import AppIntents
 import LeeoKit
 import SwiftData
 import SwiftUI
+import UserNotifications
 
 @main
 struct SkyDexApp: App {
@@ -22,6 +23,8 @@ struct SkyDexApp: App {
         self.container = container
         // Siri · Spotlight 인텐트가 같은 저장소를 읽게 한다 (→ Support/SkyIntents.swift).
         AppDependencyManager.shared.add(dependency: container)
+        // 노을 알림을 누르면 바로 찍는 화면을 연다 (→ Support/ComebackReminder.swift).
+        UNUserNotificationCenter.current().delegate = ComebackReminderDelegate.shared
     }
 
     var body: some Scene {
@@ -49,6 +52,8 @@ struct SkyDexApp: App {
                 .task { await SkyStore.shared.refresh() }
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .background { Task { await SkyLibrary.reindex(container) } }
+                    // 노을 알림을 앞으로 30일, 지금 위치로 다시 셈한다.
+                    if phase == .background { ComebackReminder.refresh() }
                     // 다른 기기에서 산 것 · 해지 · 환불을 앞으로 나올 때마다 다시 읽는다.
                     if phase == .active { Task { await SkyStore.shared.refresh() } }
                 }

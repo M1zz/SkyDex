@@ -53,7 +53,7 @@ extension SkyDexSpec {
         .init(id: "lock.faceid", status: .planned,
               title: NSLocalizedString("Face ID 잠금", comment: "Roadmap item: Face ID lock"),
               detail: NSLocalizedString("Face ID로 앱을 잠가 내 하늘 기록을 지켜요.", comment: "Roadmap item detail: Face ID lock")),
-        .init(id: "notifications", status: .planned,
+        .init(id: "notifications", status: .building,
               title: NSLocalizedString("하늘 알림", comment: "Roadmap item: notifications"),
               detail: NSLocalizedString("아직 못 채운 하늘을 찍기 좋은 때에 알림으로 알려 줘요.", comment: "Roadmap item detail: notifications")),
         .init(id: "fold", status: .planned,
