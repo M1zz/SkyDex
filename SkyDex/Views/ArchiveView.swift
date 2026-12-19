@@ -441,10 +441,6 @@ struct ArchiveView: View {
     }
 
     private func delete(_ offsets: IndexSet, in list: [SkyEntry]) {
-        for index in offsets {
-            let entry = list[index]
-            entry.forgetImages()
-            context.delete(entry)
-        }
+        SkyEntry.remove(offsets.map { list[$0] }, in: context)
     }
 }

@@ -136,6 +136,15 @@ final class SkyEntry {
         return PhotoCache.image(id: uuid.uuidString, data: photoData)
     }
 
+    /// 지우고 바로 저장한다. 자동 저장을 기다리는 사이 앱이 꺼지면 지운 하늘이 되살아난다.
+    static func remove(_ entries: [SkyEntry], in context: ModelContext) {
+        for entry in entries {
+            entry.forgetImages()
+            context.delete(entry)
+        }
+        try? context.save()
+    }
+
     /// Both caches, because both hold something keyed to this row.
     func forgetImages() {
         ThumbnailCache.forget(id: uuid.uuidString)

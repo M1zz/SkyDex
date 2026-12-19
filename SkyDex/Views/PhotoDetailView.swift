@@ -427,8 +427,7 @@ struct PhotoDetailView: View {
     }
 
     private func delete() {
-        entry.forgetImages()
-        context.delete(entry)
+        SkyEntry.remove([entry], in: context)
         dismiss()
     }
 }

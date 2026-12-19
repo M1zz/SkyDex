@@ -86165,12 +86165,6 @@
             "value" : "Deine Einträge konnten nicht geöffnet werden"
           }
         },
-        "de-DE" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deine Einträge konnten nicht geöffnet werden"
-          }
-        },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
@@ -86189,19 +86183,7 @@
             "value" : "Couldn't open your records"
           }
         },
-        "en-US" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Couldn't open your records"
-          }
-        },
         "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se pudieron abrir tus registros"
-          }
-        },
-        "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "No se pudieron abrir tus registros"
@@ -86214,12 +86196,6 @@
           }
         },
         "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossible d’ouvrir vos données"
-          }
-        },
-        "fr-FR" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Impossible d’ouvrir vos données"
@@ -86250,12 +86226,6 @@
           }
         },
         "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Je gegevens konden niet worden geopend"
-          }
-        },
-        "nl-NL" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Je gegevens konden niet worden geopend"
@@ -86343,12 +86313,6 @@
             "value" : "Deine gespeicherten Einträge wurden nicht gelöscht. Was du jetzt hinzufügst, wird aber nicht gespeichert. Schließe die App bitte und öffne sie erneut."
           }
         },
-        "de-DE" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deine gespeicherten Einträge wurden nicht gelöscht. Was du jetzt hinzufügst, wird aber nicht gespeichert. Schließe die App bitte und öffne sie erneut."
-          }
-        },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
@@ -86367,19 +86331,7 @@
             "value" : "Your saved records haven't been deleted. Anything you add now won't be saved, so please close the app and open it again."
           }
         },
-        "en-US" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your saved records haven't been deleted. Anything you add now won't be saved, so please close the app and open it again."
-          }
-        },
         "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tus registros guardados no se han borrado. Lo que añadas ahora no se guardará, así que cierra la app y vuelve a abrirla."
-          }
-        },
-        "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tus registros guardados no se han borrado. Lo que añadas ahora no se guardará, así que cierra la app y vuelve a abrirla."
@@ -86392,12 +86344,6 @@
           }
         },
         "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vos données enregistrées n’ont pas été supprimées. Ce que vous ajoutez maintenant ne sera pas enregistré : fermez l’app, puis rouvrez-la."
-          }
-        },
-        "fr-FR" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vos données enregistrées n’ont pas été supprimées. Ce que vous ajoutez maintenant ne sera pas enregistré : fermez l’app, puis rouvrez-la."
@@ -86428,12 +86374,6 @@
           }
         },
         "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Je opgeslagen gegevens zijn niet verwijderd. Wat je nu toevoegt, wordt echter niet bewaard. Sluit de app en open hem opnieuw."
-          }
-        },
-        "nl-NL" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Je opgeslagen gegevens zijn niet verwijderd. Wat je nu toevoegt, wordt echter niet bewaard. Sluit de app en open hem opnieuw."
@@ -86825,12 +86765,6 @@
             "value" : "Himmel öffnen"
           }
         },
-        "de-DE" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Himmel öffnen"
-          }
-        },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
@@ -86849,19 +86783,7 @@
             "value" : "Open Sky"
           }
         },
-        "en-US" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open Sky"
-          }
-        },
         "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abrir cielo"
-          }
-        },
-        "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Abrir cielo"
@@ -86874,12 +86796,6 @@
           }
         },
         "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvrir un ciel"
-          }
-        },
-        "fr-FR" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ouvrir un ciel"
@@ -86916,12 +86832,6 @@
           }
         },
         "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lucht openen"
-          }
-        },
-        "nl-NL" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Lucht openen"
@@ -87011,12 +86921,6 @@
             "value" : "Öffnet eines deiner gesammelten Himmelsfotos als Karte."
           }
         },
-        "de-DE" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Öffnet eines deiner gesammelten Himmelsfotos als Karte."
-          }
-        },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
@@ -87035,19 +86939,7 @@
             "value" : "Opens one of your collected skies as a card."
           }
         },
-        "en-US" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opens one of your collected skies as a card."
-          }
-        },
         "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abre como tarjeta una de las fotos del cielo que has reunido."
-          }
-        },
-        "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Abre como tarjeta una de las fotos del cielo que has reunido."
@@ -87060,12 +86952,6 @@
           }
         },
         "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvre sous forme de carte l’une des photos de ciel que vous avez réunies."
-          }
-        },
-        "fr-FR" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ouvre sous forme de carte l’une des photos de ciel que vous avez réunies."
@@ -87102,12 +86988,6 @@
           }
         },
         "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opent een van je verzamelde luchtfoto’s als kaart."
-          }
-        },
-        "nl-NL" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Opent een van je verzamelde luchtfoto’s als kaart."
@@ -87197,12 +87077,6 @@
             "value" : "Der Himmel, der geöffnet werden soll"
           }
         },
-        "de-DE" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Himmel, der geöffnet werden soll"
-          }
-        },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
@@ -87221,19 +87095,7 @@
             "value" : "The sky to open"
           }
         },
-        "en-US" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The sky to open"
-          }
-        },
         "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El cielo que quieres abrir"
-          }
-        },
-        "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "El cielo que quieres abrir"
@@ -87246,12 +87108,6 @@
           }
         },
         "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le ciel à ouvrir"
-          }
-        },
-        "fr-FR" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Le ciel à ouvrir"
@@ -87288,12 +87144,6 @@
           }
         },
         "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "De lucht die je wilt openen"
-          }
-        },
-        "nl-NL" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "De lucht die je wilt openen"
@@ -87383,12 +87233,6 @@
             "value" : "Einfach Siri fragen"
           }
         },
-        "de-DE" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Einfach Siri fragen"
-          }
-        },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
@@ -87407,19 +87251,7 @@
             "value" : "Just Ask Siri"
           }
         },
-        "en-US" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Just Ask Siri"
-          }
-        },
         "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Solo pídeselo a Siri"
-          }
-        },
-        "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Solo pídeselo a Siri"
@@ -87432,12 +87264,6 @@
           }
         },
         "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Demandez simplement à Siri"
-          }
-        },
-        "fr-FR" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Demandez simplement à Siri"
@@ -87474,12 +87300,6 @@
           }
         },
         "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vraag het gewoon aan Siri"
-          }
-        },
-        "nl-NL" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vraag het gewoon aan Siri"
@@ -87569,12 +87389,6 @@
             "value" : "Siri findet deine gesammelten Himmel und öffnet sie sofort, auch wenn du den App-Namen nicht sagst."
           }
         },
-        "de-DE" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Siri findet deine gesammelten Himmel und öffnet sie sofort, auch wenn du den App-Namen nicht sagst."
-          }
-        },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
@@ -87593,19 +87407,7 @@
             "value" : "Siri will find your collected skies and open them straight away, even if you don't say the app's name."
           }
         },
-        "en-US" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Siri will find your collected skies and open them right away, even if you don't say the app's name."
-          }
-        },
         "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Siri encontrará los cielos que has reunido y los abrirá al instante, aunque no digas el nombre de la app."
-          }
-        },
-        "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Siri encontrará los cielos que has reunido y los abrirá al instante, aunque no digas el nombre de la app."
@@ -87618,12 +87420,6 @@
           }
         },
         "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Siri retrouvera vos ciels et les ouvrira tout de suite, même sans dire le nom de l’app."
-          }
-        },
-        "fr-FR" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Siri retrouvera vos ciels et les ouvrira tout de suite, même sans dire le nom de l’app."
@@ -87660,12 +87456,6 @@
           }
         },
         "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Siri vindt je verzamelde luchten en opent ze meteen, ook als je de naam van de app niet noemt."
-          }
-        },
-        "nl-NL" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Siri vindt je verzamelde luchten en opent ze meteen, ook als je de naam van de app niet noemt."
@@ -103242,12 +103032,6 @@
             "value" : "Verschenken"
           }
         },
-        "de-DE" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verschenken"
-          }
-        },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
@@ -103266,19 +103050,7 @@
             "value" : "Send a Gift"
           }
         },
-        "en-US" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Send a Gift"
-          }
-        },
         "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Regalar"
-          }
-        },
-        "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Regalar"
@@ -103291,12 +103063,6 @@
           }
         },
         "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Offrir"
-          }
-        },
-        "fr-FR" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Offrir"
@@ -103333,12 +103099,6 @@
           }
         },
         "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cadeau geven"
-          }
-        },
-        "nl-NL" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cadeau geven"
@@ -103446,12 +103206,6 @@
           }
         },
         "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hora"
-          }
-        },
-        "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hora"
@@ -103610,12 +103364,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Las notificaciones están desactivadas. Actívalas en Ajustes."
-          }
-        },
-        "es-MX" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Las notificaciones están desactivadas. Actívalas en Configuración."
           }
         },
         "fi" : {

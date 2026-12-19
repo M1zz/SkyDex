@@ -114,8 +114,16 @@ struct SkyDexApp: App {
         cloudKitDatabase: .private(cloudContainer)
     )
 
-    /// Steps 2 and 3: the same file, with SwiftData's default sync setting.
-    private static let localConfiguration = ModelConfiguration(url: StoreLocation.url)
+    /// Steps 2 and 3: the same file. Left unsaid, SwiftData syncs with whatever
+    /// container the entitlement names — so a switch turned off has to say
+    /// `.none`, or the photos keep going up behind a screen that says they don't.
+    private static var localConfiguration: ModelConfiguration {
+        localConfiguration(turnedOff: UserDefaults.standard.object(forKey: cloudEnabledKey) as? Bool == false)
+    }
+
+    static func localConfiguration(turnedOff: Bool) -> ModelConfiguration {
+        ModelConfiguration(url: StoreLocation.url, cloudKitDatabase: turnedOff ? .none : .automatic)
+    }
 
     /// Named in one place: the configuration opens it, and `CloudSync` asks it
     /// whether there is an account to sync with.

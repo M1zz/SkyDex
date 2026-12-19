@@ -265,6 +265,8 @@ struct SquareCameraView: View {
                     Circle().fill(.white).frame(width: 60, height: 60)
                 }
             }
+            .accessibilityLabel("하늘 찍기")
+            .accessibilityIdentifier("shutter")
             .disabled(camera.state != .running || camera.isBusy)
             .opacity(camera.state == .running ? 1 : 0.3)
 

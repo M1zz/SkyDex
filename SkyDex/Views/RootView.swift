@@ -421,6 +421,7 @@ struct RootView: View {
             thumbnailData: prepared.thumbnail
         )
         context.insert(entry)
+        try? context.save()   // 카드를 닫기 전에 앱이 꺼져도 찍은 하늘은 남는다
         LeeoAnalyticsCenter.track(.custom(name: "sky_saved", parameters: [:]))
         // 하늘 하나를 담았다 — 리뷰를 물어도 되는 때의 근거 (LeeoKit)
         LeeoEngagement.shared.registerSignificantEvent()
