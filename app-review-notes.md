@@ -155,7 +155,7 @@ exist to avoid charging the same person twice:
 
 Other places the purchase screen opens from (each one shows the tier that feature belongs to):
 on the Log screen, the **Palette** and **Repeats** tabs (Plus); a colour lens on a photo's
-detail screen (Plus); and the **Also keep in iCloud** switch in Settings (Pro).
+detail screen (Plus); and the **Sync across devices** switch in Settings (Pro; backup and restore are free).
 
 **Restore Purchases** and **Redeem Code** are in the same Manage Subscription section in
 Settings. Subscription terms, price and auto-renewal, the Terms of Use (Apple standard EULA)

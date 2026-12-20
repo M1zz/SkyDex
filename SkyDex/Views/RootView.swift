@@ -164,8 +164,12 @@ struct RootView: View {
                 showOnboarding = false
             }
             .foldConfined()
+            .skyRecoveryPrompt(isActive: showOnboarding)
         }
         .task { decideOnboarding() }
+        // 새로 깐 기기면 iCloud 에 되찾을 하늘이 있는지 찾아보고 한 번 묻는다.
+        .task { await SkyRecovery.shared.look(isEmpty: firstSky.isEmpty) }
+        .skyRecoveryPrompt(isActive: !showOnboarding && !showCamera && writingCard == nil)
         // 다른 기기의 하늘이 iCloud 로 내려오면 이미 쓰던 사람이다 — 안내는 조용히 닫는다.
         .onChange(of: firstSky.isEmpty) { _, empty in
             guard !empty, !hasSeenOnboarding, !Self.forceOnboarding else { return }

@@ -55,7 +55,7 @@ Pro에서는 오늘 찍은 하늘과 오늘의 판을 홈 화면에서 바로 �
 사진에서 골라도 돼요
 카메라 대신 사진 앱에서 고른 하늘도 정사각형으로 잘려 들어갑니다.
 
-계정도 로그인도 없어요. Pro에서는 모은 하늘이 내 iCloud에 저장되어 기기를 바꿔도 이어집니다.
+계정도 로그인도 없어요. 모은 하늘은 하루 한 번 내 iCloud에 자동으로 백업되어(200MB까지), 앱을 지우거나 새 기기로 바꿔도 되살릴 수 있어요. Pro에서는 여러 기기에서 같은 하늘을 이어 봐요.
 
 판은 무료로 채울 수 있어요. Plus와 Pro는 구독하거나 한 번 사서 평생 쓸 수 있어요.
 
@@ -119,7 +119,7 @@ With Pro, see today's sky and today's board right on your Home Screen.
 Pick from Photos
 A sky chosen from your library instead of the camera is cropped to a square as well.
 
-No account, no sign-in. With Pro, your skies are kept in your own iCloud and follow you to a new device.
+No account, no sign-in. Your skies are backed up to your own iCloud once a day (up to 200 MB), so you can restore them after a reinstall or on a new device. With Pro, the same skies stay in sync across your devices.
 
 The board itself is free. Get Plus or Pro with a subscription, or once for life.
 
@@ -183,7 +183,7 @@ With Pro, see today's sky and today's board right on your Home Screen.
 Pick from Photos
 A sky chosen from your library instead of the camera is cropped to a square as well.
 
-No account, no sign-in. With Pro, your skies are kept in your own iCloud and follow you to a new device.
+No account, no sign-in. Your skies are backed up to your own iCloud once a day (up to 200 MB), so you can restore them after a reinstall or on a new device. With Pro, the same skies stay in sync across your devices.
 
 The board itself is free. Get Plus or Pro with a subscription, or once for life.
 
@@ -247,7 +247,7 @@ Pro なら、今日撮った空と今日のボードをホーム画面からす�
 写真から選んでもOK
 カメラの代わりに写真アプリから選んだ空も、正方形に切り抜かれて入ります。
 
-アカウントもログインも要りません。Pro なら集めた空はあなたの iCloud に保存され、機種変更をしても引き継がれます。
+アカウントもログインも要りません。集めた空は1日1回、あなたの iCloud に自動でバックアップされ（200MBまで）、アプリを入れ直しても新しい端末でも復元できます。Pro なら、複数のデバイスで同じ空を見られます。
 
 ボードそのものは無料です。Plus と Pro は、サブスクリプションでも買い切りでも選べます。
 
@@ -311,7 +311,7 @@ SkyDex：收集每天的天空
 也可以从照片中选取
 不用相机，从“照片”App 中选一张天空，同样会裁成方形放进去。
 
-无需账号，也无需登录。开通 Pro 后，收集的天空会保存在你自己的 iCloud 中，换了设备也能接着用。
+无需账号，也无需登录。收集的天空每天一次自动备份到你自己的 iCloud（最多 200MB），重装 App 或换新设备后都可以恢复。开通 Pro 后，多台设备上会同步同样的天空。
 
 色板本身免费使用。Plus 和 Pro 可以订阅，也可以一次买断、永久使用。
 
@@ -375,7 +375,7 @@ SkyDex：收集每天的天空
 也可以從照片中選取
 不用相機，從「照片」App 中選一張天空，同樣會裁成方形放進去。
 
-不需要帳號，也不需要登入。升級 Pro 後，收集的天空會儲存在你自己的 iCloud 中，換了裝置也能接著用。
+不需要帳號，也不需要登入。收集的天空每天一次自動備份到你自己的 iCloud（最多 200MB），重新安裝 App 或換新裝置後都可以還原。升級 Pro 後，多部裝置上會同步同樣的天空。
 
 色板本身免費使用。Plus 和 Pro 可以訂閱，也可以一次買斷、永久使用。
 
@@ -439,7 +439,7 @@ SkyDex: небо каждый день
 Можно выбрать из Фото
 Небо, выбранное из медиатеки вместо камеры, тоже обрезается до квадрата.
 
-Без аккаунта и без входа. С Pro собранное небо хранится в вашем iCloud и переезжает вместе с вами на новое устройство.
+Без аккаунта и без входа. Собранное небо раз в день копируется в ваш собственный iCloud (до 200 МБ), и его можно восстановить после переустановки или на новом устройстве. С Pro одно и то же небо синхронизируется между вашими устройствами.
 
 Сама доска бесплатна. Plus и Pro можно оформить по подписке или купить один раз навсегда.
 
@@ -503,7 +503,7 @@ Con Pro, mira el cielo de hoy y el tablero de hoy directamente en tu pantalla de
 Elige desde Fotos
 Un cielo elegido de tu fototeca en lugar de la cámara también se recorta en cuadrado.
 
-Sin cuenta ni inicio de sesión. Con Pro, tus cielos se guardan en tu propio iCloud y te acompañan a un dispositivo nuevo.
+Sin cuenta ni inicio de sesión. Tus cielos se copian una vez al día en tu propio iCloud (hasta 200 MB), y puedes restaurarlos si reinstalas la app o cambias de dispositivo. Con Pro, los mismos cielos se sincronizan entre tus dispositivos.
 
 El tablero es gratis. Plus y Pro están disponibles con suscripción o con un solo pago para siempre.
 
@@ -567,7 +567,7 @@ Mit Pro siehst du den Himmel von heute und das Brett von heute direkt auf dem Ho
 Aus Fotos auswählen
 Ein Himmel aus deiner Mediathek statt von der Kamera wird ebenfalls quadratisch zugeschnitten.
 
-Kein Konto, keine Anmeldung. Mit Pro liegen deine Himmel in deiner eigenen iCloud und ziehen mit auf ein neues Gerät.
+Kein Konto, keine Anmeldung. Deine Himmel werden einmal am Tag in deiner eigenen iCloud gesichert (bis 200 MB) und lassen sich nach einer Neuinstallation oder auf einem neuen Gerät wiederherstellen. Mit Pro bleiben dieselben Himmel auf all deinen Geräten synchron.
 
 Das Brett selbst ist kostenlos. Plus und Pro gibt es im Abo oder einmalig für immer.
 
@@ -631,7 +631,7 @@ Avec Pro, retrouvez le ciel du jour et la planche du jour directement sur votre 
 Choisir dans Photos
 Un ciel choisi dans votre photothèque plutôt qu’avec l’appareil photo est lui aussi recadré en carré.
 
-Pas de compte, pas de connexion. Avec Pro, vos ciels sont conservés dans votre propre iCloud et vous suivent sur un nouvel appareil.
+Pas de compte, pas de connexion. Vos ciels sont sauvegardés une fois par jour dans votre propre iCloud (jusqu’à 200 Mo) : vous pouvez les restaurer après une réinstallation ou sur un nouvel appareil. Avec Pro, les mêmes ciels restent synchronisés entre vos appareils.
 
 La planche elle-même est gratuite. Plus et Pro s’obtiennent par abonnement ou en un seul achat, pour toujours.
 
@@ -695,7 +695,7 @@ Con Pro, guarda il cielo di oggi e il tabellone di oggi direttamente dalla scher
 Scegli da Foto
 Anche un cielo scelto dalla libreria al posto della fotocamera viene ritagliato in quadrato.
 
-Nessun account, nessun accesso. Con Pro i tuoi cieli sono conservati nel tuo iCloud e ti seguono su un nuovo dispositivo.
+Nessun account, nessun accesso. I tuoi cieli vengono salvati una volta al giorno nel tuo iCloud (fino a 200 MB), così puoi ripristinarli dopo una reinstallazione o su un nuovo dispositivo. Con Pro gli stessi cieli restano sincronizzati tra i tuoi dispositivi.
 
 Il tabellone è gratuito. Plus e Pro sono disponibili in abbonamento o con un unico acquisto per sempre.
 
@@ -759,7 +759,7 @@ Com o Pro, veja o céu de hoje e o quadro de hoje direto na tela de início.
 Escolha em Fotos
 Um céu escolhido da sua biblioteca no lugar da câmera também é cortado em quadrado.
 
-Sem conta e sem login. Com o Pro, seus céus ficam no seu próprio iCloud e acompanham você em um aparelho novo.
+Sem conta e sem login. Seus céus são salvos uma vez por dia no seu próprio iCloud (até 200 MB), e você pode restaurá-los depois de reinstalar ou em um aparelho novo. Com o Pro, os mesmos céus ficam sincronizados entre seus aparelhos.
 
 O quadro é grátis. Plus e Pro podem ser assinados ou comprados uma única vez, para sempre.
 
@@ -823,7 +823,7 @@ SkyDex: สะสมสีท้องฟ้า
 เลือกจากรูปภาพได้
 ท้องฟ้าที่เลือกจากคลังรูปภาพแทนการใช้กล้อง จะถูกครอบเป็นสี่เหลี่ยมจัตุรัสเช่นกัน
 
-ไม่ต้องมีบัญชี ไม่ต้องลงชื่อเข้าใช้ เมื่อใช้ Pro ท้องฟ้าที่สะสมไว้จะเก็บใน iCloud ของคุณเอง จึงตามคุณไปยังอุปกรณ์เครื่องใหม่ได้
+ไม่ต้องมีบัญชี ไม่ต้องลงชื่อเข้าใช้ ท้องฟ้าที่สะสมไว้จะสำรองไปยัง iCloud ของคุณเองวันละครั้ง (สูงสุด 200 MB) จึงกู้คืนได้เมื่อติดตั้งแอปใหม่หรือเปลี่ยนเครื่อง เมื่อใช้ Pro ท้องฟ้าเดียวกันจะซิงค์ระหว่างอุปกรณ์ของคุณ
 
 ตัวกระดานใช้ได้ฟรี ส่วน Plus และ Pro เลือกได้ทั้งแบบสมัครสมาชิกหรือซื้อครั้งเดียวใช้ได้ตลอดไป
 
@@ -887,7 +887,7 @@ Với Pro, xem bầu trời hôm nay và bảng hôm nay ngay trên Màn hình c
 Chọn từ Ảnh
 Bầu trời chọn từ thư viện thay cho camera cũng được cắt thành hình vuông.
 
-Không cần tài khoản, không cần đăng nhập. Với Pro, bầu trời của bạn được lưu trong iCloud riêng của bạn và theo bạn sang thiết bị mới.
+Không cần tài khoản, không cần đăng nhập. Bầu trời của bạn được tự động sao lưu mỗi ngày một lần vào iCloud của chính bạn (tối đa 200 MB), nên có thể khôi phục khi cài lại hoặc đổi thiết bị. Với Pro, cùng bầu trời được đồng bộ giữa các thiết bị của bạn.
 
 Bảng luôn miễn phí. Plus và Pro có thể đăng ký theo kỳ hoặc mua một lần dùng mãi mãi.
 
@@ -951,7 +951,7 @@ S verzí Pro uvidíte dnešní nebe a dnešní tabuli hned na ploše.
 Výběr z Fotek
 Nebe vybrané z knihovny místo z fotoaparátu se také ořízne na čtverec.
 
-Bez účtu a bez přihlašování. S verzí Pro jsou nasbíraná nebe uložena ve vašem vlastním iCloudu, takže vás doprovodí i na nové zařízení.
+Bez účtu a bez přihlašování. Nasbíraná nebe se jednou denně zálohují do vašeho vlastního iCloudu (do 200 MB), takže je obnovíte po přeinstalaci i na novém zařízení. S verzí Pro se stejná nebe synchronizují mezi vašimi zařízeními.
 
 Samotná tabule je zdarma. Plus a Pro můžete mít s předplatným, nebo je jednou koupit navždy.
 
@@ -1015,7 +1015,7 @@ Med Pro kan du se dagens himmel og dagens bræt direkte på hjemmeskærmen.
 Vælg fra Billeder
 En himmel, du vælger fra dit bibliotek i stedet for kameraet, beskæres også til en firkant.
 
-Ingen konto, ingen login. Med Pro gemmes dine himle i din egen iCloud, så de følger med dig til en ny enhed.
+Ingen konto, ingen login. Dine himle sikkerhedskopieres én gang om dagen til din egen iCloud (op til 200 MB), så du kan gendanne dem efter en geninstallation eller på en ny enhed. Med Pro synkroniseres de samme himle mellem dine enheder.
 
 Selve brættet er gratis. Plus og Pro fås som abonnement eller som et engangskøb for altid.
 
@@ -1079,7 +1079,7 @@ Widgets
 Επιλογή από τις Φωτογραφίες
 Ένας ουρανός που επιλέγετε από τη βιβλιοθήκη αντί για την κάμερα κόβεται επίσης σε τετράγωνο.
 
-Χωρίς λογαριασμό, χωρίς σύνδεση. Με το Pro οι ουρανοί σας φυλάσσονται στο δικό σας iCloud και σας ακολουθούν σε μια νέα συσκευή.
+Χωρίς λογαριασμό, χωρίς σύνδεση. Οι ουρανοί σας αντιγράφονται μία φορά την ημέρα στο δικό σας iCloud (έως 200 MB), ώστε να τους επαναφέρετε μετά από επανεγκατάσταση ή σε νέα συσκευή. Με το Pro, οι ίδιοι ουρανοί συγχρονίζονται στις συσκευές σας.
 
 Ο ίδιος ο πίνακας είναι δωρεάν. Το Plus και το Pro διατίθενται με συνδρομή ή με μία αγορά για πάντα.
 
@@ -1143,7 +1143,7 @@ Pro-versiolla näet päivän taivaan ja päivän laudan suoraan Koti-valikossa.
 Valitse Kuvista
 Kirjastosta kameran sijaan valittu taivas rajataan myös neliöksi.
 
-Ei tiliä, ei kirjautumista. Pro-versiolla taivaasi tallentuvat omaan iCloudiisi ja seuraavat sinua uudelle laitteelle.
+Ei tiliä, ei kirjautumista. Taivaasi varmuuskopioidaan kerran päivässä omaan iCloudiisi (enintään 200 Mt), joten voit palauttaa ne uudelleenasennuksen jälkeen tai uudella laitteella. Pro-versiolla samat taivaat synkronoituvat laitteidesi välillä.
 
 Itse lauta on ilmainen. Plus- ja Pro-version saat tilauksena tai kertaostona pysyvästi.
 
@@ -1207,7 +1207,7 @@ Dengan Pro, lihat langit hari ini dan papan hari ini langsung di Layar Utama.
 Pilih dari Foto
 Langit yang dipilih dari pustaka, bukan dari kamera, juga dipotong menjadi persegi.
 
-Tanpa akun, tanpa login. Dengan Pro, langitmu tersimpan di iCloud milikmu sendiri dan ikut berpindah ke perangkat baru.
+Tanpa akun, tanpa login. Langitmu dicadangkan sekali sehari ke iCloud milikmu sendiri (hingga 200 MB), jadi bisa dipulihkan setelah instal ulang atau di perangkat baru. Dengan Pro, langit yang sama tersinkron di semua perangkatmu.
 
 Papannya sendiri gratis. Plus dan Pro bisa didapat lewat langganan atau sekali beli untuk selamanya.
 
@@ -1271,7 +1271,7 @@ Med Pro ser du dagens himmel og dagens brett rett på Hjem-skjermen.
 Velg fra Bilder
 En himmel du velger fra biblioteket i stedet for kameraet, beskjæres også til et kvadrat.
 
-Ingen konto, ingen pålogging. Med Pro lagres himlene dine i din egen iCloud, så de følger deg til en ny enhet.
+Ingen konto, ingen pålogging. Himlene dine sikkerhetskopieres én gang om dagen til din egen iCloud (opptil 200 MB), så du kan gjenopprette dem etter en ny installasjon eller på en ny enhet. Med Pro synkroniseres de samme himlene mellom enhetene dine.
 
 Selve brettet er gratis. Plus og Pro får du som abonnement eller som et engangskjøp for alltid.
 
@@ -1335,7 +1335,7 @@ Met Pro zie je de lucht en het bord van vandaag direct op je beginscherm.
 Kies uit Foto's
 Een lucht die je uit je bibliotheek kiest in plaats van met de camera, wordt ook bijgesneden tot een vierkant.
 
-Geen account, geen inlog. Met Pro staan je luchten in je eigen iCloud en gaan ze met je mee naar een nieuw apparaat.
+Geen account, geen inlog. Van je luchten wordt één keer per dag een reservekopie gemaakt in je eigen iCloud (tot 200 MB), zodat je ze kunt herstellen na opnieuw installeren of op een nieuw apparaat. Met Pro blijven dezelfde luchten gesynchroniseerd op je apparaten.
 
 Het bord zelf is gratis. Plus en Pro krijg je met een abonnement of met één aankoop voor altijd.
 
@@ -1399,7 +1399,7 @@ W wersji Pro zobaczysz dzisiejsze niebo i dzisiejszą tablicę prosto na ekranie
 Wybierz ze Zdjęć
 Niebo wybrane z biblioteki zamiast z aparatu również zostanie przycięte do kwadratu.
 
-Bez konta i bez logowania. W wersji Pro zebrane niebo jest przechowywane w twoim własnym iCloud i przenosi się razem z tobą na nowe urządzenie.
+Bez konta i bez logowania. Zebrane niebo raz dziennie trafia do kopii zapasowej w twoim własnym iCloud (do 200 MB), więc odtworzysz je po ponownej instalacji lub na nowym urządzeniu. W wersji Pro to samo niebo synchronizuje się między twoimi urządzeniami.
 
 Sama tablica jest bezpłatna. Plus i Pro możesz mieć w subskrypcji albo kupić raz na zawsze.
 
@@ -1463,7 +1463,7 @@ Med Pro ser du dagens himmel och dagens bräde direkt på hemskärmen.
 Välj från Bilder
 En himmel du väljer från biblioteket i stället för kameran beskärs också till en kvadrat.
 
-Inget konto, ingen inloggning. Med Pro sparas dina himlar i din egen iCloud, så de följer med dig till en ny enhet.
+Inget konto, ingen inloggning. Dina himlar säkerhetskopieras en gång om dagen till din egen iCloud (upp till 200 MB), så du kan återställa dem efter en ominstallation eller på en ny enhet. Med Pro synkas samma himlar mellan dina enheter.
 
 Själva brädet är gratis. Plus och Pro finns som prenumeration eller som ett engångsköp för alltid.
 
@@ -1527,7 +1527,7 @@ Pro ile bugünün gökyüzünü ve bugünün tahtasını doğrudan Ana Ekran’d
 Fotoğraflar’dan seç
 Kamera yerine kitaplığından seçtiğin gökyüzü de kareye kırpılır.
 
-Hesap yok, giriş yok. Pro ile gökyüzülerin kendi iCloud’unda saklanır ve yeni bir cihaza da seninle gelir.
+Hesap yok, giriş yok. Gökyüzlerin günde bir kez kendi iCloud’una yedeklenir (en fazla 200 MB), böylece uygulamayı yeniden kurunca ya da yeni bir cihazda geri yükleyebilirsin. Pro ile aynı gökyüzleri cihazların arasında eşzamanlanır.
 
 Tahtanın kendisi ücretsiz. Plus ve Pro’yu abonelikle ya da tek seferlik satın alımla ömür boyu alabilirsin.
 
@@ -1591,7 +1591,7 @@ SkyDex: ألوان السماء اليومية
 اختر من الصور
 السماء التي تختارها من مكتبة الصور بدل الكاميرا تُقص مربعًا أيضًا.
 
-بلا حساب ولا تسجيل دخول. ومع Pro تُحفظ سماواتك في حسابك على iCloud وتنتقل معك إلى جهازك الجديد.
+بلا حساب ولا تسجيل دخول. تُنسخ سماواتك احتياطيًا مرة كل يوم إلى حسابك على iCloud (حتى 200 ميغابايت)، فيمكنك استعادتها بعد إعادة التثبيت أو على جهاز جديد. ومع Pro تتزامن السماوات نفسها بين أجهزتك.
 
 اللوحة نفسها مجانية. احصل على Plus أو Pro باشتراك أو بشراء واحد مدى الحياة.
 

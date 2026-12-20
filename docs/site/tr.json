@@ -516,11 +516,11 @@
       },
       {
         "q": "Telefon değiştirince ne olur?",
-        "a": "Pro ile topladığın gökyüzü fotoğrafları kendi iCloud’unda saklanır, bu yüzden aynı Apple Hesabı ile giriş yapılmış yeni cihazda kaldığın yerden devam eder. Ayrı bir hesap ya da sunucu yok, fotoğrafların ve renklerin geliştiriciye asla gönderilmez. Reklam yok, takip yok."
+        "a": "Gökyüzlerin günde bir kez kendi iCloud’una yedeklenir (en fazla 200 MB), böylece uygulamayı yeniden kurunca ya da yeni bir cihazda geri yükleyebilirsin. Pro ile aynı gökyüzleri cihazların arasında eşzamanlanır. Ayrı bir hesap ya da sunucu yok, fotoğrafların ve renklerin geliştiriciye asla gönderilmez. Reklam yok, takip yok."
       },
       {
         "q": "Ücretsiz kullanabilir miyim?",
-        "a": "Evet. Gökyüzünü çekmek, tahta, renk adları, yazdığın satırlar ve Kayıt ücretsiz. Plus paleti, tekrarları ve başka bir günün gökyüzünden renklendirmeyi açar; Pro, Plus’taki her şeye iCloud’da saklamayı ve widget’ları ekler. Haftalık, aylık ya da yıllık abonelik veya ömür boyu tek seferlik satın alma arasından seçebilirsin."
+        "a": "Evet. Gökyüzünü çekmek, tahta, renk adları, yazdığın satırlar ve Kayıt ücretsiz. Plus paleti, tekrarları ve başka bir günün gökyüzünden renklendirmeyi açar; Pro, Plus’taki her şeye cihazlar arası eşzamanlamayı ve widget’ları ekler. Haftalık, aylık ya da yıllık abonelik veya ömür boyu tek seferlik satın alma arasından seçebilirsin."
       },
       {
         "q": "Hangi cihazlarda çalışır?",

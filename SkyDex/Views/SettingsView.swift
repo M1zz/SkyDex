@@ -15,7 +15,10 @@ struct SettingsView: View {
     /// What the user asked for. What is actually running is
     /// `SkyDexApp.usesCloud`, decided when the store opened, and the two can
     /// disagree until the app is next launched.
-    @State private var wantsCloud = SkyDexApp.wantsCloud
+    @State private var chosenCloud: Bool?
+    /// 동기화하지 않는 기기인데 iCloud 에 예전 하늘이 있다 (→ Support/SkyRecovery.swift).
+    @State private var hasOldSkies = false
+    @State private var willPull = false
 
     @State private var plans = SkyStore.shared
     @State private var paywall: SkyFeature?
@@ -41,13 +44,20 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    // iCloud 보관은 Pro 다. 잠겨 있으면 켜는 순간 Pro 를 앞에 세운 페이월이 뜨고, 스위치는 꺼진 채로 둔다.
+                    // 이어 쓰기(동기화)는 Pro 다. 백업과 복원은 아래 '지원 ▸ 백업 및 복원' 에 무료로 있다. 잠겨 있으면 켜는 순간 Pro 를 앞에 세운 페이월이 뜨고, 스위치는 꺼진 채로 둔다.
                     // 이미 이 기기에 있는 하늘은 그대로다 — 꺼도 지워지지 않는다.
                     Toggle(isOn: cloudSwitch) {
                         HStack {
-                            Text("iCloud에 함께 보관")
-                            if !plans.allows(.cloud) { PlanLockBadge(feature: .cloud) }
+                            Text("여러 기기에서 이어 쓰기")
+                            if !cloudIsOpen { PlanLockBadge(feature: .cloud) }
                         }
+                    }
+                    if hasOldSkies {
+                        Button("iCloud에 있는 예전 하늘 가져오기") {
+                            SkyDexApp.pullOnNextLaunch()
+                            willPull = true
+                        }
+                        .disabled(willPull)
                     }
                 } header: {
                     Text("보관")
@@ -82,6 +92,10 @@ struct SettingsView: View {
                     }
                 }
             }
+            .task {
+                guard !cloudIsOpen, !SkyDexApp.usesCloud else { return }
+                hasOldSkies = (try? await SkyRecovery.cloudHasSkies()) ?? false
+            }
             .paywall(for: $paywall)
             .sheet(isPresented: $showingPlans) { PaywallView() }
             .sheet(isPresented: $showingGraduation) {
@@ -106,16 +120,19 @@ struct SettingsView: View {
     /// The switch as it is shown: on only when it is both asked for and open.
     private var cloudSwitch: Binding<Bool> {
         Binding {
-            wantsCloud && plans.allows(.cloud)
+            (chosenCloud ?? SkyDexApp.wantsCloud) && cloudIsOpen
         } set: { on in
-            if on, !plans.allows(.cloud) {
+            if on, !cloudIsOpen {
                 paywall = .cloud
                 return
             }
-            wantsCloud = on
+            chosenCloud = on
             SkyDexApp.setWantsCloud(on)
         }
     }
+
+    /// Pro 이거나, 예전부터 무료로 동기화하던 기기.
+    private var cloudIsOpen: Bool { plans.allows(.cloud) || SkyDexApp.keepsCloud }
 
     /// 설정 맨 위 '요금제와 응원': 지금 쓰는 칸, 구독 관리, 평생으로 바꾸기, 개발자 응원하기, 선물하기, 복원.
     private var planSection: some View {
@@ -155,7 +172,7 @@ struct SettingsView: View {
 
     private var storageFooter: String {
         let now = CloudSync.shared.line
-        guard cloudSwitch.wrappedValue != SkyDexApp.usesCloud else { return now }
+        guard willPull || (cloudSwitch.wrappedValue != SkyDexApp.usesCloud && !SkyDexApp.isPulling) else { return now }
         return now + "\n" + String(localized: "바꾼 것은 앱을 다시 열 때 적용됩니다.")
     }
 }

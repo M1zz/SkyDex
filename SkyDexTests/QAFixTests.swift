@@ -46,8 +46,30 @@ final class QAFixTests: XCTestCase {
         XCTAssertEqual(try ModelContext(container).fetchCount(FetchDescriptor<SkyEntry>()), 0)
     }
 
-    /// 설정에서 iCloud 보관을 끈 사람의 하늘은 iCloud 로 올라가지 않는다.
-    func testCloudSwitchOffReallyStopsSyncing() {
-        XCTAssertNil(SkyDexApp.localConfiguration(turnedOff: true).cloudKitContainerIdentifier)
+    /// 동기화하지 않는 기기의 하늘은 iCloud 로 올라가지 않는다.
+    func testLocalStoreReallyDoesNotSync() {
+        XCTAssertNil(SkyDexApp.localConfiguration.cloudKitContainerIdentifier)
+    }
+
+    /// 이어 쓰기는 Pro. 예전부터 동기화하던 기기는 그대로, 끈 사람은 꺼진 채로, 새 무료 설치는 이 기기에만.
+    func testWhoSyncs() {
+        func syncs(_ chosen: Bool?, kept: Bool = false, pro: Bool = false, open: Bool = false) -> Bool {
+            SkyDexApp.shouldSync(chosen: chosen, kept: kept, isPro: pro, open: open)
+        }
+        XCTAssertFalse(syncs(nil))
+        XCTAssertFalse(syncs(nil, open: true), "상품을 못 불러온 새 설치가 저절로 동기화하면 안 된다")
+        XCTAssertFalse(syncs(true), "Pro 가 끝나면 멈춘다")
+        XCTAssertTrue(syncs(true, open: true))
+        XCTAssertTrue(syncs(nil, kept: true))
+        XCTAssertTrue(syncs(nil, pro: true))
+        XCTAssertFalse(syncs(false, kept: true, pro: true, open: true))
+    }
+
+    /// 다시 깐 기기가 처음 켜며 올린 빈 백업이 아니라, 그 전에 쓰던 백업을 되찾는다.
+    func testRecoveryPicksTheBackupFromBefore() {
+        let installed = Date()
+        XCTAssertTrue(SkyRecovery.isFromBefore(installed.addingTimeInterval(-90_000), installed: installed))
+        XCTAssertFalse(SkyRecovery.isFromBefore(installed.addingTimeInterval(-1), installed: installed))
+        XCTAssertFalse(SkyRecovery.isFromBefore(installed.addingTimeInterval(86_400), installed: installed))
     }
 }

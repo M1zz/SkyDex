@@ -516,11 +516,11 @@
       },
       {
         "q": "Mitä tapahtuu, kun vaihdan puhelinta?",
-        "a": "Pro-versiossa taivaasi tallentuvat omaan iCloudiisi, joten ne siirtyvät uudelle laitteelle, jolla on kirjauduttu samalle Apple-tilille. Ei erillistä tiliä eikä palvelinta, eikä kuviasi tai värejäsi lähetetä kehittäjälle. Ei mainoksia, ei seurantaa."
+        "a": "Taivaasi varmuuskopioidaan kerran päivässä omaan iCloudiisi (enintään 200 Mt), joten voit palauttaa ne uudelleenasennuksen jälkeen tai uudella laitteella. Pro-versiolla samat taivaat synkronoituvat laitteidesi välillä. Ei erillistä tiliä eikä palvelinta, eikä kuviasi tai värejäsi lähetetä kehittäjälle. Ei mainoksia, ei seurantaa."
       },
       {
         "q": "Voiko sitä käyttää ilmaiseksi?",
-        "a": "Voi. Taivaan kuvaaminen, lauta, värien nimet, kirjoittamasi rivit ja Loki ovat ilmaisia. Plus avaa paletin, toistot ja sävyttämisen toisen päivän taivaan läpi; Pro lisää kaikkeen Plusin sisältöön iCloud-säilytyksen ja widgetit. Voit valita viikko-, kuukausi- tai vuositilauksen tai kertaoston pysyvästi."
+        "a": "Voi. Taivaan kuvaaminen, lauta, värien nimet, kirjoittamasi rivit ja Loki ovat ilmaisia. Plus avaa paletin, toistot ja sävyttämisen toisen päivän taivaan läpi; Pro lisää kaikkeen Plusin sisältöön laitteiden välisen synkronoinnin ja widgetit. Voit valita viikko-, kuukausi- tai vuositilauksen tai kertaoston pysyvästi."
       },
       {
         "q": "Millä laitteilla se toimii?",

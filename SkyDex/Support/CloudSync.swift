@@ -1,6 +1,7 @@
 import CloudKit
 import CoreData
 import Foundation
+import LeeoKit
 import Observation
 
 /// Whether the collection is being kept anywhere but this phone, and when it
@@ -69,8 +70,9 @@ final class CloudSync {
             // over. An event has ended when it has an end date.
             let at = event.endDate
             let succeeded = event.succeeded
+            let isImport = event.type == .import
             Task { @MainActor [weak self] in
-                self?.absorb(at: at, succeeded: succeeded)
+                self?.absorb(at: at, succeeded: succeeded, isImport: isImport)
             }
         })
 
@@ -105,7 +107,7 @@ final class CloudSync {
         if inFlight == 0 { state = settled() }
     }
 
-    private func absorb(at: Date?, succeeded: Bool) {
+    private func absorb(at: Date?, succeeded: Bool, isImport: Bool) {
         guard syncing else { return }
 
         guard let at else {
@@ -123,6 +125,7 @@ final class CloudSync {
             return
         }
 
+        if isImport, SkyDexApp.isPulling { SkyDexApp.pullFinished() }
         defaults.set(at, forKey: Self.lastAgreedKey)
         hasAccount = true
         state = inFlight > 0 ? .working : .agreed(at)
@@ -142,6 +145,14 @@ final class CloudSync {
     var line: String {
         switch state {
         case .local:
+            // 동기화하지 않아도 금고(LeeoVault)가 하루 한 번 iCloud 에 백업한다. 실제로 올라간 것만 말한다.
+            if Self.backupIsTooLarge {
+                return String(localized: "사진은 이 기기에 저장됩니다. 하늘이 많아 iCloud 백업에는 다 담지 못했어요. 설정의 백업 및 복원에서 파일로 내보내 두세요.")
+            }
+            if LeeoVault.iCloudEnabled, let when = LeeoVault.lastUpload {
+                let stamp = Self.stamp.string(from: when)
+                return String(localized: "사진은 이 기기에 저장됩니다. iCloud 백업 · \(stamp)")
+            }
             return String(localized: "사진은 이 기기에 저장됩니다.")
         case .noAccount:
             return String(localized: "사진은 이 기기에 저장됩니다. iCloud에 로그인하면 기기를 바꿔도 남습니다.")
@@ -156,6 +167,9 @@ final class CloudSync {
             return String(localized: "iCloud와 맞추지 못했습니다. 사진은 이 기기에 그대로 있습니다.")
         }
     }
+
+    /// 금고의 iCloud 묶음은 200MB 까지다. 넘으면 올라가지 않고, 예전에 올라간 백업만 남는다.
+    static var backupIsTooLarge: Bool { LeeoVault.iCloudEnabled && LeeoVault.cloudNote != nil }
 
     private static let stamp: DateFormatter = {
         let formatter = DateFormatter()

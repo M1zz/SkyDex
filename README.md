@@ -49,7 +49,7 @@ iPhone
 
 - 카메라 대신 사진 앱에서 고른 하늘도 정사각형으로 잘려 들어갑니다.
 
-계정도 로그인도 없어요. Pro에서는 모은 하늘이 내 iCloud에 저장되어 기기를 바꿔도 이어집니다.
+계정도 로그인도 없어요. 모은 하늘은 하루 한 번 내 iCloud에 자동으로 백업되어(200MB까지), 앱을 지우거나 새 기기로 바꿔도 되살릴 수 있어요. Pro에서는 여러 기기에서 같은 하늘을 이어 봐요.
 
 판은 무료로 채울 수 있어요. Plus와 Pro는 구독하거나 한 번 사서 평생 쓸 수 있어요.
 
@@ -93,7 +93,7 @@ The board runs from the blue-black of dawn through midday blue and sunset orange
 
 - A sky chosen from your library instead of the camera is cropped to a square as well.
 
-No account, no sign-in. With Pro, your skies are kept in your own iCloud and follow you to a new device.
+No account, no sign-in. Your skies are backed up to your own iCloud once a day (up to 200 MB), so you can restore them after a reinstall or on a new device. With Pro, the same skies stay in sync across your devices.
 
 The board itself is free. Get Plus or Pro with a subscription, or once for life.
 
@@ -728,8 +728,8 @@ nil이 거절이 됐는데, 그게 지금 없애려는 마찰 그 자체입니�
 `SkyDexApp.makeContainer()`. 디스크의 파일은 네 번 다 같은 파일이고, 달라지는 것은 그
 파일로 무엇을 하느냐입니다.
 
-1. **iCloud로 연다.** 이미 있던 행은 그대로 있고 올라가기 시작하며, 새 기기의 새 설치는
-   계정에 있던 것을 내려받습니다.
+1. **iCloud로 연다 — 이어 쓰기가 켜진 기기만**(`SkyDexApp.shouldSync`: Pro, 또는 요금제를 나누기
+   전부터 동기화하던 기기). 이미 있던 행은 그대로 있고 올라가기 시작합니다.
 2. **같은 파일을 동기화 없이 연다.** 엔티틀먼트가 없거나, 서명이 안 됐거나, 컨테이너가
    프로비저닝되지 않았거나 — 전부 동기화를 하지 말아야 할 이유이지 **사진을 건드릴 이유는
    아닙니다.** 이 단계가 iCloud 붙기 전의 앱입니다.
@@ -756,6 +756,11 @@ SwiftData에 CloudKit **비공개 데이터베이스**를 붙였습니다. 컨�
 `SkyEntry`는 손댈 것이 없었습니다. CloudKit이 요구하는 것 — 모든 속성에 기본값, 유니크
 제약 없음, 관계는 옵셔널 — 을 이미 다 지키고 있었습니다. `photoData`의
 `.externalStorage`는 `CKAsset`으로 갑니다.
+
+**백업은 무료, 이어 쓰기만 Pro입니다.** 이어 쓰기가 꺼진 기기도 LeeoKit 금고(`LeeoVault`)가 하루 한 번
+이용자의 iCloud에 통째로 백업합니다. 한 묶음은 200MB까지이고, 넘으면 올라가지 않으므로 보관 안내 한 줄이
+파일로 내보내라고 말합니다. 새로 깐 빈 기기는 처음 켤 때 옛 백업이나 예전에 동기화한 하늘을 찾아
+되찾을지 묻습니다(`Support/SkyRecovery.swift`).
 
 **기록 화면 맨 아래 한 줄**(`CloudSync`)이 지금 상태를 말합니다: 이 기기뿐인지, iCloud에
 보관 중인지, 맞추는 중인지, **마지막으로 맞춘 시각**이 언제인지. 동기화는 그 가치가 전부

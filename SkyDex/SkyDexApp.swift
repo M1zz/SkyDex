@@ -74,12 +74,13 @@ struct SkyDexApp: App {
         #if DEBUG
         if ScreenshotDemo.isOn { return ScreenshotDemo.makeContainer() }
         #endif
-        settleCloudDefault()
+        settleInstall()
 
-        // 1. iCloud, unless it was turned off in the settings. Rows already on
-        //    disk stay put and start uploading; a fresh install on a new phone
-        //    pulls back whatever the account holds.
-        if wantsCloud, proOpenAtLaunch,
+        // 1. iCloud, for whoever it is on for (→ `shouldSync`), or for the one
+        //    run that fetches skies collected before (→ Support/SkyRecovery.swift).
+        //    Rows already on disk stay put and start uploading.
+        isPulling = UserDefaults.standard.bool(forKey: pullKey)
+        if isPulling || syncsAtLaunch,
            let synced = try? ModelContainer(for: SkyEntry.self, configurations: cloudConfiguration) {
             usesCloud = true
             return synced
@@ -115,15 +116,9 @@ struct SkyDexApp: App {
     )
 
     /// Steps 2 and 3: the same file. Left unsaid, SwiftData syncs with whatever
-    /// container the entitlement names — so a switch turned off has to say
-    /// `.none`, or the photos keep going up behind a screen that says they don't.
-    private static var localConfiguration: ModelConfiguration {
-        localConfiguration(turnedOff: UserDefaults.standard.object(forKey: cloudEnabledKey) as? Bool == false)
-    }
-
-    static func localConfiguration(turnedOff: Bool) -> ModelConfiguration {
-        ModelConfiguration(url: StoreLocation.url, cloudKitDatabase: turnedOff ? .none : .automatic)
-    }
+    /// container the entitlement names — so it has to say `.none`, or the photos
+    /// keep going up behind a screen that says they don't.
+    static let localConfiguration = ModelConfiguration(url: StoreLocation.url, cloudKitDatabase: .none)
 
     /// Named in one place: the configuration opens it, and `CloudSync` asks it
     /// whether there is an account to sync with.
@@ -137,45 +132,61 @@ struct SkyDexApp: App {
     /// change waits for the next launch rather than pretending otherwise.
     static let cloudEnabledKey = "skydex.cloud.enabled"
 
-    /// What the switch is when nobody has touched it.
-    ///
-    /// iCloud is Pro now. Before that it was on for everyone, and almost every
-    /// sky collected so far is in someone's iCloud — so a phone that already has
-    /// a collection on it keeps syncing, and so does someone who collected
-    /// before the paywall and is installing again (`SkyStore`). A new phone with
-    /// a new person on it starts with the switch off.
-    private static let cloudDefaultKey = "skydex.cloud.defaultOn"
+    /// 무료로도 동기화하던 기기인가. 이 버전 전에는 요금제와 상관없이 모든 기기가 동기화했다.
+    /// 그때부터 쓰던 기기는 그대로 둔다 — 쓰던 것을 잃는 사람이 없게. 처음 켤 때 한 번 정한다.
+    private static let cloudKeptKey = "skydex.cloud.kept"
+    /// 지난번에 영수증을 읽었을 때 Pro 였는가. 저장소는 영수증보다 먼저 열리므로 적어 둔 답을 본다.
+    private static let cloudProKey = "skydex.cloud.pro"
+    /// iCloud 의 옛 하늘을 한 번 받아 오기로 했는가 (→ Support/SkyRecovery.swift).
+    private static let pullKey = "skydex.cloud.pullOnce"
 
+    static var keepsCloud: Bool { UserDefaults.standard.bool(forKey: cloudKeptKey) }
+
+    /// 스위치가 서 있는 자리. 손대지 않았으면 예전부터 동기화하던 기기와 Pro 는 켜져 있다.
     static var wantsCloud: Bool {
-        let defaults = UserDefaults.standard
-        if let chosen = defaults.object(forKey: cloudEnabledKey) as? Bool { return chosen }
-        return defaults.bool(forKey: cloudDefaultKey)
+        UserDefaults.standard.object(forKey: cloudEnabledKey) as? Bool
+            ?? (keepsCloud || UserDefaults.standard.bool(forKey: cloudProKey))
     }
 
     static func setWantsCloud(_ on: Bool) {
         UserDefaults.standard.set(on, forKey: cloudEnabledKey)
     }
 
-    /// Someone who collected before the paywall, back on a phone with nothing on it.
-    static func preferCloudByDefault() {
-        UserDefaults.standard.set(true, forKey: cloudDefaultKey)
+    /// 영수증을 읽은 뒤 적어 둔다. 다음 실행부터 쓴다.
+    static func notePro(_ isPro: Bool) {
+        UserDefaults.standard.set(isPro, forKey: cloudProKey)
     }
 
-    /// Settled once, the first time this version opens: a collection already on
-    /// disk means a person who had iCloud on without ever being asked.
-    private static func settleCloudDefault() {
+    /// 이번 실행을 동기화하며 열 것인가.
+    /// - chosen: 설정에서 고른 것(없으면 nil) · kept: 예전부터 동기화하던 기기 · isPro: Pro 를 가졌다
+    /// - open: 이 기기에서 Pro 기능이 열려 있다(상품을 아직 팔지 않는 기기 포함). 이때는 직접 켠 사람만.
+    static func shouldSync(chosen: Bool?, kept: Bool, isPro: Bool, open: Bool) -> Bool {
+        if chosen == false { return false }
+        return kept || isPro || (chosen == true && open)
+    }
+
+    private static var syncsAtLaunch: Bool {
         let defaults = UserDefaults.standard
-        guard defaults.object(forKey: cloudDefaultKey) == nil else { return }
-        let existing = FileManager.default.fileExists(atPath: storeDirectory.appending(path: "default.store").path)
-        defaults.set(existing, forKey: cloudDefaultKey)
+        return shouldSync(chosen: defaults.object(forKey: cloudEnabledKey) as? Bool, kept: keepsCloud,
+                          isPro: defaults.bool(forKey: cloudProKey), open: SkySnapshot.proOpen ?? false)
     }
 
-    /// Whether Pro was open the last time the App Store was asked. Read before
-    /// any of that can happen, so it is the last answer written down; nobody
-    /// having asked yet is read as open, and the receipt check that follows
-    /// corrects it from the next launch on. Losing Pro never touches a row —
-    /// the store simply opens on this phone without syncing, as step 2 does.
-    private static var proOpenAtLaunch: Bool { SkySnapshot.proOpen ?? true }
+    /// 옛 하늘을 받아 오려고 이번 실행만 동기화하는가.
+    private(set) static var isPulling = false
+
+    static func pullOnNextLaunch() { UserDefaults.standard.set(true, forKey: pullKey) }
+    /// 다 받았으면 다음 실행부터는 다시 이 기기에만 둔다.
+    static func pullFinished() { UserDefaults.standard.removeObject(forKey: pullKey) }
+
+    /// 처음 켤 때 한 번. 이미 저장 파일이 있으면 예전부터 동기화하던 기기이고,
+    /// 없으면 새 설치다 — 되찾을 하늘이 iCloud 에 있는지 찾아본다.
+    private static func settleInstall() {
+        let defaults = UserDefaults.standard
+        guard defaults.object(forKey: cloudKeptKey) == nil else { return }
+        let existing = FileManager.default.fileExists(atPath: storeDirectory.appending(path: "default.store").path)
+        defaults.set(existing, forKey: cloudKeptKey)
+        if !existing { SkyRecovery.expect() }
+    }
 
     /// Where `default.store` is: the app's own Application Support, not the
     /// app group — a locked file in a shared container gets a suspended app

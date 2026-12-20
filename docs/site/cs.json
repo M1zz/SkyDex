@@ -516,11 +516,11 @@
       },
       {
         "q": "Co se stane, když vyměním telefon?",
-        "a": "S verzí Pro jsou nasbíraná nebe ve vašem vlastním iCloudu, takže pokračují na novém zařízení přihlášeném ke stejnému účtu Apple. Žádný účet ani server, fotky a barvy se vývojáři nikdy neposílají. Žádné reklamy ani sledování."
+        "a": "Nasbíraná nebe se jednou denně zálohují do vašeho vlastního iCloudu (do 200 MB), takže je obnovíte po přeinstalaci i na novém zařízení. S verzí Pro se stejná nebe synchronizují mezi vašimi zařízeními. Žádný účet ani server, fotky a barvy se vývojáři nikdy neposílají. Žádné reklamy ani sledování."
       },
       {
         "q": "Dá se používat zdarma?",
-        "a": "Ano. Focení nebe, tabule, názvy barev, vaše řádky i Deník jsou zdarma. Plus odemyká paletu, opakování a přebarvení přes nebe jiného dne; Pro ke všemu z Plus přidává ukládání do iCloudu a widgety. Vybrat si můžete týdenní, měsíční nebo roční předplatné, nebo jednorázový nákup navždy."
+        "a": "Ano. Focení nebe, tabule, názvy barev, vaše řádky i Deník jsou zdarma. Plus odemyká paletu, opakování a přebarvení přes nebe jiného dne; Pro ke všemu z Plus přidává synchronizaci mezi zařízeními a widgety. Vybrat si můžete týdenní, měsíční nebo roční předplatné, nebo jednorázový nákup navždy."
       },
       {
         "q": "Na jakých zařízeních funguje?",

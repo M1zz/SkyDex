@@ -311,6 +311,316 @@
         }
       }
     },
+    "iCloud에 있는 예전 하늘 가져오기" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جلب سماواتك السابقة من iCloud"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Získat dřívější nebe z iCloudu"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hent tidligere himle fra iCloud"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frühere Himmel aus iCloud holen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Λήψη παλιότερων ουρανών από το iCloud"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get earlier skies from iCloud"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get earlier skies from iCloud"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traer cielos anteriores de iCloud"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hae aiemmat taivaat iCloudista"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Récupérer d’anciens ciels depuis iCloud"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ambil langit lama dari iCloud"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recupera i cieli precedenti da iCloud"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud にある以前の空を取り込む"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud에 있는 예전 하늘 가져오기"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hent tidligere himler fra iCloud"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eerdere luchten uit iCloud ophalen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pobierz wcześniejsze niebo z iCloud"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trazer céus anteriores do iCloud"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загрузить прежнее небо из iCloud"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hämta tidigare himlar från iCloud"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นำท้องฟ้าเดิมจาก iCloud กลับมา"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önceki gökyüzlerini iCloud’dan getir"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lấy lại bầu trời cũ từ iCloud"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取回 iCloud 中以前的天空"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取回 iCloud 中以前的天空"
+          }
+        }
+      }
+    },
+    "iCloud에 전에 쓰던 하늘이 있어요" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لديك سماوات سابقة في iCloud"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na iCloudu máte svá dřívější nebe"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du har tidligere himle i iCloud"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In iCloud liegen frühere Himmel von dir"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έχετε παλιότερους ουρανούς στο iCloud"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You have earlier skies in iCloud"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You have earlier skies in iCloud"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tienes cielos anteriores en iCloud"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloudissa on aiempia taivaitasi"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vous avez d’anciens ciels dans iCloud"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ada langit lamamu di iCloud"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hai dei cieli precedenti su iCloud"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud に以前の空があります"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud에 전에 쓰던 하늘이 있어요"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du har tidligere himler i iCloud"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je hebt eerdere luchten in iCloud"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "W iCloud jest twoje wcześniejsze niebo"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Você tem céus anteriores no iCloud"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В iCloud есть ваше прежнее небо"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du har tidigare himlar i iCloud"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มีท้องฟ้าเดิมของคุณอยู่ใน iCloud"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud’da önceki gökyüzlerin var"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bạn có bầu trời cũ trong iCloud"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud 中有你以前的天空"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud 中有你以前的天空"
+          }
+        }
+      }
+    },
     "Siri에게 말하면 바로 하늘을 찍을 수 있어요." : {
       "comment" : "Roadmap item detail: Siri and Shortcuts",
       "localizations" : {
@@ -772,6 +1082,161 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "دعم أفضل لـ VoiceOver"
+          }
+        }
+      }
+    },
+    "같은 Apple 계정의 다른 기기에서도 같은 하늘을 봐요." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شاهد السماوات نفسها على أجهزتك الأخرى بحساب Apple نفسه."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stejná nebe i na vašich dalších zařízeních se stejným účtem Apple."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se de samme himle på dine andre enheder med den samme Apple-konto."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieselben Himmel auch auf deinen anderen Geräten mit demselben Apple Account."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οι ίδιοι ουρανοί και στις άλλες συσκευές σας με τον ίδιο λογαριασμό Apple."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See the same skies on your other devices with the same Apple Account."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See the same skies on your other devices with the same Apple Account."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ve los mismos cielos en tus otros dispositivos con la misma cuenta de Apple."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Samat taivaat myös muissa laitteissasi, joissa on sama Apple-tili."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retrouvez les mêmes ciels sur vos autres appareils avec le même compte Apple."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lihat langit yang sama di perangkat lain dengan Akun Apple yang sama."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gli stessi cieli anche sugli altri tuoi dispositivi con lo stesso Account Apple."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同じ Apple アカウントのほかのデバイスでも、同じ空を見られます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "같은 Apple 계정의 다른 기기에서도 같은 하늘을 봐요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se de samme himlene på de andre enhetene dine med samme Apple-konto."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dezelfde luchten op je andere apparaten met hetzelfde Apple Account."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To samo niebo na innych urządzeniach z tym samym kontem Apple."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veja os mesmos céus em seus outros aparelhos com a mesma Conta Apple."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "То же небо на других ваших устройствах с тем же Аккаунтом Apple."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se samma himlar på dina andra enheter med samma Apple-konto."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูท้องฟ้าเดียวกันบนอุปกรณ์เครื่องอื่นที่ใช้บัญชี Apple เดียวกัน"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aynı Apple Hesabı’ndaki diğer cihazlarında da aynı gökyüzlerini gör."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xem cùng bầu trời trên các thiết bị khác dùng chung Tài khoản Apple."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在登录同一 Apple 账户的其他设备上，也能看到同样的天空。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在登入同一個 Apple 帳號的其他裝置上，也能看到同樣的天空。"
           }
         }
       }
@@ -1396,6 +1861,161 @@
         }
       }
     },
+    "되찾기" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استعادة"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Získat zpět"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hent tilbage"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurückholen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ανάκτηση"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recuperar"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palauta"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Récupérer"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pulihkan"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recupera"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "復元"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "되찾기"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hent tilbake"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terughalen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odzyskaj"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recuperar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Восстановить"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hämta tillbaka"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นำกลับมา"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geri getir"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lấy lại"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "恢复"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "還原"
+          }
+        }
+      }
+    },
     "모은 하늘 사진을 파일로 저장하고 다시 불러올 수 있어요." : {
       "comment" : "Roadmap item detail: backup and export",
       "localizations" : {
@@ -1547,6 +2167,161 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "احفظ صور سمائك في ملف واسترجعها متى شئت."
+          }
+        }
+      }
+    },
+    "모은 하늘을 더 깊이, 여러 기기에서 봐요. 연 구독이나 평생 중에 고르세요." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تأمّل سماواتك بعمق أكبر وعلى كل أجهزتك. اختر الاشتراك السنوي أو الشراء مدى الحياة."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prozkoumejte svá nebe hlouběji a na všech svých zařízeních. Vyberte roční předplatné nebo doživotní nákup."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se dybere ind i dine himle på alle dine enheder. Vælg årligt abonnement eller livstid."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieh tiefer in deine Himmel, auf all deinen Geräten. Wähle Jahresabo oder lebenslang."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δείτε τους ουρανούς σας πιο βαθιά, σε όλες τις συσκευές σας. Επιλέξτε ετήσια συνδρομή ή εφ’ όρου ζωής."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See your skies more deeply, on all your devices. Choose yearly or lifetime."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See your skies more deeply, on all your devices. Choose yearly or lifetime."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mira tus cielos más a fondo y en todos tus dispositivos. Elige suscripción anual o de por vida."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Katso taivaitasi syvemmin kaikilla laitteillasi. Valitse vuositilaus tai elinikäinen."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explorez vos ciels plus en profondeur, sur tous vos appareils. Choisissez l’abonnement annuel ou l’achat à vie."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lihat langit koleksimu lebih dalam, di semua perangkatmu. Pilih langganan tahunan atau seumur hidup."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guarda i tuoi cieli più a fondo, su tutti i tuoi dispositivi. Scegli l’abbonamento annuale o a vita."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "集めた空をもっと深く、複数のデバイスで楽しめます。年額か買い切りからお選びください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모은 하늘을 더 깊이, 여러 기기에서 봐요. 연 구독이나 평생 중에 고르세요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se dypere inn i himlene dine, på alle enhetene dine. Velg årsabonnement eller livstid."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bekijk je luchten dieper, op al je apparaten. Kies een jaarabonnement of levenslang."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zajrzyj głębiej w zebrane niebo na wszystkich swoich urządzeniach. Wybierz subskrypcję roczną lub dożywotnią."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veja seus céus com mais profundidade, em todos os seus aparelhos. Escolha a assinatura anual ou o vitalício."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Смотрите на собранное небо глубже и на всех своих устройствах. Выберите годовую подписку или покупку навсегда."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se dina himlar djupare, på alla dina enheter. Välj årsprenumeration eller livstid."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูท้องฟ้าที่สะสมไว้ได้ลึกขึ้นและดูได้หลายอุปกรณ์ เลือกได้ทั้งแบบรายปีหรือตลอดชีพ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Topladığın gökyüzlerine daha derin, tüm cihazlarında bak. Yıllık abonelik ya da ömür boyu seç."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ngắm bầu trời đã sưu tầm sâu hơn, trên mọi thiết bị của bạn. Chọn gói năm hoặc trọn đời."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更深入地欣赏收集的天空，在多台设备上都能看。可选择年订阅或终身买断。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更深入地欣賞收集的天空，在多部裝置上都能看。可選擇年訂閱或終身買斷。"
           }
         }
       }
@@ -1857,6 +2632,316 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "نسخ الصور احتياطيًا وتصديرها"
+          }
+        }
+      }
+    },
+    "사진은 이 기기에 저장됩니다. iCloud 백업 · %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تُحفظ الصور على هذا الجهاز. نسخة iCloud الاحتياطية · %@"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotky se ukládají do tohoto zařízení. Záloha na iCloudu · %@"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Billederne gemmes på denne enhed. iCloud-backup · %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos werden auf diesem Gerät gespeichert. iCloud-Backup · %@"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οι φωτογραφίες αποθηκεύονται σε αυτή τη συσκευή. Αντίγραφο iCloud · %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos are saved on this device. iCloud backup · %@"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos are saved on this device. iCloud backup · %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las fotos se guardan en este dispositivo. Copia en iCloud · %@"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuvat tallennetaan tähän laitteeseen. iCloud-varmuuskopio · %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vos photos sont enregistrées sur cet appareil. Sauvegarde iCloud · %@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto disimpan di perangkat ini. Cadangan iCloud · %@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le foto vengono salvate su questo dispositivo. Backup iCloud · %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真はこのデバイスに保存されます。iCloud バックアップ · %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사진은 이 기기에 저장됩니다. iCloud 백업 · %@"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildene lagres på denne enheten. iCloud-kopi · %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto's worden op dit apparaat bewaard. iCloud-reservekopie · %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zdjęcia są przechowywane na tym urządzeniu. Kopia w iCloud · %@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "As fotos ficam salvas neste aparelho. Backup no iCloud · %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фото хранятся на этом устройстве. Копия в iCloud · %@"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilderna sparas på den här enheten. iCloud-kopia · %@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปภาพจะถูกบันทึกไว้ในอุปกรณ์นี้ สำรองใน iCloud · %@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotoğraflar bu cihazda saklanır. iCloud yedeği · %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ảnh được lưu trên thiết bị này. Sao lưu iCloud · %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "照片保存在这台设备上。iCloud 备份 · %@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "照片儲存在這部裝置上。iCloud 備份 · %@"
+          }
+        }
+      }
+    },
+    "사진은 이 기기에 저장됩니다. 하늘이 많아 iCloud 백업에는 다 담지 못했어요. 설정의 백업 및 복원에서 파일로 내보내 두세요." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تُحفظ الصور على هذا الجهاز. سماواتك أكثر مما تتسع له نسخة iCloud الاحتياطية. صدّرها إلى ملف من قسم النسخ الاحتياطي في الإعدادات."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotky se ukládají do tohoto zařízení. Nebí je příliš mnoho a do zálohy na iCloudu se nevešla. Exportujte je do souboru v nastavení v části zálohování a obnova."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Billederne gemmes på denne enhed. Du har for mange himle til iCloud-backuppen. Eksportér dem til en fil under backup og gendannelse i indstillingerne."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos werden auf diesem Gerät gespeichert. Es sind zu viele Himmel für das iCloud-Backup. Exportiere sie in den Einstellungen unter Sichern und Wiederherstellen als Datei."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οι φωτογραφίες αποθηκεύονται σε αυτή τη συσκευή. Οι ουρανοί είναι πάρα πολλοί για το αντίγραφο στο iCloud. Εξαγάγετέ τους σε αρχείο από την ενότητα αντιγράφων στις Ρυθμίσεις."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos are saved on this device. You have too many skies to fit in the iCloud backup. Export them to a file from Backup and Restore in Settings."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos are saved on this device. You have too many skies to fit in the iCloud backup. Export them to a file from Backup and Restore in Settings."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las fotos se guardan en este dispositivo. Tienes tantos cielos que no caben en la copia de iCloud. Expórtalos a un archivo desde la sección de copia y restauración en Ajustes."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuvat tallennetaan tähän laitteeseen. Taivaita on liikaa iCloud-varmuuskopioon. Vie ne tiedostoon asetusten varmuuskopiointiosiosta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vos photos sont enregistrées sur cet appareil. Vous avez trop de ciels pour la sauvegarde iCloud. Exportez-les dans un fichier depuis la section de sauvegarde des réglages."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto disimpan di perangkat ini. Langitmu terlalu banyak untuk cadangan iCloud. Ekspor ke file dari bagian pencadangan di Pengaturan."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le foto vengono salvate su questo dispositivo. I cieli sono troppi per il backup su iCloud. Esportali in un file dalla sezione backup e ripristino delle impostazioni."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真はこのデバイスに保存されます。空が多く、iCloud バックアップに収まりませんでした。設定の「バックアップと復元」からファイルに書き出してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사진은 이 기기에 저장됩니다. 하늘이 많아 iCloud 백업에는 다 담지 못했어요. 설정의 백업 및 복원에서 파일로 내보내 두세요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildene lagres på denne enheten. Du har for mange himler til iCloud-kopien. Eksporter dem til en fil under sikkerhetskopiering i innstillingene."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto's worden op dit apparaat bewaard. Je hebt te veel luchten voor de iCloud-reservekopie. Exporteer ze naar een bestand via het onderdeel reservekopie in Instellingen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zdjęcia są przechowywane na tym urządzeniu. Jest ich za dużo, by zmieściły się w kopii iCloud. Wyeksportuj je do pliku w ustawieniach, w części o kopii zapasowej."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "As fotos ficam salvas neste aparelho. Há céus demais para o backup do iCloud. Exporte-os para um arquivo na seção de backup e restauração dos Ajustes."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фото хранятся на этом устройстве. Снимков слишком много, и в копию iCloud они не поместились. Сохраните их в файл в настройках, в разделе резервного копирования."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilderna sparas på den här enheten. Du har för många himlar för iCloud-kopian. Exportera dem till en fil under säkerhetskopiering i inställningarna."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปภาพจะถูกบันทึกไว้ในอุปกรณ์นี้ ท้องฟ้ามีมากเกินกว่าจะสำรองไว้ใน iCloud ได้ทั้งหมด โปรดส่งออกเป็นไฟล์จากเมนูสำรองและกู้คืนในการตั้งค่า"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotoğraflar bu cihazda saklanır. Gökyüzlerin iCloud yedeğine sığmayacak kadar çok. Ayarlar’daki yedekleme bölümünden dosyaya aktar."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ảnh được lưu trên thiết bị này. Bầu trời quá nhiều nên bản sao lưu iCloud không chứa hết. Hãy xuất ra tệp trong mục sao lưu và khôi phục ở Cài đặt."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "照片保存在这台设备上。天空太多，iCloud 备份放不下。请在设置的“备份与恢复”中导出为文件。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "照片儲存在這部裝置上。天空太多，iCloud 備份放不下。請在設定的「備份與還原」中輸出為檔案。"
           }
         }
       }
@@ -2481,6 +3566,161 @@
         }
       }
     },
+    "앱을 닫았다가 다시 열면 하늘이 돌아와요." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أغلق التطبيق ثم افتحه من جديد لتعود سماواتك."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zavřete aplikaci a znovu ji otevřete, nebe se vrátí."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luk appen, og åbn den igen, så er dine himle tilbage."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schließe die App und öffne sie wieder, dann sind deine Himmel zurück."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κλείστε την εφαρμογή και ανοίξτε την ξανά για να επιστρέψουν οι ουρανοί σας."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close the app and open it again to get your skies back."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close the app and open it again to get your skies back."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cierra la app y vuelve a abrirla para recuperar tus cielos."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sulje appi ja avaa se uudelleen, niin taivaasi palaavat."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fermez l’app puis rouvrez-la pour retrouver vos ciels."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutup aplikasi lalu buka lagi, langitmu akan kembali."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiudi l’app e riaprila per ritrovare i tuoi cieli."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリを閉じてもう一度開くと、空が戻ります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱을 닫았다가 다시 열면 하늘이 돌아와요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lukk appen og åpne den igjen, så er himlene dine tilbake."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sluit de app en open hem opnieuw, dan zijn je luchten terug."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamknij aplikację i otwórz ją ponownie, a niebo wróci."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feche o app e abra de novo para ter seus céus de volta."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закройте приложение и откройте снова — небо вернётся."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stäng appen och öppna den igen, så är dina himlar tillbaka."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิดแอปแล้วเปิดใหม่ ท้องฟ้าจะกลับมา"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uygulamayı kapatıp yeniden aç, gökyüzlerin geri gelecek."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đóng ứng dụng rồi mở lại, bầu trời của bạn sẽ trở về."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭 App 再重新打开，天空就会回来。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "關閉 App 再重新打開，天空就會回來。"
+          }
+        }
+      }
+    },
     "앱을 영어로도 쓸 수 있어요." : {
       "comment" : "Roadmap item detail: English",
       "localizations" : {
@@ -2946,6 +4186,316 @@
         }
       }
     },
+    "여러 기기에서 같은 하늘을, 홈 화면에서도 오늘의 판을." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السماوات نفسها على كل أجهزتك، ولوحة اليوم على شاشتك الرئيسية."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stejná nebe na všech zařízeních a Dnešní tabule na ploše."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De samme himle på alle enheder, og Dagens bræt på hjemmeskærmen."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieselben Himmel auf jedem Gerät, und „Brett heute“ auf dem Home-Bildschirm."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οι ίδιοι ουρανοί σε κάθε συσκευή, και ο σημερινός πίνακας στην οθόνη Αφετηρίας."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The same skies on every device, and Today’s Board on your Home Screen."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The same skies on every device, and Today’s Board on your Home Screen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los mismos cielos en cada dispositivo, y el Tablero de hoy en tu pantalla de inicio."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Samat taivaat joka laitteessa, ja Päivän lauta Koti-valikossa."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les mêmes ciels sur chaque appareil, et la Planche du jour sur l’écran d’accueil."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Langit yang sama di semua perangkat, dan Papan Hari Ini di Layar Utama."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gli stessi cieli su ogni dispositivo, e il Tabellone di oggi nella schermata Home."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "どのデバイスでも同じ空を、ホーム画面でも今日のボードを。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "여러 기기에서 같은 하늘을, 홈 화면에서도 오늘의 판을."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De samme himlene på alle enheter, og Dagens brett på Hjem-skjermen."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dezelfde luchten op elk apparaat, en Bord van vandaag op je beginscherm."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To samo niebo na każdym urządzeniu, a Dzisiejsza tablica na ekranie początkowym."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Os mesmos céus em cada aparelho, e o Quadro de hoje na Tela de Início."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Одно небо на всех устройствах, а «Доска сегодня» — на экране «Домой»."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Samma himlar på alla enheter, och Dagens bräde på hemskärmen."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ท้องฟ้าเดียวกันบนทุกอุปกรณ์ และกระดานวันนี้บนหน้าจอโฮม"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her cihazda aynı gökyüzleri, Ana Ekran’da Bugünün Tahtası."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cùng bầu trời trên mọi thiết bị, và Bảng hôm nay ngay trên Màn hình chính."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "多台设备看同一片天空，主屏幕上也能看今日格板。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "多部裝置看同一片天空，主畫面上也能看今日格板。"
+          }
+        }
+      }
+    },
+    "여러 기기에서 이어 쓰기" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المزامنة بين الأجهزة"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronizace zařízení"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synkroniser enheder"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geräte synchronisieren"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Συγχρονισμός συσκευών"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync across devices"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync across devices"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sincronizar dispositivos"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synkronoi laitteet"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchroniser vos appareils"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sinkronkan perangkat"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sincronizza i dispositivi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "複数のデバイスで同期"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "여러 기기에서 이어 쓰기"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synkroniser enheter"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apparaten synchroniseren"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronizacja urządzeń"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sincronizar aparelhos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Синхронизация устройств"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synka enheter"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซิงค์หลายอุปกรณ์"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cihazlar arası eşzamanlama"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đồng bộ nhiều thiết bị"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "多设备同步"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "多部裝置同步"
+          }
+        }
+      }
+    },
     "영어 지원" : {
       "comment" : "Roadmap item: English",
       "localizations" : {
@@ -3252,6 +4802,781 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "احذف كل صور السماء التي جمعتها من داخل التطبيق."
+          }
+        }
+      }
+    },
+    "이 기기로 되찾을까요? 나중에 설정에서도 할 수 있어요." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل تريد إعادتها إلى هذا الجهاز؟ يمكنك ذلك لاحقًا من الإعدادات أيضًا."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vrátit je do tohoto zařízení? Můžete to udělat i později v nastavení."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vil du hente dem til denne enhed? Du kan også gøre det senere i indstillingerne."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf dieses Gerät zurückholen? Das geht später auch in den Einstellungen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Να επιστρέψουν σε αυτή τη συσκευή; Μπορείτε να το κάνετε και αργότερα από τις Ρυθμίσεις."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bring them back to this device? You can also do this later in Settings."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bring them back to this device? You can also do this later in Settings."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Recuperarlos en este dispositivo? También puedes hacerlo después en Ajustes."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palautetaanko ne tähän laitteeseen? Voit tehdä sen myöhemminkin asetuksissa."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les récupérer sur cet appareil ? Vous pourrez aussi le faire plus tard dans les réglages."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pulihkan ke perangkat ini? Kamu juga bisa melakukannya nanti di Pengaturan."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vuoi recuperarli su questo dispositivo? Puoi farlo anche più tardi dalle impostazioni."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このデバイスに復元しますか？あとで設定からもできます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 기기로 되찾을까요? 나중에 설정에서도 할 수 있어요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vil du hente dem til denne enheten? Du kan også gjøre det senere i innstillingene."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terughalen naar dit apparaat? Het kan later ook in Instellingen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przywrócić je na to urządzenie? Możesz to zrobić także później w ustawieniach."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recuperar neste aparelho? Você também pode fazer isso depois nos Ajustes."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вернуть его на это устройство? Это можно сделать и позже в настройках."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vill du hämta dem till den här enheten? Du kan också göra det senare i inställningarna."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นำกลับมาไว้ในอุปกรณ์นี้ไหม ทำภายหลังในการตั้งค่าก็ได้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu cihaza geri getirilsin mi? Bunu daha sonra Ayarlar’dan da yapabilirsin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lấy lại về thiết bị này nhé? Bạn cũng có thể làm sau trong Cài đặt."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "要恢复到这台设备吗？以后也可以在设置中操作。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "要還原到這部裝置嗎？以後也可以在設定中操作。"
+          }
+        }
+      }
+    },
+    "이어 쓰기는 Pro에서 열려요" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المزامنة متاحة مع Pro"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronizace je součástí Pro"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synkronisering følger med Pro"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronisieren ist mit Pro verfügbar"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ο συγχρονισμός είναι στο Pro"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syncing unlocks with Pro"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syncing unlocks with Pro"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La sincronización está en Pro"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synkronointi kuuluu Pro-tasoon"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La synchronisation est incluse dans Pro"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sinkronisasi terbuka dengan Pro"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La sincronizzazione è inclusa in Pro"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同期は Pro で使えます"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이어 쓰기는 Pro에서 열려요"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synkronisering følger med Pro"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchroniseren zit in Pro"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronizacja jest w Pro"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A sincronização faz parte do Pro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Синхронизация доступна в Pro"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synkning ingår i Pro"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การซิงค์ใช้ได้ใน Pro"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eşzamanlama Pro ile açılır"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đồng bộ có trong Pro"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同步功能需要 Pro"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同步功能需要 Pro"
+          }
+        }
+      }
+    },
+    "자동 백업 · 복원" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ احتياطي تلقائي · استعادة"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatická záloha · Obnova"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisk backup · Gendan"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisches Backup · Wiederherstellen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αυτόματο αντίγραφο · Επαναφορά"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatic backup · Restore"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatic backup · Restore"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia automática · Restaurar"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automaattinen varmuuskopio · Palautus"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegarde auto · Restauration"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cadangan otomatis · Pulihkan"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup automatico · Ripristino"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動バックアップ · 復元"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자동 백업 · 복원"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisk sikkerhetskopi · Gjenopprett"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatische reservekopie · Herstel"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatyczna kopia · Odtwarzanie"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup automático · Restauração"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автокопия · восстановление"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisk säkerhetskopia · Återställ"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สำรองอัตโนมัติ · กู้คืน"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otomatik yedek · Geri yükleme"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tự động sao lưu · Khôi phục"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动备份 · 恢复"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動備份 · 還原"
+          }
+        }
+      }
+    },
+    "지금 하늘은 이 기기에 그대로 있고, 백업과 복원은 무료예요. Pro면 다른 기기에서도 같은 하늘을 이어 봐요." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سماواتك باقية على هذا الجهاز، والنسخ الاحتياطي والاستعادة مجانيان. ومع Pro ترى السماوات نفسها على أجهزتك الأخرى."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vaše nebe zůstává v tomto zařízení, zálohování a obnova jsou zdarma. S Pro uvidíte stejná nebe i na dalších zařízeních."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dine himle bliver på denne enhed, og backup og gendannelse er gratis. Med Pro ser du de samme himle på dine andre enheder."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Himmel bleiben auf diesem Gerät, Sichern und Wiederherstellen sind kostenlos. Mit Pro siehst du sie auch auf deinen anderen Geräten."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οι ουρανοί σας μένουν σε αυτή τη συσκευή, και η δημιουργία αντιγράφων και η επαναφορά είναι δωρεάν. Με το Pro τους βλέπετε και στις άλλες συσκευές σας."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your skies stay on this device, and backup and restore are free. With Pro, you see the same skies on your other devices too."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your skies stay on this device, and backup and restore are free. With Pro, you see the same skies on your other devices too."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tus cielos siguen en este dispositivo, y la copia y la restauración son gratis. Con Pro, ves los mismos cielos en tus otros dispositivos."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taivaasi pysyvät tässä laitteessa, ja varmuuskopiointi ja palautus ovat ilmaisia. Pro-tasolla näet samat taivaat myös muissa laitteissasi."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vos ciels restent sur cet appareil, et la sauvegarde et la restauration sont gratuites. Avec Pro, vous les voyez aussi sur vos autres appareils."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Langitmu tetap ada di perangkat ini, serta pencadangan dan pemulihan gratis. Dengan Pro, langit yang sama juga terlihat di perangkat lain."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I tuoi cieli restano su questo dispositivo, e backup e ripristino sono gratuiti. Con Pro li vedi anche sugli altri tuoi dispositivi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今の空はこのデバイスにそのまま残り、バックアップと復元は無料です。Pro なら、ほかのデバイスでも同じ空を見られます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지금 하늘은 이 기기에 그대로 있고, 백업과 복원은 무료예요. Pro면 다른 기기에서도 같은 하늘을 이어 봐요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Himlene dine blir på denne enheten, og sikkerhetskopi og gjenoppretting er gratis. Med Pro ser du de samme himlene på de andre enhetene dine."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je luchten blijven op dit apparaat, en reservekopie en herstel zijn gratis. Met Pro zie je dezelfde luchten ook op je andere apparaten."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Twoje niebo zostaje na tym urządzeniu, a kopia zapasowa i odtwarzanie są bezpłatne. Z Pro zobaczysz to samo niebo także na innych urządzeniach."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seus céus continuam neste aparelho, e o backup e a restauração são grátis. Com o Pro, você vê os mesmos céus em outros aparelhos."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Небо остаётся на этом устройстве, а копирование и восстановление бесплатны. С Pro то же небо будет и на других ваших устройствах."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dina himlar finns kvar på den här enheten, och säkerhetskopiering och återställning är gratis. Med Pro ser du samma himlar på dina andra enheter."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ท้องฟ้ายังอยู่ในอุปกรณ์นี้ครบ การสำรองและกู้คืนใช้ได้ฟรี หากใช้ Pro จะเห็นท้องฟ้าเดียวกันบนอุปกรณ์เครื่องอื่นด้วย"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gökyüzlerin bu cihazda duruyor, yedekleme ve geri yükleme ücretsiz. Pro ile aynı gökyüzlerini diğer cihazlarında da görürsün."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bầu trời vẫn nằm nguyên trên thiết bị này, sao lưu và khôi phục đều miễn phí. Có Pro, bạn xem được cùng bầu trời trên thiết bị khác."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "现在天空都好好地留在这台设备上，备份和恢复免费。有了 Pro，在其他设备上也能看到同样的天空。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在天空都好好地留在這部裝置上，備份和還原免費。有了 Pro，在其他裝置上也能看到同樣的天空。"
+          }
+        }
+      }
+    },
+    "지금은 되찾지 못했어요. 다음에 앱을 열 때 다시 물어볼게요." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّرت استعادتها الآن. سنسألك مجددًا عند فتح التطبيق في المرة القادمة."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teď se je nepodařilo získat zpět. Zeptáme se znovu při dalším otevření."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De kunne ikke hentes lige nu. Vi spørger igen, næste gang du åbner appen."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das hat gerade nicht geklappt. Wir fragen beim nächsten Öffnen noch einmal."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν ήταν δυνατή η ανάκτηση τώρα. Θα σας ρωτήσουμε ξανά την επόμενη φορά."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t get them back right now. We’ll ask again next time you open the app."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t get them back right now. We’ll ask again next time you open the app."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudieron recuperar ahora. Te preguntaremos la próxima vez que abras la app."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palautus ei onnistunut juuri nyt. Kysymme uudelleen, kun avaat apin seuraavan kerran."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de les récupérer pour l’instant. Nous vous le proposerons à la prochaine ouverture."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belum bisa dipulihkan sekarang. Kami akan bertanya lagi saat aplikasi dibuka berikutnya."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per ora non è stato possibile recuperarli. Te lo chiederemo alla prossima apertura."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今は復元できませんでした。次にアプリを開いたときにもう一度お聞きします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지금은 되찾지 못했어요. 다음에 앱을 열 때 다시 물어볼게요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De kunne ikke hentes akkurat nå. Vi spør igjen neste gang du åpner appen."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terughalen lukt nu niet. We vragen het opnieuw als je de app weer opent."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teraz nie udało się go odzyskać. Zapytamy ponownie przy następnym otwarciu."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não foi possível recuperar agora. Vamos perguntar de novo na próxima vez."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сейчас восстановить не удалось. Спросим ещё раз при следующем запуске."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Det gick inte att hämta dem just nu. Vi frågar igen nästa gång du öppnar appen."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตอนนี้ยังนำกลับมาไม่ได้ ไว้จะถามอีกครั้งเมื่อเปิดแอปครั้งหน้า"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şu anda geri getirilemedi. Uygulamayı bir sonraki açışında yeniden soracağız."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiện chưa lấy lại được. Lần mở ứng dụng tới sẽ hỏi lại bạn."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暂时无法恢复。下次打开 App 时会再问你。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暫時無法還原。下次打開 App 時會再問你。"
           }
         }
       }
@@ -5415,160 +7740,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ومع ذلك، هما لونان مختلفان."
-          }
-        }
-      }
-    },
-    "iCloud에 함께 보관" : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ukládat také do iCloudu"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gem også i iCloud"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Auch in iCloud sichern"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Φύλαξη και στο iCloud"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Also keep in iCloud"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Also keep in iCloud"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Guardar también en iCloud"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Säilytä myös iCloudissa"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conserver aussi dans iCloud"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Simpan juga di iCloud"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conserva anche su iCloud"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud にも保管"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud에 함께 보관"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ta vare på i iCloud også"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ook bewaren in iCloud"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przechowuj też w iCloud"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Guardar também no iCloud"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Хранить ещё и в iCloud"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Spara även i iCloud"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เก็บไว้ใน iCloud ด้วย"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud’da da sakla"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lưu thêm trong iCloud"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "同时保存在 iCloud"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "同時保存在 iCloud"
-          }
-        },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الاحتفاظ بنسخة في iCloud أيضًا"
           }
         }
       }
@@ -89525,160 +91696,6 @@
         }
       }
     },
-    "폰을 바꿔도 모은 하늘이 그대로 이어져요." : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nasbíraná nebe vám zůstanou i po výměně telefonu."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dine himle følger med, når du skifter telefon."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deine gesammelten Himmel ziehen mit, wenn du das Telefon wechselst."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Οι ουρανοί σας σας ακολουθούν κι όταν αλλάζετε τηλέφωνο."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your skies come with you when you change phones."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your skies come with you when you change phones."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tus cielos siguen contigo aunque cambies de teléfono."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keräämäsi taivaat säilyvät, vaikka vaihtaisit puhelinta."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vos ciels vous suivent quand vous changez de téléphone."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Langit koleksimu tetap ada meski kamu ganti ponsel."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "I tuoi cieli ti seguono anche se cambi telefono."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "機種を変えても、集めた空がそのまま引き継がれます。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "폰을 바꿔도 모은 하늘이 그대로 이어져요."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Himlene dine blir med når du bytter telefon."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Je luchten gaan mee als je van telefoon wisselt."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zebrane niebo zostaje z tobą także po zmianie telefonu."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seus céus continuam com você mesmo se trocar de celular."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Собранное небо останется с вами и на новом телефоне."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dina himlar följer med när du byter telefon."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปลี่ยนโทรศัพท์ ท้องฟ้าที่สะสมไว้ก็ยังอยู่ครบ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Telefon değiştirsen de topladığın gökyüzleri seninle kalır."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đổi điện thoại, bầu trời đã sưu tầm vẫn còn nguyên."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "换了手机，收集的天空也会原样延续。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "換了手機，收集的天空也會原樣延續。"
-          }
-        },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تنتقل سماواتك معك حين تغيّر هاتفك."
-          }
-        }
-      }
-    },
     "오늘의 하늘과 오늘의 판을 홈 화면 · 잠금 화면에서 봐요." : {
       "localizations" : {
         "cs" : {
@@ -91373,314 +93390,6 @@
         }
       }
     },
-    "iCloud 보관은 Pro에서 열려요" : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ukládání do iCloudu se odemyká s Pro"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opbevaring i iCloud låses op med Pro"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud-Sicherung ist mit Pro verfügbar"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Η φύλαξη στο iCloud ξεκλειδώνει με το Pro"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud storage unlocks with Pro"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud storage unlocks with Pro"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Guardar en iCloud se desbloquea con Pro"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud-säilytys avautuu Pro-tasossa"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La conservation dans iCloud se débloque avec Pro"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Simpan di iCloud terbuka di Pro"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La conservazione su iCloud si sblocca con Pro"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud 保管は Pro で使えます"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud 보관은 Pro에서 열려요"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lagring i iCloud låses opp med Pro"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bewaren in iCloud is beschikbaar met Pro"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przechowywanie w iCloud jest dostępne w Pro"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Guardar no iCloud é liberado no Pro"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Хранение в iCloud открывается в Pro"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lagring i iCloud låses upp med Pro"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การเก็บใน iCloud เปิดใช้ได้ใน Pro"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud’da saklama, Pro ile açılır"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lưu trong iCloud mở khóa trong Pro"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud 保存在 Pro 中解锁"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud 保存在 Pro 中解鎖"
-          }
-        },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الحفظ في iCloud يُفتح مع Pro"
-          }
-        }
-      }
-    },
-    "지금 하늘은 이 기기에 그대로 있어요. Pro면 폰을 바꿔도 모은 하늘이 이어져요." : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vaše nebe zůstává v tomto zařízení. S Pro vám zůstane i po výměně telefonu."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dine himle ligger trygt på denne enhed. Med Pro følger de med, når du skifter telefon."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deine Himmel sind auf diesem Gerät sicher. Mit Pro ziehen sie mit, wenn du das Telefon wechselst."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Οι ουρανοί σας μένουν σε αυτή τη συσκευή. Με το Pro σας ακολουθούν κι όταν αλλάζετε τηλέφωνο."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your skies are safe on this device. With Pro, they carry over when you change phones."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your skies are safe on this device. With Pro, they carry over when you change phones."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tus cielos siguen en este dispositivo. Con Pro, te acompañan aunque cambies de teléfono."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taivaasi ovat tallessa tässä laitteessa. Pro-tasolla ne säilyvät, vaikka vaihtaisit puhelinta."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vos ciels restent sur cet appareil. Avec Pro, ils vous suivent quand vous changez de téléphone."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Langitmu tetap ada di perangkat ini. Dengan Pro, koleksimu ikut pindah saat ganti ponsel."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "I tuoi cieli restano su questo dispositivo. Con Pro ti seguono anche se cambi telefono."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "今の空はこのデバイスにそのまま残っています。Pro なら、機種を変えても集めた空が引き継がれます。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "지금 하늘은 이 기기에 그대로 있어요. Pro면 폰을 바꿔도 모은 하늘이 이어져요."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Himlene dine ligger trygt på denne enheten. Med Pro blir de med når du bytter telefon."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Je luchten staan veilig op dit apparaat. Met Pro gaan ze mee als je van telefoon wisselt."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Twoje niebo zostaje na tym urządzeniu. Z Pro przejdzie z tobą także na nowy telefon."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seus céus continuam neste aparelho. Com o Pro, eles vão com você quando trocar de celular."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Сейчас небо хранится на этом устройстве. С Pro собранное небо перейдёт и на новый телефон."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dina himlar finns kvar på den här enheten. Med Pro följer de med när du byter telefon."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตอนนี้ท้องฟ้ายังอยู่ในอุปกรณ์นี้ครบ หากใช้ Pro เปลี่ยนโทรศัพท์แล้วท้องฟ้าที่สะสมไว้ก็ยังไปต่อได้"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gökyüzlerin bu cihazda duruyor. Pro ile telefon değiştirsen de seninle gelir."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bầu trời hiện vẫn nằm nguyên trên thiết bị này. Có Pro, đổi điện thoại bầu trời đã sưu tầm vẫn tiếp nối."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "现在天空都好好地留在这台设备上。有了 Pro，换手机后收集的天空也会延续。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "現在天空都好好地留在這部裝置上。有了 Pro，換手機後收集的天空也會延續。"
-          }
-        },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "سماواتك محفوظة على هذا الجهاز. ومع Pro تنتقل معك حين تغيّر هاتفك."
-          }
-        }
-      }
-    },
     "위젯은 Pro에서 열려요" : {
       "localizations" : {
         "cs" : {
@@ -92143,160 +93852,6 @@
         }
       }
     },
-    "모은 하늘을 더 깊이 보고, 오래 지켜요. 연 구독이나 평생 중에 고르세요." : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Prozkoumejte svá nebe hlouběji a uchovejte si je nadlouho. Vyberte roční předplatné nebo doživotní nákup."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se dybere ind i dine himle, og pas på dem længe. Vælg årligt abonnement eller livstid."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sieh tiefer in deine Himmel und bewahre sie lange auf. Wähle Jahresabo oder lebenslang."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Δείτε τους ουρανούς σας πιο βαθιά και κρατήστε τους για πολύ. Επιλέξτε ετήσια συνδρομή ή εφ’ όρου ζωής."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "See your skies more deeply and keep them for years. Choose yearly or lifetime."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "See your skies more deeply and keep them for years. Choose yearly or lifetime."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mira tus cielos más a fondo y guárdalos por mucho tiempo. Elige suscripción anual o de por vida."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Katso taivaitasi syvemmin ja säilytä ne pitkään. Valitse vuositilaus tai elinikäinen."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Explorez vos ciels plus en profondeur et gardez-les longtemps. Choisissez l’abonnement annuel ou l’achat à vie."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lihat langit koleksimu lebih dalam dan simpan lebih lama. Pilih langganan tahunan atau seumur hidup."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Guarda i tuoi cieli più a fondo e custodiscili a lungo. Scegli l’abbonamento annuale o a vita."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "集めた空をもっと深く見て、長く守ります。年額か買い切りからお選びください。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "모은 하늘을 더 깊이 보고, 오래 지켜요. 연 구독이나 평생 중에 고르세요."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se dypere inn i himlene dine, og ta vare på dem lenge. Velg årsabonnement eller livstid."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bekijk je luchten dieper en bewaar ze lang. Kies een jaarabonnement of levenslang."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zajrzyj głębiej w zebrane niebo i zachowaj je na długo. Wybierz subskrypcję roczną lub dożywotnią."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Veja seus céus com mais profundidade e guarde-os por muito tempo. Escolha a assinatura anual ou o vitalício."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Смотрите на собранное небо глубже и храните его долго. Выберите годовую подписку или покупку навсегда."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se dina himlar djupare och spara dem länge. Välj årsprenumeration eller livstid."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ดูท้องฟ้าที่สะสมไว้ได้ลึกขึ้นและเก็บไว้ได้นาน เลือกได้ทั้งแบบรายปีหรือตลอดชีพ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Topladığın gökyüzlerine daha derin bak ve uzun süre sakla. Yıllık abonelik ya da ömür boyu seç."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ngắm bầu trời đã sưu tầm sâu hơn và giữ chúng thật lâu. Chọn gói năm hoặc trọn đời."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更深入地欣赏收集的天空，长久珍藏。可选择年订阅或终身买断。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更深入地欣賞收集的天空，長久珍藏。可選擇年訂閱或終身買斷。"
-          }
-        },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تأمّل سماواتك بعمق أكبر واحفظها لسنوات. اختر الاشتراك السنوي أو الشراء مدى الحياة."
-          }
-        }
-      }
-    },
     "모은 색을 갈래별로 펼치고, 같은 시각의 하늘을 나란히." : {
       "localizations" : {
         "cs" : {
@@ -92447,160 +94002,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ألوانك مصنّفة في فئات، والساعة نفسها جنبًا إلى جنب."
-          }
-        }
-      }
-    },
-    "폰을 바꿔도 하늘은 그대로, 홈 화면에서도 오늘의 판을." : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nebe vám zůstane i po výměně telefonu a Dnešní tabule bude na ploše."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Himlene bliver, når du skifter telefon, og Dagens bræt ligger på hjemmeskærmen."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deine Himmel bleiben beim Telefonwechsel, und „Brett heute“ ist auf dem Home-Bildschirm."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Οι ουρανοί μένουν κι όταν αλλάζετε τηλέφωνο, και ο σημερινός πίνακας στην οθόνη Αφετηρίας."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your skies stay when you change phones, and Today’s Board sits on your Home Screen."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your skies stay when you change phones, and Today’s Board sits on your Home Screen."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tus cielos siguen al cambiar de teléfono, y el Tablero de hoy, en tu pantalla de inicio."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taivaat säilyvät puhelinta vaihtaessa, ja Päivän lauta näkyy Koti-valikossa."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vos ciels restent quand vous changez de téléphone, et la Planche du jour s’affiche sur l’écran d’accueil."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Langit tetap ada saat ganti ponsel, dan Papan Hari Ini hadir di Layar Utama."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "I cieli restano anche se cambi telefono, e il Tabellone di oggi è nella schermata Home."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "機種を変えても空はそのまま、ホーム画面でも今日のボードを。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "폰을 바꿔도 하늘은 그대로, 홈 화면에서도 오늘의 판을."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Himlene blir når du bytter telefon, og Dagens brett ligger på Hjem-skjermen."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Je luchten blijven als je van telefoon wisselt, en Bord van vandaag staat op je beginscherm."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Niebo zostaje po zmianie telefonu, a Dzisiejsza tablica jest na ekranie początkowym."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seus céus ficam mesmo ao trocar de celular, e o Quadro de hoje aparece na Tela de Início."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Небо остаётся при смене телефона, а «Доска сегодня» — на экране «Домой»."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Himlarna finns kvar när du byter telefon, och Dagens bräde syns på hemskärmen."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปลี่ยนโทรศัพท์ท้องฟ้าก็ยังอยู่ และเห็นกระดานวันนี้ได้บนหน้าจอโฮม"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Telefon değiştirsen de gökyüzlerin kalır, Bugünün Tahtası da Ana Ekran’da."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đổi điện thoại bầu trời vẫn còn, và Bảng hôm nay ngay trên Màn hình chính."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "换了手机天空依旧在，主屏幕上也能看今日格板。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "換了手機天空依舊在，主畫面上也能看今日格板。"
-          }
-        },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تبقى سماواتك حين تغيّر هاتفك، ولوحة اليوم على شاشتك الرئيسية."
           }
         }
       }
@@ -96759,160 +98160,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "المقارنة الأولى فقط"
-          }
-        }
-      }
-    },
-    "iCloud 보관 · 이어 쓰기" : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ukládání do iCloudu · synchronizace"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opbevaring i iCloud · Synkronisering"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud-Sicherung · Sync"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Φύλαξη στο iCloud · Συγχρονισμός"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud storage · Sync"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud storage · Sync"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Guardar en iCloud · Sincronizar"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud-säilytys · synkronointi"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conservation iCloud · Synchronisation"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Simpan di iCloud · Sinkronisasi"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conservazione su iCloud · Sincronizzazione"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud 保管 · 引き継ぎ"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud 보관 · 이어 쓰기"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lagring i iCloud · Synkronisering"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bewaren in iCloud · Synchronisatie"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przechowywanie w iCloud · synchronizacja"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Guardar no iCloud · Sincronizar"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Хранение в iCloud · синхронизация"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lagring i iCloud · Synkning"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เก็บใน iCloud · ใช้ต่อได้ทุกเครื่อง"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud’da saklama · Senkronizasyon"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lưu trong iCloud · Dùng tiếp trên máy khác"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud 保存 · 跨设备延续"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud 保存 · 跨裝置延續"
-          }
-        },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الحفظ في iCloud · المزامنة"
           }
         }
       }

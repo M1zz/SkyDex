@@ -516,11 +516,11 @@
       },
       {
         "q": "Wat gebeurt er als ik een ander apparaat neem?",
-        "a": "Met Pro staan je luchten in je eigen iCloud en gaan ze mee naar een nieuw apparaat met hetzelfde Apple Account. Er is geen account en geen server, en je foto's en kleuren worden nooit naar de ontwikkelaar gestuurd. Geen advertenties, geen tracking."
+        "a": "Van je luchten wordt één keer per dag een reservekopie gemaakt in je eigen iCloud (tot 200 MB), zodat je ze kunt herstellen na opnieuw installeren of op een nieuw apparaat. Met Pro blijven dezelfde luchten gesynchroniseerd op je apparaten. Er is geen account en geen server, en je foto's en kleuren worden nooit naar de ontwikkelaar gestuurd. Geen advertenties, geen tracking."
       },
       {
         "q": "Kan ik het gratis gebruiken?",
-        "a": "Ja. De lucht fotograferen, het bord, de kleurnamen, je regels en het Logboek zijn gratis. Plus ontgrendelt het palet, herhalingen en inkleuren door de lucht van een andere dag; Pro voegt daar bewaren in iCloud en de widgets aan toe. Je kiest een abonnement per week, maand of jaar, of betaalt één keer voor altijd."
+        "a": "Ja. De lucht fotograferen, het bord, de kleurnamen, je regels en het Logboek zijn gratis. Plus ontgrendelt het palet, herhalingen en inkleuren door de lucht van een andere dag; Pro voegt daar synchronisatie tussen apparaten en de widgets aan toe. Je kiest een abonnement per week, maand of jaar, of betaalt één keer voor altijd."
       },
       {
         "q": "Op welke apparaten werkt het?",

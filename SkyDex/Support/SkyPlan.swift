@@ -7,10 +7,11 @@
 //   · 무료: 찍기 · 사진에서 고르기, 하루 48칸 판과 빈 칸 길잡이, 색 이름, 한 마디, 기록(시간순),
 //           사진 저장 · 공유 · 지우기. **판은 끝까지 무료다.**
 //   · Plus: 팔레트(갈래별로 모아 보기), 되풀이(같은 시각, 다른 날), 다른 날의 하늘로.
-//   · Pro:  Plus 전부 + iCloud에 함께 보관 · 이어 쓰기, 위젯 두 개.
+//   · Pro:  Plus 전부 + 여러 기기에서 이어 쓰기(iCloud 동기화), 위젯 두 개.
 //
 //  ⚠️ 절대 잠그지 않는 것: 접근성, 이미 모은 하늘 보기 · 지우기(기록), 사진 저장 · 공유,
-//     저장소를 못 열었다는 알림. 백업 금고(LeeoVault)도 그대로 무료다 — 동기화가 아니라 지키는 일이다.
+//     저장소를 못 열었다는 알림. 자동 백업 · iCloud 백업 · 복원(LeeoVault)과 예전 하늘 되찾기(SkyRecovery)도
+//     무료다 — 동기화가 아니라 지키는 일이다. 예전부터 무료로 동기화하던 기기는 그대로 둔다(`SkyDexApp.keepsCloud`).
 //
 //  상품 로드 · 구매 · 복원 · 거래 리스너(다른 기기, 가족 공유, 환불, 구독 만료) · 팁은 전부 `LeeoStore` 안에 있다.
 //  이 클래스는 그 값을 SwiftUI `@Observable` 로 옮겨 적고, 칸 하나로 줄여 줄 뿐이다.
@@ -63,7 +64,7 @@ enum SkyFeature: String, CaseIterable, Identifiable {
         case .palette: String(localized: "팔레트")
         case .repeats: String(localized: "되풀이")
         case .recolor: String(localized: "다른 날의 하늘로")
-        case .cloud:   String(localized: "iCloud에 함께 보관")
+        case .cloud:   String(localized: "여러 기기에서 이어 쓰기")
         case .widgets: String(localized: "위젯 두 개")
         }
     }
@@ -73,7 +74,7 @@ enum SkyFeature: String, CaseIterable, Identifiable {
         case .palette: String(localized: "모은 색을 파랑 · 회색 · 노을빛 갈래별로 펼쳐 봐요.")
         case .repeats: String(localized: "같은 시각, 다른 날의 하늘을 나란히 견줘요.")
         case .recolor: String(localized: "사진에 다른 날의 색을 입혀 보고 그대로 공유해요.")
-        case .cloud:   String(localized: "폰을 바꿔도 모은 하늘이 그대로 이어져요.")
+        case .cloud:   String(localized: "같은 Apple 계정의 다른 기기에서도 같은 하늘을 봐요.")
         case .widgets: String(localized: "오늘의 하늘과 오늘의 판을 홈 화면 · 잠금 화면에서 봐요.")
         }
     }
@@ -299,10 +300,9 @@ final class SkyStore {
             sellsPlans = true
             UserDefaults.standard.set(true, forKey: Self.sellsPlansKey)
         }
-        // 먼저 모은 사람이 새 폰에 다시 받았으면, 원래 그랬듯 iCloud 에서 하늘을 되찾게 둔다.
-        if store.isGrandfathered { SkyDexApp.preferCloudByDefault() }
-
         guard entitlementsChecked else { return }
+        // Pro(먼저 모은 사람 포함)는 다음에 열 때부터 iCloud 로 이어 쓴다.
+        SkyDexApp.notePro(tier == .pro)
         // 위젯은 결제를 볼 수 없다. 앱이 공유 컨테이너에 한 줄로 적어 두고, 바뀐 판에만 다시 그리게 한다.
         if SkySnapshot.setProOpen(allows(.widgets)) { WidgetCenter.shared.reloadAllTimelines() }
     }

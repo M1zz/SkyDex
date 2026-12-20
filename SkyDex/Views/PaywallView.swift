@@ -92,7 +92,7 @@ struct PaywallView: View {
             Text("하늘색 Plus · Pro")
                 .font(.largeTitle.weight(.bold))
                 .accessibilityAddTraits(.isHeader)
-            Text("모은 하늘을 더 깊이 보고, 오래 지켜요. 연 구독이나 평생 중에 고르세요.")
+            Text("모은 하늘을 더 깊이, 여러 기기에서 봐요. 연 구독이나 평생 중에 고르세요.")
                 .font(.body)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
@@ -108,8 +108,8 @@ struct PaywallView: View {
                         String(localized: "같은 시각인데 날마다 이렇게 달라요. 처음 한 번은 그대로 보여 드렸어요."))
         case .recolor: (String(localized: "다른 날의 하늘로는 Plus에서 열려요"),
                         String(localized: "이 사진에 다른 날의 하늘색을 입혀 보고, 그대로 공유해요."))
-        case .cloud:   (String(localized: "iCloud 보관은 Pro에서 열려요"),
-                        String(localized: "지금 하늘은 이 기기에 그대로 있어요. Pro면 폰을 바꿔도 모은 하늘이 이어져요."))
+        case .cloud:   (String(localized: "이어 쓰기는 Pro에서 열려요"),
+                        String(localized: "지금 하늘은 이 기기에 그대로 있고, 백업과 복원은 무료예요. Pro면 다른 기기에서도 같은 하늘을 이어 봐요."))
         case .widgets: (String(localized: "위젯은 Pro에서 열려요"),
                         String(localized: "앱을 열지 않아도 오늘의 판과 빈 칸이 홈 화면에 보여요."))
         }
@@ -133,7 +133,7 @@ struct PaywallView: View {
             cardTitle(tier.title, current: plans.tier == tier)
             tagline(tier == .plus
                     ? String(localized: "모은 색을 갈래별로 펼치고, 같은 시각의 하늘을 나란히.")
-                    : String(localized: "폰을 바꿔도 하늘은 그대로, 홈 화면에서도 오늘의 판을."))
+                    : String(localized: "여러 기기에서 같은 하늘을, 홈 화면에서도 오늘의 판을."))
             row("checkmark.circle", tier == .plus ? String(localized: "무료의 모든 것") : String(localized: "Plus의 모든 것"))
             ForEach(features(in: tier)) { feature in
                 row(feature.systemImage, feature.title, note: feature.note, highlighted: feature == highlight)
@@ -536,10 +536,11 @@ struct PlanComparisonTable: View {
         Line(title: String(localized: "48칸 판 · 색 이름 · 한 마디"), free: .yes, plus: .yes, pro: .yes),
         Line(title: String(localized: "기록 (시간순)"), free: .yes, plus: .yes, pro: .yes),
         Line(title: String(localized: "사진 저장 · 공유 · 지우기"), free: .yes, plus: .yes, pro: .yes),
+        Line(title: String(localized: "자동 백업 · 복원"), free: .yes, plus: .yes, pro: .yes),
         Line(title: String(localized: "팔레트"), free: .partly(String(localized: "미리보기")), plus: .yes, pro: .yes),
         Line(title: String(localized: "되풀이"), free: .partly(String(localized: "첫 비교 한 번")), plus: .yes, pro: .yes),
         Line(title: String(localized: "다른 날의 하늘로"), free: .no, plus: .yes, pro: .yes),
-        Line(title: String(localized: "iCloud 보관 · 이어 쓰기"), free: .no, plus: .no, pro: .yes),
+        Line(title: String(localized: "여러 기기에서 이어 쓰기"), free: .no, plus: .no, pro: .yes),
         Line(title: String(localized: "위젯 2종"), free: .no, plus: .no, pro: .yes),
     ]}
 

@@ -516,11 +516,11 @@
       },
       {
         "q": "Hvad sker der, når jeg skifter telefon?",
-        "a": "Med Pro gemmes dine himle i din egen iCloud, så de følger med til en ny enhed, der er logget ind med den samme Apple-konto. Der er ingen konto og ingen server, og dine billeder og farver sendes aldrig til udvikleren. Ingen reklamer, ingen sporing."
+        "a": "Dine himle sikkerhedskopieres én gang om dagen til din egen iCloud (op til 200 MB), så du kan gendanne dem efter en geninstallation eller på en ny enhed. Med Pro synkroniseres de samme himle mellem dine enheder. Der er ingen konto og ingen server, og dine billeder og farver sendes aldrig til udvikleren. Ingen reklamer, ingen sporing."
       },
       {
         "q": "Kan jeg bruge den gratis?",
-        "a": "Ja. At fotografere himlen, brættet, farvenavnene, dine linjer og Log er gratis. Plus låser op for paletten, gentagelser og at farve gennem en anden dags himmel; Pro lægger iCloud-opbevaring og widgets oven i alt fra Plus. Du vælger et ugentligt, månedligt eller årligt abonnement eller et engangskøb for altid."
+        "a": "Ja. At fotografere himlen, brættet, farvenavnene, dine linjer og Log er gratis. Plus låser op for paletten, gentagelser og at farve gennem en anden dags himmel; Pro lægger synkronisering mellem enheder og widgets oven i alt fra Plus. Du vælger et ugentligt, månedligt eller årligt abonnement eller et engangskøb for altid."
       },
       {
         "q": "Hvilke enheder virker den på?",

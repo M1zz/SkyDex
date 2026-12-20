@@ -116,7 +116,8 @@ struct ArchiveView: View {
                         // it answers with a fact, not a promise: what iCloud
                         // last agreed to, and when.
                         // 새 짜임에서는 뺀다. 같은 줄이 설정 ▸ 보관 아래에 있다.
-                        if !plain {
+                        // 다만 백업이 넘쳐 올라가지 못한 것은 여기서도 알린다.
+                        if !plain || (CloudSync.shared.state == .local && CloudSync.backupIsTooLarge) {
                             Section {
                                 EmptyView()
                             } footer: {
