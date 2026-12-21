@@ -9,6 +9,183 @@
 영어는 한국어를 옮긴 문장이 아니라 그 언어로 다시 쓴 문장이되,
 항목 수와 순서는 한국어와 맞춘다.
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+해 지기 전에 노을 알림을 받아 보세요
+백업과 복원을 무료로 쓸 수 있어요
+지운 하늘이 다시 나타나던 문제를 고쳤어요
+영어 화면에 한국어가 섞이던 문제를 고쳤어요
+
+### App Store (en-US, en-US)
+
+Get a reminder before the sun sets
+Backup and restore are now free
+Fixed deleted skies coming back
+Fixed Korean text showing up in English
+
+### App Store (en-GB)
+
+Get a reminder before the sun sets
+Backup and restore are now free
+Fixed deleted skies coming back
+Fixed Korean text showing up in English
+
+### App Store (ja, ja)
+
+日の入り前に夕焼けの通知が届きます
+バックアップと復元が無料になりました
+削除した空が戻ってくる問題を直しました
+英語の画面に韓国語が混ざる問題を直しました
+
+### App Store (zh-Hans, zh-Hans)
+
+日落前收到晚霞提醒
+备份与恢复现已免费
+修复了已删除的天空重新出现的问题
+修复了英文界面夹杂韩文的问题
+
+### App Store (zh-Hant, zh-Hant)
+
+日落前收到晚霞提醒
+備份與回復現已免費
+修正已刪除的天空重新出現的問題
+修正英文介面夾雜韓文的問題
+
+### App Store (Russian, ru)
+
+Напоминание о закате до захода солнца
+Резервная копия теперь бесплатна
+Удалённое небо больше не возвращается
+В английской версии больше нет корейского
+
+### App Store (es-MX, es-MX)
+
+Recibe un aviso antes del atardecer
+Respaldar y restaurar ahora es gratis
+Los cielos borrados ya no reaparecen
+Ya no aparece coreano en otros idiomas
+
+### App Store (de-DE, de-DE)
+
+Erinnerung kurz vor Sonnenuntergang
+Sichern und Wiederherstellen ist jetzt gratis
+Gelöschte Himmel tauchen nicht mehr auf
+Kein koreanischer Text mehr auf Deutsch
+
+### App Store (fr-FR, fr-FR)
+
+Un rappel avant le coucher du soleil
+Sauvegarde et restauration gratuites
+Les ciels supprimés ne reviennent plus
+Plus de texte coréen en français
+
+### App Store (Italian, it)
+
+Un promemoria prima del tramonto
+Backup e ripristino ora sono gratuiti
+I cieli eliminati non ricompaiono più
+Niente più testo coreano in altre lingue
+
+### App Store (pt-BR, pt-BR)
+
+Receba um lembrete antes do pôr do sol
+Backup e restauração agora são grátis
+Céus apagados não voltam mais
+Sem texto em coreano em outros idiomas
+
+### App Store (Thai, th)
+
+รับการเตือนก่อนพระอาทิตย์ตก
+สำรองและกู้คืนข้อมูลได้ฟรีแล้ว
+แก้ปัญหาท้องฟ้าที่ลบแล้วกลับมาอีก
+แก้ปัญหาข้อความภาษาเกาหลีปนในภาษาอื่น
+
+### App Store (Vietnamese, vi)
+
+Nhận lời nhắc trước khi mặt trời lặn
+Sao lưu và khôi phục nay miễn phí
+Đã sửa lỗi bầu trời đã xóa hiện lại
+Đã sửa lỗi lẫn tiếng Hàn ở ngôn ngữ khác
+
+### App Store (Czech, cs)
+
+Připomínka před západem slunce
+Zálohování a obnova jsou nově zdarma
+Smazaná obloha se už nevrací
+Opraven korejský text v jiných jazycích
+
+### App Store (Danish, da)
+
+Få en påmindelse før solnedgang
+Sikkerhedskopi og gendannelse er nu gratis
+Slettede himle dukker ikke op igen
+Koreansk tekst vises ikke længere
+
+### App Store (Greek, el)
+
+Υπενθύμιση πριν από το ηλιοβασίλεμα
+Αντίγραφα και επαναφορά πλέον δωρεάν
+Οι σβησμένοι ουρανοί δεν επιστρέφουν πια
+Διορθώθηκε το κορεατικό κείμενο
+
+### App Store (Finnish, fi)
+
+Saat muistutuksen ennen auringonlaskua
+Varmuuskopiointi ja palautus on nyt ilmaista
+Poistetut taivaat eivät enää palaa
+Koreankielinen teksti ei enää näy
+
+### App Store (Indonesian, id)
+
+Dapatkan pengingat sebelum matahari terbenam
+Cadangkan dan pulihkan kini gratis
+Langit yang dihapus tidak muncul lagi
+Teks Korea tidak lagi muncul di bahasa lain
+
+### App Store (Norwegian, nb)
+
+Få en påminnelse før solnedgang
+Sikkerhetskopi og gjenoppretting er gratis
+Slettede himler dukker ikke opp igjen
+Koreansk tekst vises ikke lenger
+
+### App Store (nl-NL, nl-NL)
+
+Krijg een herinnering vóór zonsondergang
+Back-up en herstel zijn nu gratis
+Verwijderde luchten komen niet meer terug
+Geen Koreaanse tekst meer in het Nederlands
+
+### App Store (Polish, pl)
+
+Przypomnienie przed zachodem słońca
+Kopia i przywracanie są teraz bezpłatne
+Usunięte nieba już nie wracają
+Koreański tekst nie pojawia się już
+
+### App Store (Swedish, sv)
+
+Få en påminnelse före solnedgången
+Säkerhetskopia och återställning är gratis
+Raderade himlar dyker inte upp igen
+Koreansk text visas inte längre
+
+### App Store (Turkish, tr)
+
+Gün batmadan önce hatırlatma alın
+Yedekleme ve geri yükleme artık ücretsiz
+Silinen gökyüzleri artık geri gelmiyor
+Araya karışan Korece metinler düzeltildi
+
+### App Store (Arabic, ar)
+
+تذكير قبل غروب الشمس
+النسخ الاحتياطي والاستعادة مجانًا الآن
+السماء المحذوفة لم تعد تظهر مجددًا
+إصلاح ظهور نص كوري في لغات أخرى
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)
