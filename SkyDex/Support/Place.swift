@@ -41,6 +41,17 @@ final class Place: NSObject {
         manager.desiredAccuracy = kCLLocationAccuracyKilometer
     }
 
+    /// 친구에게 보내는 하늘 카드에 적을 동네 이름 (→ ClipInvite.swift). 위치를 모르면 nil.
+    /// 저장해 둔 대략의 좌표를 동네 이름으로만 바꾼다 — 좌표 자체는 링크에 넣지 않는다.
+    static func areaName() async -> String? {
+        let defaults = UserDefaults.standard
+        guard let latitude = defaults.object(forKey: "skydex.latitude") as? Double,
+              let longitude = defaults.object(forKey: "skydex.longitude") as? Double else { return nil }
+        let marks = try? await CLGeocoder().reverseGeocodeLocation(CLLocation(latitude: latitude, longitude: longitude))
+        guard let mark = marks?.first else { return nil }
+        return mark.subLocality ?? mark.locality ?? mark.administrativeArea
+    }
+
     /// Call when the board appears. Asks the first time and then only takes a
     /// fresh reading, which matters for someone who travels a time zone.
     func refresh() {

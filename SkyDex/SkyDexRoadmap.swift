@@ -20,6 +20,9 @@ extension SkyDexSpec {
         // MARK: 다음에 만들어요
         // 새 화면 짜임. 꺼져 있고, 설정 ▸ 앞으로 만들 기능에서 미리 켜 볼 수 있다(-leeo.preview.design.new YES).
         .newDesign(),
+        .init(id: "sky.clip", status: .building,
+              title: NSLocalizedString("친구에게 링크로 오늘의 하늘 보내기", comment: "Roadmap item: send today's sky colour to a friend as a link that opens an App Clip"),
+              detail: NSLocalizedString("하늘색 카드를 링크로 보내면 친구는 앱 없이 바로 보고, 자기 하늘을 찍어 돌려줄 수 있어요.", comment: "Roadmap item detail: sky colour link opens an App Clip")),
         .init(id: "a11y.voiceover", status: .building,
               title: NSLocalizedString("VoiceOver로 더 편하게", comment: "Roadmap item: better VoiceOver support"),
               detail: NSLocalizedString("화면 읽기 기능이 단추와 하늘 칸을 빠짐없이, 알맞은 순서로 읽어 줘요.", comment: "Roadmap item detail: better VoiceOver support")),

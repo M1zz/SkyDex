@@ -7,7 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		132EC335E49DA122F9F4C8F6 /* SkyDexClipApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C841296D0D86C4CECA9526 /* SkyDexClipApp.swift */; };
 		348E6D834D46A7D8A17FA881 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C641B705C973D5DB8996657A /* Foundation.framework */; };
+		44396F2547C7D55E72177374 /* SkyDexClip.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = 60CC03FFA1B6E559AA6AD605 /* SkyDexClip.app */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6E748265CDF1814B5D0AA84E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C641B705C973D5DB8996657A /* Foundation.framework */; };
+		71A5D66160C9350EF4AB19F9 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 25007875CFDD0E0604983128 /* InfoPlist.xcstrings */; };
 		A1B2C3D4000000000000002A /* SkyDexWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000020 /* SkyDexWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		A1B2C3D40000000000000040 /* RGB.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000030 /* RGB.swift */; };
 		A1B2C3D40000000000000041 /* Lab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000031 /* Lab.swift */; };
@@ -16,9 +20,18 @@
 		A1B2C3D40000000000000044 /* SkySnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000034 /* SkySnapshot.swift */; };
 		A1B2C3D40000000000000050 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D40000000000000051 /* LeeoKit */; };
 		A1B2C3D400000000000000F2 /* SkyLocale.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400000000000000F1 /* SkyLocale.swift */; };
+		CC468DC0F3FBA309A9809C5F /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C04907FFD32E6299EA031EAF /* Localizable.xcstrings */; };
+		E2874BD653AFCADE10A22D2E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 8760611DB4F63E127CD70A40 /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		38AE120A1D088BBEAAC06840 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1B2C3D40000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 38522BCF052BF367C317B6B3;
+			remoteInfo = SkyDexClip;
+		};
 		3BC2EB606483AC9802A2563F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A1B2C3D40000000000000001 /* Project object */;
@@ -54,10 +67,24 @@
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F3BD7851A750859F2E714818 /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+				44396F2547C7D55E72177374 /* SkyDexClip.app in Embed App Clips */,
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		05F2614816D65AACA1E09F7F /* SkyDexTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SkyDexTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		25007875CFDD0E0604983128 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		60CC03FFA1B6E559AA6AD605 /* SkyDexClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SkyDexClip.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8760611DB4F63E127CD70A40 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		A1B2C3D40000000000000005 /* SkyDex.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SkyDex.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A1B2C3D40000000000000020 /* SkyDexWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SkyDexWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		A1B2C3D40000000000000030 /* RGB.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyDex/ColorScience/RGB.swift; sourceTree = "<group>"; };
@@ -67,9 +94,31 @@
 		A1B2C3D40000000000000034 /* SkySnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyDex/Support/SkySnapshot.swift; sourceTree = "<group>"; };
 		A1B2C3D40000000000000060 /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/Version.xcconfig; sourceTree = "<group>"; };
 		A1B2C3D400000000000000F1 /* SkyLocale.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyDex/Support/SkyLocale.swift; sourceTree = "<group>"; };
+		A4C841296D0D86C4CECA9526 /* SkyDexClipApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SkyDexClipApp.swift; sourceTree = "<group>"; };
 		B1047913A377997038A1DBE9 /* SkyDexUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SkyDexUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C04907FFD32E6299EA031EAF /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		C641B705C973D5DB8996657A /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		CE26C8A129EC757F8CBAD78E /* SkyDexClip.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = SkyDexClip.entitlements; sourceTree = "<group>"; };
+		E2670E541B18182E295A3B1C /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		44E6973032E1660A49967BF8 /* Exceptions for "SkyDex" folder in "SkyDexClip" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Models/ClipInvite.swift,
+				Views/SkyCardView.swift,
+				ColorScience/Lab.swift,
+				ColorScience/RGB.swift,
+				ColorScience/DeltaE.swift,
+				ColorScience/SkySimile.swift,
+				ColorScience/SkyColorExtractor.swift,
+				Assets.xcassets,
+				AppIcon.icon,
+			);
+			target = 38522BCF052BF367C317B6B3 /* SkyDexClip */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		6B49FC33EB264D0671394EBF /* SkyDexTests */ = {
@@ -89,6 +138,7 @@
 		A1B2C3D40000000000000004 /* SkyDex */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
+				44E6973032E1660A49967BF8 /* Exceptions for "SkyDex" folder in "SkyDexClip" target */,
 			);
 			path = SkyDex;
 			sourceTree = "<group>";
@@ -103,6 +153,14 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		43F0F23D5B458B48DEDE4209 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E748265CDF1814B5D0AA84E /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		61E914AA17525C24E400C7B7 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -163,6 +221,7 @@
 				6B49FC33EB264D0671394EBF /* SkyDexTests */,
 				3EF46B95034AC2BF0BE2AF75 /* Frameworks */,
 				96CDB3D5F3DDAF91650BFDB0 /* SkyDexUITests */,
+				B72FCCF5BD186669BF557264 /* SkyDexClip */,
 			);
 			sourceTree = "<group>";
 		};
@@ -173,6 +232,7 @@
 				A1B2C3D40000000000000020 /* SkyDexWidgets.appex */,
 				05F2614816D65AACA1E09F7F /* SkyDexTests.xctest */,
 				B1047913A377997038A1DBE9 /* SkyDexUITests.xctest */,
+				60CC03FFA1B6E559AA6AD605 /* SkyDexClip.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -188,6 +248,20 @@
 				A1B2C3D400000000000000F1 /* SkyLocale.swift */,
 			);
 			name = "Shared with the widgets";
+			sourceTree = "<group>";
+		};
+		B72FCCF5BD186669BF557264 /* SkyDexClip */ = {
+			isa = PBXGroup;
+			children = (
+				A4C841296D0D86C4CECA9526 /* SkyDexClipApp.swift */,
+				25007875CFDD0E0604983128 /* InfoPlist.xcstrings */,
+				C04907FFD32E6299EA031EAF /* Localizable.xcstrings */,
+				8760611DB4F63E127CD70A40 /* PrivacyInfo.xcprivacy */,
+				E2670E541B18182E295A3B1C /* Info.plist */,
+				CE26C8A129EC757F8CBAD78E /* SkyDexClip.entitlements */,
+			);
+			name = SkyDexClip;
+			path = SkyDexClip;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -214,6 +288,23 @@
 			productReference = 05F2614816D65AACA1E09F7F /* SkyDexTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		38522BCF052BF367C317B6B3 /* SkyDexClip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 82BDFE7C6F8E96C79D857B7C /* Build configuration list for PBXNativeTarget "SkyDexClip" */;
+			buildPhases = (
+				AD5959D63E096981F908E57E /* Sources */,
+				43F0F23D5B458B48DEDE4209 /* Frameworks */,
+				0883C5D58969C07298377CED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SkyDexClip;
+			productName = SkyDexClip;
+			productReference = 60CC03FFA1B6E559AA6AD605 /* SkyDexClip.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
 		A1B2C3D40000000000000006 /* SkyDex */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A1B2C3D4000000000000000B /* Build configuration list for PBXNativeTarget "SkyDex" */;
@@ -222,11 +313,13 @@
 				A1B2C3D40000000000000008 /* Frameworks */,
 				A1B2C3D40000000000000009 /* Resources */,
 				A1B2C3D40000000000000029 /* Embed Foundation Extensions */,
+				F3BD7851A750859F2E714818 /* Embed App Clips */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				A1B2C3D4000000000000002B /* PBXTargetDependency */,
+				40403AD8399871A26B695548 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				A1B2C3D40000000000000004 /* SkyDex */,
@@ -343,11 +436,22 @@
 				A1B2C3D40000000000000022 /* SkyDexWidgets */,
 				0CD32E77B4CC207650987D9C /* SkyDexTests */,
 				A34AC4377B52FCCF6717713A /* SkyDexUITests */,
+				38522BCF052BF367C317B6B3 /* SkyDexClip */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		0883C5D58969C07298377CED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71A5D66160C9350EF4AB19F9 /* InfoPlist.xcstrings in Resources */,
+				CC468DC0F3FBA309A9809C5F /* Localizable.xcstrings in Resources */,
+				E2874BD653AFCADE10A22D2E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		249B242006A0F3768C36F4CD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -413,9 +517,24 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AD5959D63E096981F908E57E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				132EC335E49DA122F9F4C8F6 /* SkyDexClipApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		40403AD8399871A26B695548 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SkyDexClip;
+			platformFilter = ios;
+			target = 38522BCF052BF367C317B6B3 /* SkyDexClip */;
+			targetProxy = 38AE120A1D088BBEAAC06840 /* PBXContainerItemProxy */;
+		};
 		935AD95BE3F449C0289FCD0F /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = SkyDex;
@@ -454,6 +573,41 @@
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
+		};
+		41E2070CD11B402006512E42 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = SkyDexClip/SkyDexClip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SkyDexClip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "하늘색";
+				INFOPLIST_KEY_NSCameraUsageDescription = "하늘을 찍어 그 색을 뽑습니다. 사진은 색을 뽑은 뒤 남기지 않고 어디로도 보내지 않습니다.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.SkyDex.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
 		};
 		528827D2E23CD1805DDE77DC /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -681,6 +835,42 @@
 			};
 			name = Debug;
 		};
+		C81FDFBD8978139B643003F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = SkyDexClip/SkyDexClip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SkyDexClip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "하늘색";
+				INFOPLIST_KEY_NSCameraUsageDescription = "하늘을 찍어 그 색을 뽑습니다. 사진은 색을 뽑은 뒤 남기지 않고 어디로도 보내지 않습니다.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.SkyDex.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		D613703FECDCCE545DFAA618 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -707,6 +897,15 @@
 			buildConfigurations = (
 				528827D2E23CD1805DDE77DC /* Release */,
 				BA6990C62734E3772E39C20E /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		82BDFE7C6F8E96C79D857B7C /* Build configuration list for PBXNativeTarget "SkyDexClip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C81FDFBD8978139B643003F8 /* Release */,
+				41E2070CD11B402006512E42 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -63,6 +63,8 @@ struct PhotoDetailView: View {
 
     @State private var plans = SkyStore.shared
     @State private var paywall: SkyFeature?
+    /// 친구에게 보내는 카드에 적을 동네 이름 (→ Place.areaName)
+    @State private var placeName: String?
 
     private var written: Bool { !entry.note.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
 
@@ -82,6 +84,7 @@ struct PhotoDetailView: View {
             .scrollDismissesKeyboard(.interactively)
             .navigationBarTitleDisplayMode(.inline)
             .task(id: borrowKey) { await borrow() }
+            .task { placeName = await Place.areaName() }
             .task {
                 gatherLenses()
                 if let borrowed, plans.allows(.recolor) { lens = lenses.first { $0.hex == borrowed } }
@@ -120,6 +123,14 @@ struct PhotoDetailView: View {
                         .accessibilityLabel("저장 · 공유")
                         .disabled(working)
                     }
+                }
+                // 친구에게 이 하늘 보내기 — 앱 없이 열리는 링크로 색 · 시각 · 동네만 간다 (→ ClipInvite.swift)
+                ToolbarItem(placement: .topBarTrailing) {
+                    ShareLink(item: ClipInvite(hex: entry.hex, capturedAt: entry.capturedAt, place: placeName).url,
+                              message: Text("지금 내 하늘이에요")) {
+                        Image(systemName: "paperplane")
+                    }
+                    .accessibilityLabel("친구에게 이 하늘 보내기")
                 }
                 ToolbarItem(placement: .confirmationAction) {
                     // Once there is a line on the card, the way out stops being

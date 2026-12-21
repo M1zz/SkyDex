@@ -8,6 +8,8 @@ import UserNotifications
 struct SkyDexApp: App {
     private let container: ModelContainer
     @Environment(\.scenePhase) private var scenePhase
+    /// 친구가 링크로 보낸 하늘 (→ ClipInvite.swift)
+    @State private var friendSky: ClipInvite?
 
     init() {
         // 백업 금고 · 사용량 기록 · 분석 싱크 · 크래시 진단 · 사용현황 스냅샷. 전부 실패해도
@@ -46,6 +48,22 @@ struct SkyDexApp: App {
                 .storeFallbackNotice()
                 // 창 크기로 접힘을 재서 아래로 흘린다. 시트 · 알림창도 접힌 선을 비킨다 (LeeoKit Fold).
                 .foldAware()
+                // 친구가 보낸 하늘 — 앱이 깔려 있으면 앱 클립 대신 여기로 온다. 앱 클립에서 보고 앱을 깔았으면 처음 열 때 꺼낸다.
+                .onContinueUserActivity(NSUserActivityTypeBrowsingWeb) { activity in
+                    if let invite = ClipInvite(url: activity.webpageURL) { friendSky = invite }
+                }
+                .task { if friendSky == nil { friendSky = ClipInvite.takeFromClip() } }
+                .sheet(item: $friendSky) { invite in
+                    NavigationStack {
+                        ScrollView { SkyCardView(invite: invite).padding(20) }
+                            .navigationTitle(Text("친구가 보낸 하늘"))
+                            .navigationBarTitleDisplayMode(.inline)
+                            .toolbar {
+                                ToolbarItem(placement: .confirmationAction) { Button("닫기") { friendSky = nil } }
+                            }
+                    }
+                    .presentationDetents([.medium, .large])
+                }
                 // Spotlight 에 싣는 하늘을 지금 것에 맞춘다. 열 때 한 번, 뒤로 보낼 때마다.
                 .task { await SkyLibrary.reindex(container) }
                 // 산 것 · 먼저 쓴 사람 · 파는 상품을 켤 때 한 번 읽는다 (→ Support/SkyPlan.swift).
