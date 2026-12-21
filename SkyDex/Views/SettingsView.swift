@@ -134,7 +134,7 @@ struct SettingsView: View {
     /// Pro 이거나, 예전부터 무료로 동기화하던 기기.
     private var cloudIsOpen: Bool { plans.allows(.cloud) || SkyDexApp.keepsCloud }
 
-    /// 설정 맨 위 '요금제와 응원': 지금 쓰는 칸, 구독 관리, 평생으로 바꾸기, 개발자 응원하기, 선물하기, 복원.
+    /// 설정 맨 위 '요금제와 응원': 지금 쓰는 칸, 구독 관리, 평생으로 바꾸기, 내 회원 카드, 개발자 응원하기, 선물하기, 복원.
     private var planSection: some View {
         Section {
             HStack {
@@ -152,6 +152,8 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showingGraduation = true }
                 }
             }
+            // 내 회원 카드: 요금제 · 응원 중 높은 쪽의 등급. 등급이 있을 때만 선다.
+            LeeoMemberCardRow<SkyDexSpec>()
             // 개발자 응원하기: 판매 중인 팁이 있어야 선다.
             LeeoTipJarLink<SkyDexSpec>(tipJar: plans.tipJar)
             if let first = plans.store.gifts.first, let last = plans.store.gifts.last {
