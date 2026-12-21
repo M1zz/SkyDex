@@ -164,6 +164,14 @@ and the Privacy Policy are shown at the bottom of the purchase screen.
 Tips: Settings → **Support the Developer** offers three optional consumable tips
 (`com.leeo.SkyDex.tip.small`, `com.leeo.SkyDex.tip.medium`, `com.leeo.SkyDex.tip.large`). They unlock nothing.
 
+Gifts: Settings → **Send a Gift**, in the same Manage Subscription section, opens one screen
+with four optional consumable gifts — Plus 1 Month, Plus 1 Year, Pro 1 Month, Pro 1 Year
+(`com.leeo.SkyDex.gift.plus.monthly`, `com.leeo.SkyDex.gift.plus.yearly`,
+`com.leeo.SkyDex.gift.pro.monthly`, `com.leeo.SkyDex.gift.pro.yearly`). Buying one unlocks
+nothing for the buyer: the app hands over an App Store offer-code link
+(`apps.apple.com/redeem`) to share, and the recipient redeems it through Apple's own
+redemption sheet. The row appears once the gift products load from the App Store.
+
 Product IDs: `com.leeo.SkyDex.plus.weekly`, `com.leeo.SkyDex.plus.monthly`,
 `com.leeo.SkyDex.plus.yearly`, `com.leeo.SkyDex.plus.lifetime`, `com.leeo.SkyDex.pro.weekly`,
 `com.leeo.SkyDex.pro.monthly`, `com.leeo.SkyDex.pro.yearly`, `com.leeo.SkyDex.pro.lifetime`,
