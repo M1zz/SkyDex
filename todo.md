@@ -1035,3 +1035,7 @@ Guideline 5.2.5, 같은 Submission 837283f7. 이번 문구는 "표기가 없다"
 `remove-weatherkit` 브랜치가 이 삭제고, 그 부모인 `weatherkit-attribution`에 표기까지
 완성된 WeatherKit 코드가 그대로 남아 있다. 포털/계약 문제가 풀리는 날 그 브랜치를
 다시 가져오면 된다.
+
+## 경쟁 앱 비교로 더한 것 (2026-12-24)
+- [x] 보관함을 달력으로 보기 (무료, SkyCalendarView)
+- [ ] 실기기에서 여러 달이 쌓인 보관함으로 확인

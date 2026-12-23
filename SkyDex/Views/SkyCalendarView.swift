@@ -67,7 +67,8 @@ struct SkyCalendarView<Row: View>: View {
 
     @ViewBuilder
     private func cell(_ day: Date, skies: [SkyEntry]) -> some View {
-        let number = Text(day, format: .dateTime.day())
+        // 숫자만 — 날짜 모양으로 쓰면 한국어 · 일본어에서 "24일" 이 되어 칸이 빽빽하다
+        let number = Text(calendar.component(.day, from: day), format: .number)
             .font(.body)
             .monospacedDigit()
             .lineLimit(1)
