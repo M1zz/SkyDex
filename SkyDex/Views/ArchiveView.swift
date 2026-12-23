@@ -34,6 +34,8 @@ struct ArchiveView: View {
     @State private var showingSettings = false
     @State private var showing: Showing = .list
     #endif
+    /// 기록을 목록 대신 달력으로 본다.
+    @AppStorage("archive.asCalendar") private var asCalendar = false
     @State private var groups: [PaletteGroup] = []
     @State private var plans = SkyStore.shared
     /// 잠긴 자리를 눌러 연 페이월.
@@ -82,6 +84,8 @@ struct ArchiveView: View {
                     } else {
                         repeatsLocked
                     }
+                } else if asCalendar {
+                    SkyCalendarView(entries: entries, onOpen: { selected = $0 }, row: row)
                 } else {
                     // Same paper as the board. A list on its own grey while the
                     // board sits on white made the two screens look like two
@@ -156,6 +160,14 @@ struct ArchiveView: View {
                 if closable {
                     ToolbarItem(placement: .cancellationAction) {
                         Button("닫기", systemImage: "xmark") { dismiss() }
+                    }
+                }
+                if !entries.isEmpty, showing == .list {
+                    ToolbarItem(placement: .topBarTrailing) {
+                        Button(asCalendar ? "목록으로 보기" : "달력으로 보기",
+                               systemImage: asCalendar ? "list.bullet" : "calendar") {
+                            asCalendar.toggle()
+                        }
                     }
                 }
                 ToolbarItem(placement: .topBarTrailing) {
