@@ -1018,7 +1018,7 @@ Guideline 5.2.5, 같은 Submission 837283f7. 이번 문구는 "표기가 없다"
 - [x] `Tools/SpectrumCheck.swift`가 `SkyForecast`를 쓰고 있어 같이 정리.
 - [x] 빌드 3 → 4. Release clean build, 경고 0.
 - [x] `app-review-notes.md` 12번을 "WeatherKit — not used"로 다시 씀. 5·8·9번의 언급도 정리.
-- [x] `app-review-reply.md` — 심사 답장 초안.
+- [x] `notes/app-review-reply.md` — 심사 답장 초안.
 
 ### 남은 일 (사람이 해야 함)
 - [ ] Xcode → Signing & Capabilities에서 **WeatherKit capability가 남아 있으면 제거**.
@@ -1027,7 +1027,7 @@ Guideline 5.2.5, 같은 Submission 837283f7. 이번 문구는 "표기가 없다"
 - [ ] 아카이브 → 1.0 (4) 업로드.
 - [ ] App Review Information Notes를 새 12번 내용으로 교체. **녹화는 첨부하지 않는다**
       (보여줄 WeatherKit 기능이 없다).
-- [ ] 리젝 메시지에 `app-review-reply.md` 답장 보내기.
+- [ ] 리젝 메시지에 `notes/app-review-reply.md` 답장 보내기.
 - [ ] developer.apple.com → Identifiers → `com.leeo.SkyDex`의 WeatherKit 체크는 그대로 두어도
       무방하나, 나중에 혼선을 막으려면 꺼 두는 편이 낫다.
 
