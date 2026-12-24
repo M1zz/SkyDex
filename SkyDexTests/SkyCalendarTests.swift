@@ -40,4 +40,9 @@ final class SkyCalendarTests: XCTestCase {
     func testNoSkiesNoMonths() {
         XCTAssertTrue(SkyMonth.months(of: [], calendar: calendar).isEmpty)
     }
+
+    /// 달력은 Pro 에서 열린다. 시간순 목록은 잠그는 목록에 없다.
+    func testCalendarOpensWithPro() {
+        XCTAssertEqual(SkyFeature.calendar.tier, .pro)
+    }
 }

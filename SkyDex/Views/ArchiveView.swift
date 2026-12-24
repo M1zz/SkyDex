@@ -34,8 +34,9 @@ struct ArchiveView: View {
     @State private var showingSettings = false
     @State private var showing: Showing = .list
     #endif
-    /// 기록을 목록 대신 달력으로 본다.
-    @AppStorage("archive.asCalendar") private var asCalendar = false
+    /// 기록을 목록 대신 달력으로 본다(Pro). 구독이 끝나면 목록으로 돌아간다.
+    @AppStorage("archive.asCalendar") private var wantsCalendar = false
+    private var asCalendar: Bool { wantsCalendar && plans.allows(.calendar) }
     @State private var groups: [PaletteGroup] = []
     @State private var plans = SkyStore.shared
     /// 잠긴 자리를 눌러 연 페이월.
@@ -166,7 +167,7 @@ struct ArchiveView: View {
                     ToolbarItem(placement: .topBarTrailing) {
                         Button(asCalendar ? "목록으로 보기" : "달력으로 보기",
                                systemImage: asCalendar ? "list.bullet" : "calendar") {
-                            asCalendar.toggle()
+                            if plans.allows(.calendar) { wantsCalendar.toggle() } else { paywall = .calendar }
                         }
                     }
                 }

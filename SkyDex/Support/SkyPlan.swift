@@ -7,7 +7,7 @@
 //   · 무료: 찍기 · 사진에서 고르기, 하루 48칸 판과 빈 칸 길잡이, 색 이름, 한 마디, 기록(시간순),
 //           사진 저장 · 공유 · 지우기. **판은 끝까지 무료다.**
 //   · Plus: 팔레트(갈래별로 모아 보기), 되풀이(같은 시각, 다른 날), 다른 날의 하늘로.
-//   · Pro:  Plus 전부 + 여러 기기에서 이어 쓰기(iCloud 동기화), 위젯 두 개.
+//   · Pro:  Plus 전부 + 여러 기기에서 이어 쓰기(iCloud 동기화), 위젯 두 개, 기록을 달력으로 보기.
 //
 //  ⚠️ 절대 잠그지 않는 것: 접근성, 이미 모은 하늘 보기 · 지우기(기록), 사진 저장 · 공유,
 //     저장소를 못 열었다는 알림. 자동 백업 · iCloud 백업 · 복원(LeeoVault)과 예전 하늘 되찾기(SkyRecovery)도
@@ -46,6 +46,7 @@ enum SkyFeature: String, CaseIterable, Identifiable {
     case recolor
     case cloud
     case widgets
+    case calendar
 
     var id: String { rawValue }
 
@@ -53,7 +54,7 @@ enum SkyFeature: String, CaseIterable, Identifiable {
     var tier: SkyTier {
         switch self {
         case .palette, .repeats, .recolor: .plus
-        case .cloud, .widgets:             .pro
+        case .cloud, .widgets, .calendar:  .pro
         }
     }
 
@@ -66,6 +67,7 @@ enum SkyFeature: String, CaseIterable, Identifiable {
         case .recolor: String(localized: "다른 날의 하늘로")
         case .cloud:   String(localized: "여러 기기에서 이어 쓰기")
         case .widgets: String(localized: "위젯 두 개")
+        case .calendar: String(localized: "달력")
         }
     }
 
@@ -76,6 +78,7 @@ enum SkyFeature: String, CaseIterable, Identifiable {
         case .recolor: String(localized: "사진에 다른 날의 색을 입혀 보고 그대로 공유해요.")
         case .cloud:   String(localized: "같은 Apple 계정의 다른 기기에서도 같은 하늘을 봐요.")
         case .widgets: String(localized: "오늘의 하늘과 오늘의 판을 홈 화면 · 잠금 화면에서 봐요.")
+        case .calendar: String(localized: "모은 하늘을 날짜마다 그날의 색으로 봐요. 시간순 목록은 무료예요.")
         }
     }
 
@@ -86,6 +89,7 @@ enum SkyFeature: String, CaseIterable, Identifiable {
         case .recolor: "paintpalette"
         case .cloud:   "icloud"
         case .widgets: "apps.iphone"
+        case .calendar: "calendar"
         }
     }
 }

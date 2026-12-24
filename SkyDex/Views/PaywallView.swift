@@ -112,6 +112,7 @@ struct PaywallView: View {
                         String(localized: "지금 하늘은 이 기기에 그대로 있고, 백업과 복원은 무료예요. Pro면 다른 기기에서도 같은 하늘을 이어 봐요."))
         case .widgets: (String(localized: "위젯은 Pro에서 열려요"),
                         String(localized: "앱을 열지 않아도 오늘의 판과 빈 칸이 홈 화면에 보여요."))
+        case .calendar: (String(localized: "달력은 Pro에서 열려요"), feature.note)
         }
         return VStack(alignment: .leading, spacing: 8) {
             Text(title)
