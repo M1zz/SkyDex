@@ -9,6 +9,158 @@
 영어는 한국어를 옮긴 문장이 아니라 그 언어로 다시 쓴 문장이되,
 항목 수와 순서는 한국어와 맞춘다.
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+Pro에서 모은 하늘을 달력으로 봐요
+링크로 친구와 서로의 하늘색을 주고받아요
+구매한 분은 설정에서 회원 카드를 볼 수 있어요
+
+### App Store (en-US, en-US)
+
+With Pro, see your collected skies on a calendar
+Trade sky colors with a friend by link
+Plus and Pro members get a card in Settings
+
+### App Store (en-GB)
+
+With Pro, see your collected skies on a calendar
+Swap sky colours with a friend by link
+Plus and Pro members get a card in Settings
+
+### App Store (ja, ja)
+
+Proなら集めた空をカレンダーで見られます
+リンクで友だちと空の色を送り合えます
+PlusとProの方は設定で会員カードを見られます
+
+### App Store (zh-Hans, zh-Hans)
+
+Pro 可用日历查看收集的天空
+用链接和朋友交换彼此的天空颜色
+Plus 和 Pro 用户可在设置中查看会员卡
+
+### App Store (zh-Hant, zh-Hant)
+
+Pro 可用月曆查看收集的天空
+用連結和朋友交換彼此的天空顏色
+Plus 和 Pro 用戶可在設定中查看會員卡
+
+### App Store (Russian, ru)
+
+В Pro собранное небо видно в календаре
+Обменивайтесь цветом неба с другом по ссылке
+У владельцев Plus и Pro есть карта в настройках
+
+### App Store (es-MX, es-MX)
+
+Con Pro, mira tus cielos en un calendario
+Intercambia el color del cielo por enlace
+Con Plus o Pro tienes tu tarjeta en Ajustes
+
+### App Store (de-DE, de-DE)
+
+Mit Pro siehst du deine Himmel im Kalender
+Tausche Himmelsfarben mit Freunden per Link
+Mit Plus oder Pro gibt es eine Mitgliedskarte
+
+### App Store (fr-FR, fr-FR)
+
+Avec Pro, voyez vos ciels dans un calendrier
+Échangez la couleur du ciel par lien
+Avec Plus ou Pro, votre carte est dans Réglages
+
+### App Store (Italian, it)
+
+Con Pro vedi i tuoi cieli in un calendario
+Scambia il colore del cielo con un link
+Con Plus o Pro hai la tua tessera in Impostazioni
+
+### App Store (pt-BR, pt-BR)
+
+No Pro, veja seus céus em um calendário
+Troque a cor do céu com um amigo por link
+Quem tem Plus ou Pro vê seu cartão nos Ajustes
+
+### App Store (Thai, th)
+
+Pro ดูท้องฟ้าที่สะสมไว้ในปฏิทินได้
+แลกสีท้องฟ้ากับเพื่อนด้วยลิงก์
+ผู้ใช้ Plus และ Pro ดูบัตรสมาชิกได้ในการตั้งค่า
+
+### App Store (Vietnamese, vi)
+
+Pro cho xem bầu trời đã sưu tập trên lịch
+Trao đổi màu trời với bạn bè qua liên kết
+Người dùng Plus và Pro có thẻ hội viên ở Cài đặt
+
+### App Store (Czech, cs)
+
+V Pro uvidíte svá nebe v kalendáři
+Vyměňte si s přáteli barvu nebe přes odkaz
+S Plus nebo Pro máte v Nastavení členskou kartu
+
+### App Store (Danish, da)
+
+Med Pro ser du dine himle i en kalender
+Byt himmelfarver med en ven via link
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Greek, el)
+
+Με το Pro βλέπεις τους ουρανούς σου σε ημερολόγιο
+Αντάλλαξε το χρώμα του ουρανού με σύνδεσμο
+Με Plus ή Pro έχεις κάρτα μέλους στις Ρυθμίσεις
+
+### App Store (Finnish, fi)
+
+Prossa näet keräämäsi taivaat kalenterissa
+Vaihda taivaan värejä ystävän kanssa linkillä
+Plus- ja Pro-käyttäjillä on jäsenkortti
+
+### App Store (Indonesian, id)
+
+Dengan Pro, lihat koleksi langitmu di kalender
+Bertukar warna langit dengan teman lewat tautan
+Pengguna Plus dan Pro punya kartu di Pengaturan
+
+### App Store (Norwegian, nb)
+
+Med Pro ser du himlene dine i en kalender
+Bytt himmelfarger med en venn via lenke
+Med Plus eller Pro får du et medlemskort
+
+### App Store (nl-NL, nl-NL)
+
+Met Pro zie je je luchten in een kalender
+Ruil luchtkleuren met een vriend via een link
+Met Plus of Pro heb je een ledenkaart
+
+### App Store (Polish, pl)
+
+W Pro zobaczysz swoje nieba w kalendarzu
+Wymieniaj się kolorem nieba przez link
+Masz Plus lub Pro? Karta czeka w Ustawieniach
+
+### App Store (Swedish, sv)
+
+Med Pro ser du dina himlar i en kalender
+Byt himmelsfärger med en vän via länk
+Med Plus eller Pro får du ett medlemskort
+
+### App Store (Turkish, tr)
+
+Pro ile topladığınız gökyüzünü takvimde görün
+Arkadaşınızla bağlantıyla gökyüzü rengi paylaşın
+Plus ve Pro kullanıcılarının kartı Ayarlar'da
+
+### App Store (Arabic, ar)
+
+مع Pro شاهد سماواتك في تقويم
+تبادل لون السماء مع صديق عبر رابط
+لمشتركي Plus وPro بطاقة عضوية في الإعدادات
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
