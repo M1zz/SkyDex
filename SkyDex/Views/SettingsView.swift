@@ -138,12 +138,14 @@ struct SettingsView: View {
     private var planSection: some View {
         Section {
             // 산 사람은 눌러서 내 회원 카드로 들어간다
-            LeeoPlanLink<SkyDexSpec> {
+            LeeoPlanLink<SkyDexSpec>(plans.tier.plan) {
                 HStack {
                     Text("지금 쓰는 칸")
                     Spacer()
                     Text(plans.tier.title).foregroundStyle(.secondary)
                 }
+            } plans: {
+                PaywallView()
             }
             if plans.tier < .pro {
                 Button(plans.tier == .free ? "Plus · Pro 보기" : "Pro로 올리기") { showingPlans = true }
