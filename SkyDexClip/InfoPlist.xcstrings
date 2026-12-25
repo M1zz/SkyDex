@@ -169,7 +169,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Take a photo of the sky to pick out its colour. The photo isn’t kept after that and is never sent anywhere."
+            "value" : "Take a photo of the sky to pick out its color. The photo isn’t kept after that and is never sent anywhere."
           }
         },
         "en-GB" : {
@@ -217,7 +217,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prends le ciel en photo pour en extraire la couleur. La photo n’est ensuite ni conservée ni envoyée."
+            "value" : "Prenez le ciel en photo pour en extraire la couleur. La photo n’est ensuite ni conservée ni envoyée."
           }
         },
         "it" : {
@@ -259,7 +259,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Φωτογράφισε τον ουρανό για να βγει το χρώμα του. Η φωτογραφία δεν κρατιέται μετά και δεν στέλνεται πουθενά."
+            "value" : "Φωτογραφίστε τον ουρανό για να βγει το χρώμα του. Η φωτογραφία δεν κρατιέται μετά και δεν στέλνεται πουθενά."
           }
         },
         "fi" : {
@@ -271,7 +271,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Foto langit untuk mengambil warnanya. Setelah itu foto tidak disimpan dan tidak dikirim ke mana pun."
+            "value" : "Kamera dipakai memotret langit untuk mengambil warnanya. Setelah itu foto tidak disimpan dan tidak dikirim ke mana pun."
           }
         },
         "nb" : {

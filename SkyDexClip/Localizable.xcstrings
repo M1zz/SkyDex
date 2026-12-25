@@ -386,7 +386,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auberginehud"
+            "value" : "Aubergineskind"
           }
         },
         "el" : {
@@ -410,7 +410,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auberginehud"
+            "value" : "Aubergineskall"
           }
         },
         "nl" : {
@@ -724,7 +724,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nästan vitt, med ett lager blått. En mycket klar middag."
+            "value" : "Nästan vitt, med ett lager blått. En alldeles klar himmel mitt på dagen."
           }
         },
         "tr" : {
@@ -866,7 +866,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mleczna szarość, w której rozmywa się drugi brzeg."
+            "value" : "Mleczna szarość, w której rozmywa się to, co po drugiej stronie."
           }
         },
         "sv" : {
@@ -1138,7 +1138,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vaaleanpunertava oranssi, jossa pinta on kypsynyt."
+            "value" : "Pinnalta kypsynyt vaaleanpunertava oranssi."
           }
         },
         "id" : {
@@ -1262,7 +1262,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hồng sấy phủ phấn trắng. Cam đục."
+            "value" : "Quả hồng sấy phủ phấn trắng. Cam đục."
           }
         },
         "cs" : {
@@ -1310,7 +1310,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaki z białym nalotem. Mętny pomarańcz."
+            "value" : "Persymona z białym nalotem. Mętny pomarańcz."
           }
         },
         "sv" : {
@@ -1558,7 +1558,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Màu hồng sấy"
+            "value" : "Màu quả hồng sấy"
           }
         },
         "cs" : {
@@ -1606,7 +1606,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suszony kaki"
+            "value" : "Suszona persymona"
           }
         },
         "sv" : {
@@ -1618,7 +1618,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hurma kurusu"
+            "value" : "Kuru trabzon hurması"
           }
         },
         "ar" : {
@@ -2920,7 +2920,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Air dalam"
+            "value" : "Perairan dalam"
           }
         },
         "nb" : {
@@ -3080,7 +3080,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diepe-badblauw"
+            "value" : "Blauw van het diepe"
           }
         },
         "pl" : {
@@ -3262,13 +3262,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Blank screen"
+            "value" : "Switched-off screen"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Blank screen"
+            "value" : "Switched-off screen"
           }
         },
         "ja" : {
@@ -3872,7 +3872,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "剩葡萄酒色"
+            "value" : "喝剩的葡萄酒色"
           }
         },
         "zh-Hant" : {
@@ -3950,7 +3950,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viinin tilkka"
+            "value" : "Viinitilkka"
           }
         },
         "id" : {
@@ -4093,7 +4093,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Στείλε τον ουρανό μου"
+            "value" : "Αποστολή του ουρανού μου"
           }
         },
         "fi" : {
@@ -4188,7 +4188,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Capturar mi cielo"
+            "value" : "Captar mi cielo"
           }
         },
         "de" : {
@@ -4212,7 +4212,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotografar meu céu"
+            "value" : "Captar meu céu"
           }
         },
         "th" : {
@@ -4242,7 +4242,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Φωτογράφισε τον ουρανό μου"
+            "value" : "Φωτογράφιση του ουρανού μου"
           }
         },
         "fi" : {
@@ -4254,7 +4254,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Foto Langitku"
+            "value" : "Potret Langitku"
           }
         },
         "nb" : {
@@ -5052,19 +5052,19 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "アイロンをかけた白シャツ"
+            "value" : "アイロンをかけた白シャツの色"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "熨平的白衬衫"
+            "value" : "熨平的白衬衫色"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "燙平的白襯衫"
+            "value" : "燙平的白襯衫色"
           }
         },
         "ru" : {
@@ -5320,7 +5320,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silmek isteyeceğiniz puslu bir sarılık."
+            "value" : "Silmek isteyeceğin puslu bir sarılık."
           }
         },
         "ar" : {
@@ -5468,7 +5468,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silseniz de değişmeyen renk. Mavimsi orta gri."
+            "value" : "Silsen de değişmeyen renk. Mavimsi orta gri."
           }
         },
         "ar" : {
@@ -5964,7 +5964,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chabacano verde"
+            "value" : "Chabacano a medio madurar"
           }
         },
         "de" : {
@@ -5988,7 +5988,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Damasco verde"
+            "value" : "Damasco meio maduro"
           }
         },
         "th" : {
@@ -6154,7 +6154,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Modrá, když pastelkou silně přitlačíte na papír."
+            "value" : "Modrá, když voskovkou silně přitlačíte na papír."
           }
         },
         "da" : {
@@ -7556,13 +7556,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ink-stone black"
+            "value" : "Inkstone black"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ink-stone black"
+            "value" : "Inkstone black"
           }
         },
         "ja" : {
@@ -7586,7 +7586,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Тушь"
+            "value" : "Тушь для каллиграфии"
           }
         },
         "es" : {
@@ -7676,7 +7676,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tusz"
+            "value" : "Tusz kaligraficzny"
           }
         },
         "sv" : {
@@ -7716,7 +7716,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ほこりをかぶった本棚"
+            "value" : "ほこりをかぶった本棚の色"
           }
         },
         "zh-Hans" : {
@@ -7942,7 +7942,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το μπλε ενός σακακιού που φοριέται χρόνια. Ούτε μαύρο ούτε μπλε."
+            "value" : "Το μπλε μαρέν ενός σακακιού που φοριέται χρόνια. Ούτε μαύρο ούτε μπλε."
           }
         },
         "fi" : {
@@ -8160,7 +8160,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "古紙の色"
+            "value" : "古びた紙の色"
           }
         },
         "zh-Hans" : {
@@ -8528,7 +8528,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rødorange, lige før den bliver for blød."
+            "value" : "Rødorange, lige før den brister."
           }
         },
         "el" : {
@@ -8552,7 +8552,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rødoransje, like før den blir for myk."
+            "value" : "Rødoransje, like før den sprekker."
           }
         },
         "nl" : {
@@ -8688,7 +8688,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Haalistunut muste"
+            "value" : "Huuhdottu muste"
           }
         },
         "id" : {
@@ -9344,19 +9344,19 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "色あせた紺のカーテン"
+            "value" : "色あせた紺のカーテンの色"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "褪色的藏青窗帘"
+            "value" : "褪色的藏青窗帘色"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "褪色的藏青窗簾"
+            "value" : "褪色藏青窗簾色"
           }
         },
         "ru" : {
@@ -9416,19 +9416,19 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Falmet gardin"
+            "value" : "Falmet marineblåt gardin"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ξεθωριασμένη μπλε κουρτίνα"
+            "value" : "Ξεθωριασμένη κουρτίνα μπλε μαρέν"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Haalistunut sininen verho"
+            "value" : "Haalistunut tummansininen verho"
           }
         },
         "id" : {
@@ -9440,7 +9440,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Falmet gardin"
+            "value" : "Falmet marineblå gardin"
           }
         },
         "nl" : {
@@ -9552,7 +9552,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Màu jean bạc"
+            "value" : "Màu quần jean phai"
           }
         },
         "cs" : {
@@ -9902,7 +9902,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vattnet där du inte bottnar. Toppen av en högsommarmiddag."
+            "value" : "Vattnet där du inte bottnar. Himlens topp mitt på dagen under högsommaren."
           }
         },
         "tr" : {
@@ -10410,7 +10410,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Im Fass ein Blau, das fast schwarz ist."
+            "value" : "Im Tintenfass ein Blau, das fast schwarz ist."
           }
         },
         "fr" : {
@@ -11234,7 +11234,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Inte lågan, utan kolen som glöder röd."
+            "value" : "Inte lågan, utan kolen som glöder rött."
           }
         },
         "tr" : {
@@ -11974,7 +11974,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rödviolett med ett vitt dunlager."
+            "value" : "Rödviolett med ett vitt puderlager."
           }
         },
         "tr" : {
@@ -12304,7 +12304,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "雨に濡れたウッドデッキ"
+            "value" : "雨に濡れたウッドデッキの色"
           }
         },
         "zh-Hans" : {
@@ -12470,7 +12470,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Пол под дождём. Тёмный сырой серый."
+            "value" : "Тротуар после дождя. Тёмный сырой серый."
           }
         },
         "es" : {
@@ -12524,7 +12524,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Et gulv i regn. Mørk, fugtig grå."
+            "value" : "Fortovet efter regn. Mørk, fugtig grå."
           }
         },
         "el" : {
@@ -12548,7 +12548,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Et gulv i regn. Mørk, fuktig grå."
+            "value" : "Fortauet etter regn. Mørk, fuktig grå."
           }
         },
         "nl" : {
@@ -12560,13 +12560,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Posadzka na deszczu. Ciemna, wilgotna szarość."
+            "value" : "Chodnik po deszczu. Ciemna, wilgotna szarość."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ett golv efter regn. Mörkt, fuktigt grått."
+            "value" : "Trottoaren efter regn. Mörkt, fuktigt grått."
           }
         },
         "tr" : {
@@ -13192,19 +13192,19 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "色あせた紫のセーター"
+            "value" : "色あせた紫のセーターの色"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "褪色紫毛衣"
+            "value" : "褪色的紫毛衣色"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "褪色紫毛衣"
+            "value" : "褪色紫毛衣色"
           }
         },
         "ru" : {
@@ -13252,7 +13252,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Màu áo len tím bạc"
+            "value" : "Màu áo len tím phai"
           }
         },
         "cs" : {
@@ -13430,7 +13430,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ungu kehitaman yang menelan cahaya. Warna terakhir hari ini."
+            "value" : "Ungu kehitaman yang menelan cahaya. Warna terakhir dalam sehari."
           }
         },
         "nb" : {
@@ -13772,13 +13772,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Laundry-boil water"
+            "value" : "Boiled-laundry water"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Laundry-boil water"
+            "value" : "Boiled-laundry water"
           }
         },
         "ja" : {
@@ -14158,7 +14158,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πορσελάνη"
+            "value" : "Πορσελάνινο μπολ"
           }
         },
         "fi" : {
@@ -14294,7 +14294,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Láhev limonády"
+            "value" : "Láhev od limonády"
           }
         },
         "da" : {
@@ -14436,7 +14436,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Màu sữa mơ"
+            "value" : "Màu sữa quả mơ"
           }
         },
         "cs" : {
@@ -14904,7 +14904,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keitetty punapapu"
+            "value" : "Keitetyn punapavun kuori"
           }
         },
         "id" : {
@@ -15194,7 +15194,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πηχτό κοκκινοκαφέ, πριν μπουν τα ρυζοκεφτεδάκια."
+            "value" : "Πηχτό κοκκινοκαφέ, πριν μπουν τα μπαλάκια ρυζιού."
           }
         },
         "fi" : {
@@ -15638,7 +15638,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Νερό από πιάτα"
+            "value" : "Νερό της λάντζας"
           }
         },
         "fi" : {
@@ -16070,7 +16070,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pěna z jaru"
+            "value" : "Pěna ze saponátu"
           }
         },
         "da" : {
@@ -16112,7 +16112,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Piana z płynu"
+            "value" : "Piana z płynu do naczyń"
           }
         },
         "sv" : {
@@ -16278,7 +16278,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "لون اليدين حين تبردان. أزرق فاتح بارد."
+            "value" : "لون تبرد منه اليدان. أزرق فاتح بارد."
           }
         }
       }
@@ -16716,7 +16716,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mürekkepli elleri çalkaladığınız su. Soluk bir lacivert."
+            "value" : "Mürekkepli elleri çalkaladığın su. Soluk bir lacivert."
           }
         },
         "ar" : {
@@ -16858,7 +16858,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Den lena sidan. Mellan rosa och orange."
+            "value" : "Den ludna sidan. Mellan rosa och orange."
           }
         },
         "tr" : {
@@ -16976,7 +16976,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vesimeloni"
+            "value" : "Vesimelonin sisus"
           }
         },
         "id" : {
@@ -17858,7 +17858,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σκούρο γκρι απλωμένο πλάγια. Ένα βροχερό απόγευμα."
+            "value" : "Σκούρο γκρι με το μολύβι πλαγιασμένο. Ένα βροχερό απόγευμα."
           }
         },
         "fi" : {
@@ -18154,7 +18154,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Νερό από ρύζι"
+            "value" : "Νερό από ξέπλυμα ρυζιού"
           }
         },
         "fi" : {
@@ -18338,7 +18338,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ett avbrutet reservoarpennstreck. Svart med kvar av blått."
+            "value" : "Ett avbrutet reservoarpennstreck. Svart med en rest av blått."
           }
         },
         "tr" : {
@@ -18994,7 +18994,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nebliges Glas"
+            "value" : "Milchglas"
           }
         },
         "fr" : {
@@ -19936,7 +19936,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lyijykynä"
+            "value" : "Lyijykynän kärki"
           }
         },
         "id" : {
@@ -19989,7 +19989,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Collect Today’s Sky Colour"
+            "value" : "Collect Today’s Sky Color"
           }
         },
         "en-GB" : {
@@ -20037,7 +20037,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Collectionne la couleur du ciel du jour"
+            "value" : "Collectionnez la couleur du ciel du jour"
           }
         },
         "it" : {
@@ -21257,7 +21257,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vandglas"
+            "value" : "Glas vand"
           }
         },
         "el" : {
@@ -21281,7 +21281,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vannglass"
+            "value" : "Glass vann"
           }
         },
         "nl" : {
@@ -21299,7 +21299,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vattenglas"
+            "value" : "Glas vatten"
           }
         },
         "tr" : {
@@ -22003,7 +22003,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το σκούρο μοβ που έμεινε στον πάτο του ποτηριού."
+            "value" : "Το σκούρο κοκκινωπό μοβ που έμεινε στον πάτο του ποτηριού."
           }
         },
         "fi" : {
@@ -22091,7 +22091,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Розовое варенье"
+            "value" : "Варенье из роз"
           }
         },
         "es" : {
@@ -22139,7 +22139,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Růžová marmeláda"
+            "value" : "Marmeláda z růží"
           }
         },
         "da" : {
@@ -22898,7 +22898,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hanki koko sovellus"
+            "value" : "Hanki koko appi"
           }
         },
         "id" : {
@@ -23098,13 +23098,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wet cardboard paper"
+            "value" : "Wet pasteboard"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wet cardboard paper"
+            "value" : "Wet pasteboard"
           }
         },
         "ja" : {
@@ -23566,7 +23566,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "濕帽T色"
+            "value" : "濕掉的帽T色"
           }
         },
         "ru" : {
@@ -24468,7 +24468,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Migas de goma"
+            "value" : "Migas de goma de borrar"
           }
         },
         "de" : {
@@ -24552,7 +24552,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Okruchy gumki"
+            "value" : "Okruchy gumki do ścierania"
           }
         },
         "sv" : {
@@ -24824,7 +24824,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Huurre ikkunassa"
+            "value" : "Huurtunut ikkuna"
           }
         },
         "id" : {
@@ -25245,7 +25245,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bầu trời bạn gửi"
+            "value" : "Bầu trời từ một người bạn"
           }
         },
         "cs" : {
@@ -25583,7 +25583,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Messnede"
+            "value" : "Lemmet"
           }
         },
         "pl" : {
@@ -25755,7 +25755,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "الخارج حين تُزيح الستارة. أزرق قليلًا من الأسود."
+            "value" : "الخارج حين تُزيح الستارة. أكثر زرقة بقليل من الأسود."
           }
         }
       }
@@ -25855,7 +25855,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Λεκές καφέ"
+            "value" : "Λεκές από καφέ"
           }
         },
         "fi" : {
@@ -25925,7 +25925,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "コーヒーに注いだミルク"
+            "value" : "コーヒーに注いだミルクの色"
           }
         },
         "zh-Hans" : {
@@ -26347,7 +26347,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "كعك الأرز المغطى بمسحوق الصويا. بيج مائل إلى البني الناعم."
+            "value" : "كعك الأرز المغطى بمسحوق الصويا. بيج ناعم مائل إلى البني."
           }
         }
       }
@@ -26701,7 +26701,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Juste avant de crever. Un jaune intense."
+            "value" : "Juste avant de le percer. Un jaune intense."
           }
         },
         "it" : {
@@ -26791,7 +26791,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "قبل أن ينفجر مباشرة. أصفر غامق."
+            "value" : "قبل أن يُشقّ مباشرة. أصفر غامق."
           }
         }
       }
@@ -26813,19 +26813,19 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "青い絵の具を溶いた水"
+            "value" : "青い絵の具を溶いた水の色"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "化开蓝颜料的水"
+            "value" : "化开蓝颜料的水色"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "化開藍顏料的水"
+            "value" : "化開藍顏料的水色"
           }
         },
         "ru" : {
@@ -26897,7 +26897,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sinivärivesi"
+            "value" : "Sininen maalivesi"
           }
         },
         "id" : {
@@ -26985,7 +26985,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pluma azul"
+            "value" : "Bolígrafo azul"
           }
         },
         "de" : {
@@ -27163,7 +27163,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สีสีเทียนฟ้า"
+            "value" : "สีเทียนสีฟ้า"
           }
         },
         "vi" : {
@@ -27175,7 +27175,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Modrá pastelka"
+            "value" : "Modrá voskovka"
           }
         },
         "da" : {
@@ -27477,7 +27477,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Druehud"
+            "value" : "Drueskind"
           }
         },
         "el" : {
@@ -27501,7 +27501,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Druehud"
+            "value" : "Drueskall"
           }
         },
         "nl" : {
@@ -27607,7 +27607,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "น้ำที่รับสีฟ้าไปทั้งหมด เทาอมน้ำเงินเข้ม"
+            "value" : "น้ำที่รับสีของท้องฟ้ามาทั้งหมด เทาอมน้ำเงินเข้ม"
           }
         },
         "vi" : {
@@ -27690,7 +27690,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Take a photo of the sky and we’ll turn its colour into a card."
+            "value" : "Take a photo of the sky and we’ll turn its color into a card."
           }
         },
         "en-GB" : {
@@ -27738,13 +27738,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prends le ciel en photo et sa couleur devient une carte."
+            "value" : "Prenez le ciel en photo et sa couleur devient une carte."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scatta una foto al cielo e il suo colore diventa una card."
+            "value" : "Scatta una foto al cielo e il suo colore diventa una scheda."
           }
         },
         "pt-BR" : {
@@ -27780,7 +27780,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Φωτογράφισε τον ουρανό και το χρώμα του γίνεται κάρτα."
+            "value" : "Φωτογραφίστε τον ουρανό και το χρώμα του γίνεται κάρτα."
           }
         },
         "fi" : {
@@ -27952,7 +27952,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Middernachtraam"
+            "value" : "Raam om middernacht"
           }
         },
         "pl" : {
@@ -28354,7 +28354,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Màu hồng chín mềm"
+            "value" : "Màu quả hồng chín mềm"
           }
         },
         "cs" : {
@@ -28402,7 +28402,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dojrzały kaki"
+            "value" : "Dojrzała persymona"
           }
         },
         "sv" : {
@@ -28414,7 +28414,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Olgun hurma"
+            "value" : "Olgun trabzon hurması"
           }
         },
         "ar" : {
@@ -28430,19 +28430,19 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dusty-wind window"
+            "value" : "Yellow-dust window"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dusty-wind window"
+            "value" : "Yellow-dust window"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "黄砂の窓の色"
+            "value" : "黄砂にかすむ窓の色"
           }
         },
         "zh-Hans" : {
@@ -28668,7 +28668,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το πράσινο κέρδισε το γκρι. Καμιά φορά, λίγο πριν την καταιγίδα."
+            "value" : "Γκρι όπου έπιασε πράσινο. Καμιά φορά, λίγο πριν την καταιγίδα."
           }
         },
         "fi" : {
@@ -28892,7 +28892,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "脏玻璃窗色"
+            "value" : "灰蒙蒙的玻璃窗色"
           }
         },
         "zh-Hant" : {

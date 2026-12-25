@@ -186,13 +186,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将天空拍成正方形照片放进板中。照片只保存在这台设备和你自己的 iCloud 中，换了设备也会保留，不会发送给包括开发者在内的任何人。"
+            "value" : "将天空拍成正方形照片放进格板中。照片只保存在这台设备和你自己的 iCloud 中，换了设备也会保留，不会发送给包括开发者在内的任何人。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "將天空拍成正方形照片放進板中。照片只會保存在這部裝置和你自己的 iCloud 中，換了裝置也會保留，不會傳送給包括開發者在內的任何人。"
+            "value" : "將天空拍成正方形照片放進格板。照片只會保存在這部裝置和你自己的 iCloud 中，換了裝置也會保留，不會傳送給包括開發者在內的任何人。"
           }
         },
         "ru" : {
@@ -210,19 +210,19 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du fotografierst den Himmel im Quadrat und legst ihn auf deiner Tafel ab. Fotos werden nur auf diesem Gerät und in deiner eigenen iCloud aufbewahrt, bleiben bei einem Gerätewechsel erhalten und werden an niemanden gesendet, auch nicht an den Entwickler."
+            "value" : "Du fotografierst den Himmel im Quadrat und legst ihn auf deinem Brett ab. Fotos werden nur auf diesem Gerät und in deiner eigenen iCloud aufbewahrt, bleiben bei einem Gerätewechsel erhalten und werden an niemanden gesendet, auch nicht an den Entwickler."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prenez le ciel en photo au format carré pour l'ajouter au tableau. Vos photos sont conservées uniquement sur cet appareil et dans votre iCloud, restent même si vous changez d'appareil, et ne sont envoyées à personne, pas même au développeur."
+            "value" : "Prenez le ciel en photo au format carré pour l'ajouter à la planche. Vos photos sont conservées uniquement sur cet appareil et dans votre iCloud, restent même si vous changez d'appareil, et ne sont envoyées à personne, pas même au développeur."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotografa il cielo in formato quadrato per metterlo sulla tavola. Le foto restano solo su questo dispositivo e nel tuo iCloud, quindi non le perdi se cambi dispositivo, e non vengono inviate a nessuno, nemmeno allo sviluppatore."
+            "value" : "Fotografa il cielo in formato quadrato per metterlo sul tabellone. Le foto restano solo su questo dispositivo e nel tuo iCloud, quindi non le perdi se cambi dispositivo, e non vengono inviate a nessuno, nemmeno allo sviluppatore."
           }
         },
         "pt-BR" : {
@@ -246,13 +246,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Obloha se fotí ve čtvercovém formátu a ukládá na desku. Fotky se uchovávají jen v tomto zařízení a ve vašem iCloudu, takže vám zůstanou i po výměně zařízení, a nikomu se neposílají, ani vývojáři."
+            "value" : "Nebe se fotí ve čtvercovém formátu a ukládá na tabuli. Fotky se uchovávají jen v tomto zařízení a ve vašem iCloudu, takže vám zůstanou i po výměně zařízení, a nikomu se neposílají, ani vývojáři."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du fotograferer himlen i et kvadrat og lægger den på din tavle. Billederne gemmes kun på denne enhed og i din egen iCloud, så de bliver, når du skifter enhed, og de sendes ikke til nogen, heller ikke til udvikleren."
+            "value" : "Du fotograferer himlen i et kvadrat og lægger den på dit bræt. Billederne gemmes kun på denne enhed og i din egen iCloud, så de bliver, når du skifter enhed, og de sendes ikke til nogen, heller ikke til udvikleren."
           }
         },
         "el" : {
@@ -264,19 +264,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kuvaa taivas neliön muotoon ja lisää se tauluun. Kuvat säilytetään vain tässä laitteessa ja omassa iCloudissasi, joten ne säilyvät, vaikka vaihtaisit laitetta. Niitä ei lähetetä kenellekään, ei myöskään kehittäjälle."
+            "value" : "Kuvaa taivas neliön muotoon ja lisää se laudalle. Kuvat säilytetään vain tässä laitteessa ja omassa iCloudissasi, joten ne säilyvät, vaikka vaihtaisit laitetta. Niitä ei lähetetä kenellekään, ei myöskään kehittäjälle."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ambil foto langit berbentuk persegi untuk dimasukkan ke papan. Foto hanya disimpan di perangkat ini dan iCloud milikmu, tetap ada meski kamu ganti perangkat, dan tidak dikirim ke siapa pun, termasuk pengembang."
+            "value" : "Memotret langit dalam bentuk persegi untuk dimasukkan ke papan. Foto hanya disimpan di perangkat ini dan iCloud milikmu, tetap ada meski kamu ganti perangkat, dan tidak dikirim ke siapa pun, termasuk pengembang."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du fotograferer himmelen i et kvadrat og legger den på tavla di. Bildene lagres bare på denne enheten og i din egen iCloud, så de blir værende når du bytter enhet, og de sendes ikke til noen, heller ikke til utvikleren."
+            "value" : "Du fotograferer himmelen i et kvadrat og legger den på brettet ditt. Bildene lagres bare på denne enheten og i din egen iCloud, så de blir værende når du bytter enhet, og de sendes ikke til noen, heller ikke til utvikleren."
           }
         },
         "nl" : {
@@ -288,19 +288,19 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aparat fotografuje niebo w kwadratowym kadrze i umieszcza je na planszy. Zdjęcia są przechowywane wyłącznie na tym urządzeniu i w twoim iCloud, więc zostają po zmianie urządzenia, i nie są nikomu przesyłane, także twórcy aplikacji."
+            "value" : "Aparat fotografuje niebo w kwadratowym kadrze i umieszcza je na tablicy. Zdjęcia są przechowywane wyłącznie na tym urządzeniu i w twoim iCloud, więc zostają po zmianie urządzenia, i nie są nikomu przesyłane, także twórcy aplikacji."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotografera himlen i kvadratformat och lägg den på tavlan. Bilderna sparas bara på den här enheten och i ditt eget iCloud, så de finns kvar om du byter enhet. De skickas aldrig till någon, inte heller till utvecklaren."
+            "value" : "Fotografera himlen i kvadratformat och lägg den på brädet. Bilderna sparas bara på den här enheten och i ditt eget iCloud, så de finns kvar om du byter enhet. De skickas aldrig till någon, inte heller till utvecklaren."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gökyüzünü kare biçimde çekip panele eklemek için kamera kullanılır. Fotoğraflar yalnızca bu cihazda ve kendi iCloud hesabınızda saklanır, cihaz değiştirseniz de kalır ve geliştirici dahil hiç kimseye gönderilmez."
+            "value" : "Gökyüzünü kare biçimde çekip tahtana eklemek için kamera kullanılır. Fotoğraflar yalnızca bu cihazda ve kendi iCloud hesabında saklanır, cihaz değiştirsen de kalır ve geliştirici dahil hiç kimseye gönderilmez."
           }
         },
         "ar" : {
@@ -341,7 +341,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "为了让此地的基准天色与实际日出、日落时间相符，会大致使用一次你的位置。坐标不会附加到照片上，也不会发送到任何地方。"
+            "value" : "为了让此地的基准天色与实际日出、日落时间相符，会使用一次你的大致位置。坐标不会附加到照片上，也不会发送到任何地方。"
           }
         },
         "zh-Hant" : {
@@ -389,7 +389,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ใช้ตำแหน่งโดยประมาณหนึ่งครั้งเพื่อปรับสีฟ้าอ้างอิงของที่นี่ให้ตรงกับเวลาพระอาทิตย์ขึ้นและตกจริง พิกัดจะไม่ถูกแนบไปกับรูปภาพและไม่ถูกส่งไปที่ใดเลย"
+            "value" : "ใช้ตำแหน่งโดยประมาณหนึ่งครั้งเพื่อปรับสีท้องฟ้าอ้างอิงของที่นี่ให้ตรงกับเวลาพระอาทิตย์ขึ้นและตกจริง พิกัดจะไม่ถูกแนบไปกับรูปภาพและไม่ถูกส่งไปที่ใดเลย"
           }
         },
         "vi" : {
@@ -419,7 +419,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sijaintiasi käytetään kerran likimääräisesti, jotta tämän paikan vertailutaivas osuu todellisiin auringonnousun ja -laskun aikoihin. Koordinaatteja ei liitetä kuviin eikä lähetetä minnekään."
+            "value" : "Sijaintiasi käytetään kerran likimääräisesti, jotta tämän paikan taivaan vertailuväri vastaa todellisia auringonnousun ja -laskun aikoja. Koordinaatteja ei liitetä kuviin eikä lähetetä minnekään."
           }
         },
         "id" : {
@@ -455,7 +455,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu konumun referans gök rengini gerçek gün doğumu ve gün batımı saatlerine göre ayarlamak için konumunuz bir kez yaklaşık olarak kullanılır. Koordinatlar fotoğraflara eklenmez ve hiçbir yere gönderilmez."
+            "value" : "Bu konumun referans gök rengini gerçek gün doğumu ve gün batımı saatlerine göre ayarlamak için konumun bir kez yaklaşık olarak kullanılır. Koordinatlar fotoğraflara eklenmez ve hiçbir yere gönderilmez."
           }
         },
         "ar" : {
@@ -525,7 +525,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Menyimpan foto langit koleksimu ke app Foto. Akses hanya dipakai saat menyimpan, dan foto lain di app Foto tidak dibaca."
+            "value" : "Menyimpan foto langit koleksimu ke aplikasi Foto. Akses hanya dipakai saat menyimpan, dan foto lain di aplikasi Foto tidak dibaca."
           }
         },
         "it" : {
@@ -591,7 +591,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Topladığınız gökyüzü fotoğrafları Fotoğraflar uygulamasına kaydedilir. Erişim yalnızca kaydederken kullanılır ve Fotoğraflar’daki diğer fotoğraflar okunmaz."
+            "value" : "Topladığın gökyüzü fotoğrafları Fotoğraflar uygulamasına kaydedilir. Erişim yalnızca kaydederken kullanılır ve Fotoğraflar’daki diğer fotoğraflar okunmaz."
           }
         },
         "vi" : {
