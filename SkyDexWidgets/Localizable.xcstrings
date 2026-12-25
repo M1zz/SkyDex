@@ -24,7 +24,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο πίνακας σήμερα"
+            "value" : "Ο σημερινός πίνακας"
           }
         },
         "en" : {
@@ -154,7 +154,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Čtyřicet osm buněk denně. Nasbíraná nebe je plní a prstenec označuje aktuální hodinu."
+            "value" : "Čtyřicet osm políček na den. Nasbíraná nebe je plní a prstenec označuje aktuální hodinu."
           }
         },
         "da" : {
@@ -320,7 +320,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο ουρανός σήμερα"
+            "value" : "Ο σημερινός ουρανός"
           }
         },
         "en" : {
@@ -598,7 +598,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Podívejte se jednou ven nahoru a buňka této hodiny se zaplní."
+            "value" : "Stačí jednou vzhlédnout k nebi a políčko této hodiny se zaplní."
           }
         },
         "da" : {
@@ -640,13 +640,13 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Katso kerran ulos ylös, niin tämän tunnin ruutu täyttyy."
+            "value" : "Vilkaise kerran ulkona ylös, niin tämän hetken ruutu täyttyy."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Levez les yeux une fois dehors et la case de cette heure se remplira."
+            "value" : "Levez les yeux vers le ciel et la case de cette heure se remplira."
           }
         },
         "id" : {
@@ -764,7 +764,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο ουρανός σήμερα, με λόγια"
+            "value" : "Ο σημερινός ουρανός, με λόγια"
           }
         },
         "en" : {
@@ -872,13 +872,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用话来说，今天的天空"
+            "value" : "今天的天空，说起来是"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用話來說，今天的天空"
+            "value" : "今天的天空，用話來說"
           }
         },
         "ar" : {
@@ -894,7 +894,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dnešní nebe, kdybychom ho měli říct slovy"
+            "value" : "Dnešní nebe, řekněme"
           }
         },
         "da" : {
@@ -912,19 +912,19 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο ουρανός σήμερα, αν πρέπει οπωσδήποτε να τον πούμε με λόγια"
+            "value" : "Ο σημερινός ουρανός, αν έπρεπε να τον πω με λόγια"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Today's sky, if you must put it in words"
+            "value" : "Today's sky, if you had to put it in words"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Today's sky, if you must put it in words"
+            "value" : "Today's sky, if you had to put it in words"
           }
         },
         "es" : {
@@ -936,7 +936,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tämän päivän taivas, jos se pitää sanoilla sanoa"
+            "value" : "Tämän päivän taivas, jos se pitäisi pukea sanoiksi"
           }
         },
         "fr" : {
@@ -1008,7 +1008,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bugünün gökyüzü, madem sözcüklerle anlatmak gerekiyor"
+            "value" : "Bugünün gökyüzü, söylemek gerekirse"
           }
         },
         "vi" : {
@@ -1020,7 +1020,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "今天的天空，非要说的话"
+            "value" : "今天的天空，硬要说的话"
           }
         },
         "zh-Hant" : {
@@ -1032,7 +1032,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "سماء اليوم، لو اضطررنا إلى وصفها"
+            "value" : "سماء اليوم، إن كان لا بدّ من وصفها"
           }
         }
       }
@@ -1504,7 +1504,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "傍晚前"
+            "value" : "傍晚"
           }
         },
         "zh-Hant" : {
@@ -1522,7 +1522,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarde"
+            "value" : "Final de la tarde"
           }
         },
         "de" : {
@@ -1948,7 +1948,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο ουρανός σήμερα και τι χρώμα έχει."
+            "value" : "Ο σημερινός ουρανός και το χρώμα του."
           }
         },
         "en" : {
@@ -2044,7 +2044,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bugünün gökyüzü ve rengi ne."
+            "value" : "Bugün çektiğin gökyüzü ve renginin ne olduğu."
           }
         },
         "vi" : {
@@ -2096,7 +2096,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο ουρανός σήμερα · %@"
+            "value" : "Ο σημερινός ουρανός · %@"
           }
         },
         "en" : {
@@ -2226,7 +2226,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dnešní nebe · Zatím ne"
+            "value" : "Dnešní nebe · Zatím nic"
           }
         },
         "da" : {
@@ -2244,7 +2244,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο ουρανός σήμερα · Όχι ακόμη"
+            "value" : "Ο σημερινός ουρανός · Όχι ακόμη"
           }
         },
         "en" : {
@@ -2340,7 +2340,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bugünün Gökyüzü · Henüz değil"
+            "value" : "Bugünün Gökyüzü · Henüz yok"
           }
         },
         "vi" : {
@@ -2618,7 +2618,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Złap niebo"
+            "value" : "Sfotografuj niebo"
           }
         },
         "pt-BR" : {
@@ -2648,7 +2648,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gökyüzünü yakala"
+            "value" : "Gökyüzünü çek"
           }
         },
         "vi" : {
@@ -2682,7 +2682,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otevře fotoaparát a vyfotí oblohu právě teď."
+            "value" : "Otevře fotoaparát a vyfotí nebe právě teď."
           }
         },
         "da" : {
