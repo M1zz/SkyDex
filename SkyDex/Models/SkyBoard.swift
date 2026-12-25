@@ -52,10 +52,15 @@ enum SkyBoard {
     ///
     /// Points outside the grid return nil, which is how lifting a finger off the
     /// board takes a press back.
-    static func slot(at point: CGPoint, diameter: CGFloat, gap: CGFloat) -> SkySlot? {
-        guard point.x >= 0, point.y >= 0 else { return nil }
+    ///
+    /// A touch is always measured from the left edge, but in a right-to-left
+    /// language the grid is laid out from the right. `mirrored` counts the
+    /// columns from the side the first bead is on.
+    static func slot(at point: CGPoint, diameter: CGFloat, gap: CGFloat, mirrored: Bool = false) -> SkySlot? {
         let pitch = diameter + gap
-        let column = Int((point.x / pitch).rounded(.down))
+        let x = mirrored ? CGFloat(columns) * pitch - gap - point.x : point.x
+        guard x >= 0, point.y >= 0 else { return nil }
+        let column = Int((x / pitch).rounded(.down))
         let row = Int((point.y / pitch).rounded(.down))
         guard column < columns else { return nil }
         let index = row * columns + column

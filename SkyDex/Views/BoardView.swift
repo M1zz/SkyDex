@@ -89,6 +89,7 @@ struct BoardView: View {
     /// has a value to be rebuilt on.
     @State private var returns = 0
 
+    @Environment(\.layoutDirection) private var layoutDirection
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -567,9 +568,9 @@ struct BoardView: View {
                     .contentShape(Rectangle())
                     .gesture(
                         DragGesture(minimumDistance: 0)
-                            .onChanged { pressed = SkyBoard.slot(at: $0.location, diameter: diameter, gap: gap) }
+                            .onChanged { pressed = SkyBoard.slot(at: $0.location, diameter: diameter, gap: gap, mirrored: layoutDirection == .rightToLeft) }
                             .onEnded { touch in
-                                let landing = SkyBoard.slot(at: touch.location, diameter: diameter, gap: gap)
+                                let landing = SkyBoard.slot(at: touch.location, diameter: diameter, gap: gap, mirrored: layoutDirection == .rightToLeft)
                                 pressed = nil
                                 // Lifting off the board chooses nothing, which is
                                 // how a press is taken back.

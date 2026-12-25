@@ -30,6 +30,17 @@ final class SkyMatchTests: XCTestCase {
         }
     }
 
+    /// 아랍어에서는 첫 구슬이 오른쪽 위에 있다 — 누른 자리에 보이는 구슬이 골라져야 한다.
+    func testTouchPicksTheBeadUnderTheFingerInBothDirections() {
+        let d: CGFloat = 40, gap: CGFloat = 10, width: CGFloat = 6 * 50 - 10
+        let left = CGPoint(x: 5, y: 5), right = CGPoint(x: width - 5, y: 5)
+        XCTAssertEqual(SkyBoard.slot(at: left, diameter: d, gap: gap)?.id, 0)
+        XCTAssertEqual(SkyBoard.slot(at: right, diameter: d, gap: gap)?.id, 5)
+        XCTAssertEqual(SkyBoard.slot(at: right, diameter: d, gap: gap, mirrored: true)?.id, 0)
+        XCTAssertEqual(SkyBoard.slot(at: left, diameter: d, gap: gap, mirrored: true)?.id, 5)
+        XCTAssertNil(SkyBoard.slot(at: CGPoint(x: width + 5, y: 5), diameter: d, gap: gap, mirrored: true))
+    }
+
     func testNothingCollectedFillsNothing() {
         XCTAssertTrue(SkyMatch.map(targets: spreadTargets, entries: [], on: today).isEmpty)
     }
