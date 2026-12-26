@@ -359,7 +359,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se usa tu ubicación aproximada una sola vez para ajustar el color de cielo de referencia de este lugar a las horas reales de salida y puesta del sol. Las coordenadas no se agregan a las fotos ni se envían a ningún lado."
+            "value" : "Se usa tu ubicación aproximada una sola vez para ajustar el color de cielo de referencia de este lugar a las horas reales de salida y puesta del sol. Las coordenadas no se añaden a las fotos ni se envían a ningún lado."
           }
         },
         "de" : {
