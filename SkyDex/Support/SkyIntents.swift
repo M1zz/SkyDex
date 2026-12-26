@@ -258,13 +258,14 @@ struct SkyDexShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: CaptureSkyIntent(),
-            phrases: ["Capture the sky with \(.applicationName)", "\(.applicationName) camera"],
+            phrases: ["Take a photo of the sky with \(.applicationName)", "Capture the sky with \(.applicationName)", "\(.applicationName) camera"],
             shortTitle: "Capture the Sky",
             systemImageName: "camera"
         )
         AppShortcut(
             intent: LatestSkyIntent(),
             phrases: [
+                "Show me the last sky I captured in \(.applicationName)",
                 "What color was the sky in \(.applicationName)",
                 "Show my latest sky in \(.applicationName)"
             ],
@@ -274,6 +275,7 @@ struct SkyDexShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: AddSkyPhotoIntent(),
             phrases: [
+                "Turn a photo into a sky in \(.applicationName)",
                 "Add a photo to \(.applicationName)"
             ],
             shortTitle: "Add a Photo",

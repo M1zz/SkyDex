@@ -47,7 +47,7 @@ extension SkyDexSpec {
         .init(id: "tips", status: .planned,
               title: NSLocalizedString("쓰는 요령 알려 주기", comment: "Roadmap item: tips"),
               detail: NSLocalizedString("알아 두면 편한 기능을 알맞은 때에 살짝 알려 줘요.", comment: "Roadmap item detail: tips")),
-        .init(id: "shortcuts", status: .planned,
+        .init(id: "shortcuts", status: .shipped("1.0.3"),
               title: NSLocalizedString("Siri와 단축어", comment: "Roadmap item: Siri and Shortcuts"),
               detail: NSLocalizedString("Siri에게 말하면 바로 하늘을 찍을 수 있어요.", comment: "Roadmap item detail: Siri and Shortcuts")),
         .init(id: "backup", status: .building,
