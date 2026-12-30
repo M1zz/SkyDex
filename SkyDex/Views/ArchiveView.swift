@@ -135,6 +135,8 @@ struct ArchiveView: View {
                     .scrollContentBackground(.hidden)
                 }
             }
+            // 옆으로 돌리기: 기록 · 팔레트 · 되풀이는 나란히 놓인 세 자리다.
+            .leeoPan(Showing.allCases.firstIndex(of: showing) ?? 0)
             .background(Color(.systemBackground))
             // The switch is the title. Centred in the bar, `.principal` rather
             // than trailing — a segmented control shoved to one end reads as a

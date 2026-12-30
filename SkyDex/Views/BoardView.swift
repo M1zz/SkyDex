@@ -650,6 +650,8 @@ struct BoardView: View {
             // the sun's schedule here is what the whole curve hangs on: until
             // it arrives the board is drawing the fallback city's day.
             .onChange(of: place.latitude) { _, _ in publish() }
+            // 피사계 심도: 빈 칸 쪽지가 뜬 동안 판이 뒤로 물러난다.
+            .leeoDepth(tappedEmpty != nil)
             // Every sky this bead's colour holds, which is a list and is asked
             // for by name from the caption. The bead itself no longer opens it:
             // pressing a bead answers on the board now.
