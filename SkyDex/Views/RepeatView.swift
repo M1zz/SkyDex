@@ -110,6 +110,7 @@ struct RepeatView: View {
                         .foregroundStyle(.tertiary)
                     Spacer()
                     Text("\(row.entries.count)일")
+                        .leeoRolling(row.entries.count)
                         .font(.caption2)
                         .monospacedDigit()
                         .foregroundStyle(.tertiary)
