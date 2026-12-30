@@ -51,6 +51,8 @@ struct PaywallView: View {
                     legal
                 }
                 .padding(20)
+                // 값이 도착하면 고르는 칸과 단추가 흐릿했다가 선명해진다.
+                .animation(.easeOut(duration: 0.45), value: plans.products.isEmpty)
                 .frame(maxWidth: 640)
                 .frame(maxWidth: .infinity)
             }
@@ -144,7 +146,9 @@ struct PaywallView: View {
                 PlanTermPicker(term: term(tier), products: products(tier),
                                lifetimeTitle: upgrades(tier) ? String(localized: "Pro 평생으로 올리기") : nil)
                     .padding(.top, 4)
+                    .transition(.leeoBlur)
                 buyButton(tier)
+                    .transition(.leeoBlur)
             }
         }
     }

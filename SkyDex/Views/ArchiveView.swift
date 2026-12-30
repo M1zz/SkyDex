@@ -230,6 +230,7 @@ struct ArchiveView: View {
                             Spacer()
                             if !plain {
                                 Text("\(group.entries.count)")
+                                    .leeoRolling(group.entries.count)
                                     .font(.caption2)
                                     .monospacedDigit()
                                     .foregroundStyle(.secondary)
@@ -303,6 +304,7 @@ struct ArchiveView: View {
                                 .foregroundStyle(.secondary)
                             Spacer()
                             Text("\(group.entries.count)")
+                                .leeoRolling(group.entries.count)
                                 .font(.caption2)
                                 .monospacedDigit()
                                 .foregroundStyle(.secondary)
