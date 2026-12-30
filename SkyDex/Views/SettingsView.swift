@@ -78,6 +78,8 @@ struct SettingsView: View {
                     }
                 }
             }
+            // 피사계 심도: 요금제 · 평생 전환 시트가 뜬 동안 설정이 뒤로 물러난다.
+            .leeoDepth(paywall != nil || showingGraduation)
             .task {
                 guard !cloudIsOpen, !SkyDexApp.usesCloud else { return }
                 hasOldSkies = (try? await SkyRecovery.cloudHasSkies()) ?? false
