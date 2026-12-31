@@ -22,15 +22,15 @@ final class BackupUITests: XCTestCase {
 
         openVault(app)
         app.buttons["지금 백업"].tap()
-        XCTAssertTrue(app.alerts.buttons["OK"].waitForExistence(timeout: 15))
-        app.alerts.buttons["OK"].tap()
+        XCTAssertTrue(app.alerts.buttons["확인"].waitForExistence(timeout: 15))
+        app.alerts.buttons["확인"].tap()
 
         deleteOnlySky(app)
 
         openVault(app)
         app.buttons.matching(NSPredicate(format: "label CONTAINS '직접 백업'")).firstMatch.tap()
         app.alerts.buttons["되돌리기"].tap()
-        XCTAssertTrue(app.alerts.buttons["OK"].waitForExistence(timeout: 15))
+        XCTAssertTrue(app.alerts.buttons["확인"].waitForExistence(timeout: 15))
         openLog(app)
         XCTAssertTrue(app.cells.buttons.firstMatch.waitForExistence(timeout: 5), "백업으로 되돌린 하늘이 없다")
         XCTAssertFalse(app.staticTexts["아직 모은 하늘이 없어요"].exists)
